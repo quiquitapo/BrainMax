@@ -817,6 +817,8 @@ html.bigb .plr.hasb>.bub.lg{font-size:13px}
 .clsg{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px}
 .clsr{display:flex;align-items:center;gap:2px;font-size:14px;min-width:0}.clsr span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.clsr b{font-size:16px}
 .hrow .tst.soon{position:static;margin-left:auto;font-size:11px;font-weight:700;font-style:normal;padding:4px 9px;border-radius:999px;background:color-mix(in srgb,var(--accent2,#22d3ee) 18%,var(--surface2));color:var(--text);white-space:nowrap}
+
+.modal.ask{align-items:center;padding:16px}.modal.ask>div{border-radius:22px;max-width:400px;padding:22px 18px}.modal.ask .big{font-size:42px}.modal.ask h2{margin:6px 0 4px}.modal.ask p{white-space:pre-line}
 </style>
 </head>
 <body>
@@ -1647,16 +1649,21 @@ const A={
   lesson(d){go({v:"lesson",id:d.id})},
   lstart(d){start({lesson:d.id})},
   peek(d){showLesson(d.id)},
-  closem(d,el,e){if(e.target===el)$("#modal").innerHTML=""},
+  closem(d,el,e){if(e.target===el){$("#modal").innerHTML="";ASKF=null}},
+  asky(){const f=ASKF;ASKF=null;$("#modal").innerHTML="";if(f)f()},
+  askn(){ASKF=null;$("#modal").innerHTML=""},
   hf(d){curV().f=d.f;render(true)},
   redo(d){const q=DB.hist[d.i].q;if(q.k==="speed")startSpeed(q.l);else start({qs:[q]})},
   allbad(){const seen=new Set,qs=[];for(const h of DB.hist){const k=h.q.q+(h.q.c||"")+(h.q.g||"")+(h.q.a||"");
     if(!h.ok&&h.q.k!=="speed"&&!seen.has(k)){seen.add(k);qs.push(h.q)}}start({qs:qs.slice(0,20)})},
-  clear(){if(confirm("¿Borrar todo el historial? Tus récords y estadísticas se mantienen.")){DB.hist=[];save();render()}},
+  clear(){ask("¿Borrar todo el historial?",()=>{DB.hist=[];save();render()},{ic:"🗑️",sub:"Tus récords y estadísticas se mantienen.",ok:"Borrar",danger:1})},
   install(){if(deferred){deferred.prompt();deferred=null}
-    else alert(matchMedia("(display-mode: standalone)").matches?"Brain Max ya está instalada. 🎉":
+    else note(matchMedia("(display-mode: standalone)").matches?"Brain Max ya está instalada. 🎉":
       "Para instalarla en Android:\n\n1. Abre esta página en Chrome.\n2. Toca el menú ⋮ (arriba a la derecha).\n3. Elige «Añadir a pantalla de inicio» o «Instalar aplicación».\n\nNota: la página debe estar publicada en una dirección https (por ejemplo GitHub Pages) para que Chrome ofrezca la instalación.")}
 };
+let ASKF=null;
+function ask(t,yes,o={}){ASKF=yes;$("#modal").innerHTML=`<div class="modal ask" data-a="closem"><div class="endm"><div class="big">${o.ic||"❓"}</div><h2>${t}</h2>${o.sub?`<p class="muted">${o.sub}</p>`:""}<div class="row2" style="margin:16px 0 0"><button class="btn ghost" data-a="askn">${o.no||"Cancelar"}</button><button class="btn" style="--lv:${o.danger?"var(--bad)":"var(--accent)"}" data-a="asky">${o.ok||"Sí"}</button></div></div></div>`}
+function note(t,ic){ASKF=null;$("#modal").innerHTML=`<div class="modal ask" data-a="closem"><div class="endm"><div class="big">${ic||"ℹ️"}</div><p style="font-size:16px;line-height:1.45">${t}</p><button class="btn full" style="--lv:var(--accent);margin-top:16px" data-a="askn">Entendido</button></div></div>`}
 document.addEventListener("click",e=>{const el=e.target.closest("[data-a]");if(el&&A[el.dataset.a]){if(!["opt","chk","key","sq","next","ml","mr","rvgo","rvstep","snd","none","closem","cpromo"].includes(el.dataset.a))SND.play("tap");A[el.dataset.a](el.dataset,el,e)}});
 
 /* ============ Icono + manifest (app instalable) ============ */
@@ -3342,7 +3349,7 @@ Object.assign(A,{
   cbot(d){botModal(allBots().find(x=>x.id===d.id))},
   ctc(d){DB.tc=+d.t;save();botModal(allBots().find(x=>x.id===d.id))},
   cgo(d){startChess(allBots().find(x=>x.id===d.id),d.c,DB.tc)},
-  cre(){const g=G;if(!g)return;if(!g.over&&g.moves.length>1){if(!confirm("¿Abandonar esta partida y empezar otra?"))return;saveGame(g,"*","partida sin terminar",0)}startChess(g.bot,"r",g.tc)},
+  cre(){const g=G;if(!g)return;if(!g.over&&g.moves.length>1){ask("¿Abandonar esta partida y empezar otra?",()=>{if(G!==g)return;if(!g.over)saveGame(g,"*","partida sin terminar",0);startChess(g.bot,"r",g.tc)},{ic:"🔄",ok:"Sí, otra",no:"Seguir jugando"});return}startChess(g.bot,"r",g.tc)},
   cflip(){G.flip=!G.flip;cdraw()},
   sq(d){const g=G,s=+d.s;if(!g||g.over||g.busy||g.anim||CH.turn()!==g.color)return;
     if(g.sel!=null&&g.tg&&g.tg.has(s)){const ms=CH.legal().filter(m=>(m&127)===g.sel&&(m>>7&127)===s);
@@ -3356,7 +3363,7 @@ Object.assign(A,{
   cdraw(){const g=G;if(!g||g.over)return;if(g.moves.length<10){G.quiet=0;sayKey("dno");cdraw();return}
     const ok=g.ev!=null&&(g.ev<=-150||(g.moves.length>=60&&Math.abs(g.ev)<=40));G.quiet=0;
     if(ok)cend("1/2-1/2","acuerdo mutuo","dyes");else{sayKey("dno");cdraw()}},
-  cresign(){const g=G;if(!g||g.over)return;if(g.moves.length<2)return back();if(confirm("¿Seguro que quieres rendirte?"))cend(g.color==="w"?"0-1":"1-0","abandono","resign")},
+  cresign(){const g=G;if(!g||g.over)return;if(g.moves.length<2)return back();ask("¿Seguro que quieres rendirte?",()=>{if(G===g&&!g.over)cend(g.color==="w"?"0-1":"1-0","abandono","resign")},{ic:"🏳️",sub:"La partida contará como derrota.",ok:"Rendirme",no:"Seguir jugando",danger:1})},
   crev(d){$("#modal").innerHTML="";RV=null;go({v:"crev",i:+d.i})},
   rvgo(d){RV.i=+d.i;SND.play("move");rvdraw()},
   rvstep(d){const n=RV.i+ +d.d;if(n<0||n>RV.g.moves.length)return;RV.i=n;SND.play(RV.g.sans[n-1]&&RV.g.sans[n-1].includes("x")&&+d.d>0?"cap":"move");rvdraw()},
@@ -3374,10 +3381,10 @@ Object.assign(A,{
   cemo(d){const b=readDraft();b.av=d.e;b.pt=null;render(true)},
   cgen(d){readDraft().pt=d.p;render(true)},
   cself(){const b=readDraft();b.name=myName();if(DB.prof&&DB.prof.photo){b.av=DB.prof.photo;b.pt=null}else b.pt=myPt()==="user"?"g1":myPt();b.elo=Math.max(LEVELS[0][0],Math.min(LEVELS[LEVELS.length-1][0],Math.round(DB.elo/25)*25));b.style="bal";b.open="var";if(!b.msg.hi)b.msg.hi=["Soy tú. A ver quién gana."];render(true);
-    alert("Listo: le puse tu ELO actual. Sube tu foto y escribe las frases que dirías tú.")},
-  csave(){const b=readDraft();if(!b.name){alert("Ponle un nombre a tu bot.");return}b.custom=1;b.desc=nameOf(C_STYLE,b.style).split(":")[0]+" · apertura "+nameOf(C_OPEN,b.open).toLowerCase();
+    note("Listo: le puse tu ELO actual. Sube tu foto y escribe las frases que dirías tú.","🪞")},
+  csave(){const b=readDraft();if(!b.name){note("Ponle un nombre a tu bot.","✏️");return}b.custom=1;b.desc=nameOf(C_STYLE,b.style).split(":")[0]+" · apertura "+nameOf(C_OPEN,b.open).toLowerCase();
     if(b.id){DB.bots[DB.bots.findIndex(x=>x.id===b.id)]=b}else{b.id="c"+Date.now();DB.bots.push(b)}save();SND.play("ok");back()},
-  cdel(){const b=curV().b;if(confirm("¿Eliminar este bot?")){DB.bots=DB.bots.filter(x=>x.id!==b.id);save();back()}}
+  cdel(){const b=curV().b;ask("¿Eliminar este bot?",()=>{DB.bots=DB.bots.filter(x=>x.id!==b.id);save();back()},{ic:"🗑️",ok:"Eliminar",danger:1})}
 });
 
 /* ============ Ajedrez: lecciones y puzles ============ */
