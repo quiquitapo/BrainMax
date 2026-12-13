@@ -792,6 +792,16 @@ html.bigb .plr.hasb>.bub.lg{font-size:13px}
   html.bigb .chs .mvl{grid-column:2;grid-row:5}
   html.bigb .chs .row3{grid-column:2;grid-row:6;margin-bottom:8px}
 }
+/* PC (pantalla horizontal y alta): tablero centrado como en chess.com, jugadores arriba y abajo, jugadas y botones a la derecha */
+@media (orientation:landscape) and (min-height:600px){
+  html.bigb .chs{grid-template-columns:minmax(0,1fr) var(--bw2,70vh) minmax(0,1fr);grid-template-rows:1fr auto auto auto 1fr;column-gap:24px;padding:0 24px;align-items:stretch}
+  html.bigb .chs .bar{grid-column:3;grid-row:2;align-self:start;margin:0 0 8px;max-width:420px}
+  html.bigb .chs #ptop{grid-column:2;grid-row:2;margin:0 0 6px}
+  html.bigb .chs .bwrap{grid-column:2;grid-row:3;align-self:center;margin:0}
+  html.bigb .chs #pbot{grid-column:2;grid-row:4;margin:6px 0 0}
+  html.bigb .chs .mvl{grid-column:3;grid-row:3;align-self:stretch;max-width:420px;margin:0;flex-wrap:wrap;align-content:flex-start;overflow-y:auto;overflow-x:hidden;max-height:var(--bw2,70vh);font-size:16px;padding:10px 12px}
+  html.bigb .chs .row3{grid-column:3;grid-row:4;align-self:end;max-width:420px;margin:6px 0 0}
+}
 </style>
 </head>
 <body>
@@ -3177,7 +3187,7 @@ function cend(res,why,key){const g=G;if(!g||g.over)return;if(g.tc&&g.ts){g.clk[g
       ${g.say?`<p class="endq">${avatar(g.bot.av,"sm")} «${esc(g.say)}»</p>`:""}
       <p class="elo">Tu ELO: <b>${DB.elo}</b> <span class="${d>=0?"up":"dn"}">${d>=0?"+":""}${d}</span></p>
       <button class="btn full" style="--lv:var(--accent)" data-a="crev" data-i="0">🔍 Revisar la partida</button>
-      <div class="row2" style="margin-top:10px"><button class="btn ghost" data-a="cre">Revancha</button><button class="btn ghost" data-a="clobby">Elegir rival</button></div></div></div>`},600)}
+      <div class="row2" style="margin-top:10px"><button class="btn ghost" data-a="cre">Revancha</button><button class="btn ghost" data-a="clobby">Salir</button></div></div></div>`},600)}
 NAVH.push(v=>{if(v.v!=="chess"){clearInterval(CLK);CLK=null}
   if(G&&v.v!=="chess"&&v.v!=="crev"){if(!G.over&&G.moves.length>1)saveGame(G,"*","partida sin terminar",0);G=null}});
 const gsc=g=>g.res==="*"?-1:g.res==="1/2-1/2"?.5:(g.res==="1-0")===(g.color==="w")?1:0;
@@ -3666,13 +3676,15 @@ startChess=(f=>function(...a){if(DB.bigb)FS.on();return f.apply(this,a)})(startC
 function bigFit(){const c=$(".chs"),w=$("#bwrap");if(!c||!w)return;
   if(!document.documentElement.classList.contains("bigb")){c.style.removeProperty("--bw2");return}
   const H=innerHeight,W=document.documentElement.clientWidth;let s;
-  if(matchMedia("(orientation:landscape)").matches)s=Math.min(H,W*.62);
+  if(matchMedia("(orientation:landscape) and (min-height:600px)").matches){/* PC: tablero al centro, con espacio para los jugadores arriba y abajo y el panel a la derecha */
+    const t=$("#ptop"),b=$("#pbot");s=Math.min(H-(t?t.getBoundingClientRect().height:0)-(b?b.getBoundingClientRect().height:0)-40,W-2*(260+24)-48)}
+  else if(matchMedia("(orientation:landscape)").matches)s=Math.min(H,W*.62);
   else{let used=0;for(const el of c.children)if(el!==w){const r=el.getBoundingClientRect(),st=getComputedStyle(el);
       used+=r.height+(el.id==="ptop"?0:parseFloat(st.marginTop)||0)+(el.id==="pbot"?0:parseFloat(st.marginBottom)||0)}
     s=Math.min(W,H-used-12-6)}
   c.style.setProperty("--bw2",Math.floor(Math.max(200,s))+"px")}
 addEventListener("resize",()=>{if(document.documentElement.classList.contains("bigb"))bigFit()});
-cdraw=(f=>function(){f.apply(this,arguments);if(document.documentElement.classList.contains("bigb"))bigFit()})(cdraw);
+cdraw=(f=>function(){f.apply(this,arguments);if(document.documentElement.classList.contains("bigb")){bigFit();const m=$("#mvl");if(m)m.scrollTop=m.scrollHeight}})(cdraw);
 /* ============ Juegos mentales (debajo de "Aprende algo nuevo") ============ */
 if(!DB.mg)DB.mg={};
 const MGI={/* íconos de línea, mismo estilo que el resto */
