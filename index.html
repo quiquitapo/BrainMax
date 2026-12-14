@@ -4386,7 +4386,7 @@ portrait=(f=>function(k,ex){if(CFPIC[k])return cfImg(k);if(k==="cfmax")return cf
 
 /* ---- El bot ---- */
 SPECIAL.push({id:"cf",name:"Cambia formas",elo:1550,av:"🎭",pt:"cf",cf:1,style:"bal",open:"none",
-  desc:"Cambia de forma cada 2 a 4 jugadas entre 6 rivales. Puede ser Juniper (600), Gambita (1050), Nelson (1300) o Maximiliano (2300), y desde su jugada 10 también Bobby Fischer y Magnus Carlsen, que juegan con Stockfish.",
+  desc:"Cambia de forma cada 2 a 4 jugadas entre 6 rivales. Puede ser Juniper (600), Gambita (1050), Nelson (1300) o Maximiliano (2300), y desde su jugada 10 también Bobby Fischer y Magnus Carlsen, que juegan con Stockfish. Si lo pones en apuros o la partida se alarga, termina como Fischer y luego Magnus.",
   msg:{hi:["¿Contra quién quieres jugar? Da igual: seré todos. 🎭","Hoy no soy uno, soy seis.","Adivina quién seré en la próxima jugada…"],
    chk:["¡Jaque! Esta forma me queda bien.","Jaque. ¿Me reconoces?"],uchk:["Uy, eso dolió… quizá deba cambiar de forma.","Jaque a mí. Anotado."],
    cap:["Esa pieza ya cambió de dueño.","Me la llevo, sea quien sea yo."],lostp:["Esa la perdió mi forma anterior, no yo.","Bah, cambiaré de forma y ya."],
@@ -4399,6 +4399,9 @@ SPECIAL.push({id:"cf",name:"Cambia formas",elo:1550,av:"🎭",pt:"cf",cf:1,style
    win:["Gané. ¿Cuál de mis formas te ganó? 🎭","Seis contra uno… no era justo, lo sé."],lose:["Me ganaste a todos. Increíble.","Ni con seis formas… bien jugado."],
    draw:["Tablas. Mis formas no se ponen de acuerdo."],flagw:["Se te acabó el tiempo."],flagl:["Tantos cambios me hicieron perder el tiempo…"],resign:["¿Te rindes? Ninguna forma lo esperaba."]}});
 startChess=(f=>function(bot,...a){if(bot&&bot.cf)bot=Object.assign({},bot,{pt:"cf"});return f.call(this,bot,...a)})(startChess);
+const CFFIS=CFF.find(f=>f.k==="fis"),CFMAG=CFF.find(f=>f.k==="mag"),CFEND=25;
+/* material desde su lado (peón 1, caballo/alfil 3, torre 5, dama 9) */
+const cfMat=g=>{try{CH.load(g.moves,g.fen);const d=captured().diff;return g.color==="w"?-d:d}catch(e){return 0}};
 /* elige la próxima forma: nunca repite seguida; Fischer y Magnus solo desde su jugada 10 */
 /* peso de cada forma según cómo va la partida (ev = evaluación desde su lado): si va perdiendo solo elige formas de 1300 o más;
    si va ganando de sobra se confía y salen más las formas débiles */
@@ -4408,8 +4411,15 @@ botTurn=(f=>function(){const g=G;if(!g||!g.bot||!g.bot.cf)return f.apply(this,ar
   const t0=Date.now(),bc=g.color==="w"?"b":"w",left=g.tc?clkNow(bc):0,base=350+Math.random()*500,delay=g.tc?Math.min(base,left/80):base;
   const C=g.cfs||(g.cfs={f:null,left:0,k:0});let chg=false;
   /* reflejo de emergencia: si una forma débil lo deja perdiendo, se transforma al instante en una forma fuerte (2300 o más) */
-  let emg=false;if(C.f&&C.left>0&&C.f.elo<2300&&g.ev!=null&&g.ev<=-150){C.left=0;emg=true}
-  if(C.left<=0){C.f=emg?pick(CFF.filter(f=>f.elo>=2300&&f!==C.f&&(!f.late||C.k>=10))):cfPick(C.f,C.k,g.ev);C.left=2+Math.floor(Math.random()*3);chg=true;g.bot.pt=C.f.pt;g.say=(emg?"⚠️ ¡Emergencia! ":"✨ ")+C.f.say;g.sayT=Date.now();g.ex="happy";g.quiet=1}
+  /* fase final: desde su jugada 10, si cae en seria desventaja (evaluación ≤ −2,5 o 3+ puntos de material menos) o al llegar a su
+     jugada 25, pasa sí o sí a Bobby Fischer (4 jugadas) y luego a Magnus Carlsen, y se queda en Magnus hasta el final */
+  if(!C.fin&&C.k>=10){const bad=g.ev!=null&&g.ev<=-250||cfMat(g)<=-3;if(bad||C.k>=CFEND){C.fin=1;C.fl=4;C.why=bad?"bad":"late";C.f=null;C.left=0}}
+  let emg=false;if(!C.fin&&C.f&&C.left>0&&C.f.elo<2300&&g.ev!=null&&g.ev<=-150){C.left=0;emg=true}
+  if(C.fin){const to=F=>{C.f=F;chg=true;g.bot.pt=F.pt;g.sayT=Date.now();g.ex="happy";g.quiet=1};
+    if(C.fin===1&&!C.f){to(CFFIS);g.say=C.why==="bad"?"🔥 ¿Creías que ibas ganando? Se acabaron los juegos: Bobby Fischer… y después Magnus.":"🔥 Suficiente calentamiento. Fase final: Bobby Fischer… y después Magnus."}
+    else if(C.fin===1&&C.fl<=0){C.fin=2;to(CFMAG);g.say="👑 Forma final: Magnus Carlsen. Ya no cambiaré más."}
+    if(C.fin===1)C.fl--;C.left=99}
+  else if(C.left<=0){C.f=emg?pick(CFF.filter(f=>f.elo>=2300&&f!==C.f&&(!f.late||C.k>=10))):cfPick(C.f,C.k,g.ev);C.left=2+Math.floor(Math.random()*3);chg=true;g.bot.pt=C.f.pt;g.say=(emg?"⚠️ ¡Emergencia! ":"✨ ")+C.f.say;g.sayT=Date.now();g.ex="happy";g.quiet=1}
   C.left--;C.k++;const F=C.f;g.busy=true;cdraw();
   const done=(mv,evs)=>setTimeout(()=>{if(G!==g||g.over||curV().v!=="chess")return;g.busy=false;let ev=chg?[]:evs;
       /* cuando el jugador comete un error, se burla: su primer error fue enfrentarse a él */
@@ -4427,7 +4437,7 @@ plRow=(f=>function(who,...a){if(G&&who===G.bot&&who.cf&&G.cfs&&G.cfs.f){const F=
 achList=(f=>function(){const L=f();L.push(["beat_cf","🎭","Metamorfosis","Vence a Cambia formas.",S=>[S.beat.cf?1:0,1]]);return L})(achList);
 V.cbotv=(f=>function(v){const h=f.apply(this,arguments),b=getBot(v.id);if(!b||!b.cf)return h;
   const ab=`<div class="sec">Habilidad especial</div><div class="panel hkab cfab"><b>🎭 Cambio de forma</b>
-    <p>Cada 2 a 4 jugadas se transforma en otro rival, nunca el mismo dos veces seguidas. Si va perdiendo solo elige formas fuertes, y si una forma débil lo deja en problemas se transforma al instante en una fuerte. Si va ganando de sobra se confía y aparecen más las formas débiles: ahí está tu oportunidad. Bobby Fischer y Magnus Carlsen solo aparecen desde su jugada 10 y juegan con Stockfish 19 limitado a su ELO exacto (UCI_Elo oficial).</p>
+    <p>Cada 2 a 4 jugadas se transforma en otro rival, nunca el mismo dos veces seguidas. Si va perdiendo solo elige formas fuertes, y si una forma débil lo deja en problemas se transforma al instante en una fuerte. Si va ganando de sobra se confía y aparecen más las formas débiles: ahí está tu oportunidad. Bobby Fischer y Magnus Carlsen solo aparecen desde su jugada 10 y juegan con Stockfish 19 limitado a su ELO exacto (UCI_Elo oficial). <b>Fase final:</b> desde su jugada 10, si cae en seria desventaja (posición mala o 3 puntos de material menos) o al llegar a su jugada 25, se transforma sí o sí en Bobby Fischer durante 4 jugadas y después en Magnus Carlsen, y ya no cambia más.</p>
     <div class="cfl">${CFF.map(F=>`<div class="cfi">${avatar("🎭","lg",F.pt,"neu")}<span><b>${F.n}</b><small>${F.sf?`Stockfish 19 · ${F.elo}`:F.elo}${F.late?" · desde la jugada 10":""}</small></span></div>`).join("")}</div>
     <p class="muted">Su ELO de ${b.elo} es una estimación por torneos de prueba contra los bots calibrados.</p></div>`;
   return h.replace(/<button class="btn ghost big" data-a="bexp"[^>]*>[\s\S]*?<\/button>/,"").replace('<div class="sec">Perfil de juego</div>',ab+'<div class="sec">Perfil de juego</div>')})(V.cbotv);
