@@ -981,6 +981,23 @@ html .board .pc.b svg.holo,html .hkprev .pc.b svg.holo{filter:drop-shadow(0 1.5p
 .gfx .cyimg{width:100%;max-width:420px;border:0}
 .gfx:has(.cyimg){padding:6px}
 .cyimg .cyo{paint-order:stroke;stroke:var(--surface2);stroke-width:4px;stroke-linejoin:round}
+/* Aperturas */
+.copx{margin:10px 0 4px}
+.copf{margin:10px 0 2px}
+p.copd{margin:2px 2px 8px;font-size:13px}
+.copr small .mono{font-size:11.5px;opacity:.9}
+.coptags{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 10px}
+.copctl{display:flex;gap:6px;margin:10px 0 6px}
+.copctl .btn{flex:1;padding:10px 4px;min-width:0}
+.copctl .btn:nth-child(3){flex:2.4}
+.copml{display:flex;flex-wrap:wrap;gap:5px;margin:4px 0 12px}
+.copm{font:600 13px var(--mono);padding:5px 8px;border-radius:9px;border:1px solid var(--line);background:var(--surface);color:var(--muted);opacity:.65}
+.copm.me{border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.copm.on{opacity:1;color:var(--text)}
+.copm.cur{background:var(--accent);border-color:var(--accent);color:#fff}
+.copsum{margin-top:12px}
+.copsum>b{display:block;margin-bottom:6px}
+.copsum .tr{display:flex;justify-content:space-between;gap:12px;align-items:center}.copsum .tr span{flex:1}
 </style>
 </head>
 <body>
@@ -4629,6 +4646,201 @@ plRow=(f=>function(who,...a){const h=f.call(this,who,...a),g=G;
   if(!g||who!==g.bot||!g.bot.cf||!g.cfMT)return h;const el=Date.now()-g.cfMT;if(el<0||el>=CFMD)return h;
   const old=g.cfOld&&g.cfOld!==g.bot.pt?`<span class="cfo">${avatar("🎭","",g.cfOld)}</span>`:"";
   return h.replace('<span class="avf">',`<span class="avf cfm" style="--cfd:-${el}ms">${old}<i class="cfr"></i><i class="cff2"></i>`)})(plRow);
+/* ============ Ajedrez: aperturas con blancas y con negras (normales y gambitos) + práctica de memoria ============ */
+if(!DB.opn)DB.opn={};
+/* s: lado que aprendes · g: 1 = gambito · l: línea en coordenadas · vs: qué responde el rival */
+const COPN=[
+/* ---------------- Blancas: normales ---------------- */
+{id:"italiana",s:"w",g:0,n:"Italiana (Giuoco Piano)",l:"e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 c2c3 g8f6 d2d3 d7d6 e1g1 e8g8",vs:"Contra 1…e5",
+ d:"Una de las aperturas más antiguas y la mejor para empezar. Desarrollas rápido, apuntas al punto débil f7 y enrocas pronto. Es tranquila y sólida: no arriesgas nada.",
+ p:["El alfil en c4 apunta a f7, la casilla más débil de las negras.","c3 prepara el avance d4 para ocupar el centro más adelante.","Enroca pronto: el rey queda seguro y la torre entra en juego."]},
+{id:"espanola",s:"w",g:0,n:"Española (Ruy López)",l:"e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 d7d6 c2c3 e8g8 h2h3",vs:"Contra 1…e5",
+ d:"La apertura favorita de los campeones del mundo. El alfil en b5 presiona al caballo que defiende el peón de e5, y las blancas construyen con calma un centro fuerte.",
+ p:["Ab5 ataca al defensor de e5: es una presión indirecta, no una amenaza inmediata.","Te1 defiende el peón de e4 después de enrocar.","c3 y h3 preparan d4 sin que …Ag4 moleste al caballo."]},
+{id:"escocesa",s:"w",g:0,n:"Escocesa",l:"e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 g8f6 d4c6 b7c6 e4e5 d8e7 d1e2 f6d5 c2c4",vs:"Contra 1…e5",
+ d:"En vez de maniobrar, abres el centro de inmediato con d4. Es directa y fácil de entender: ganas espacio y las piezas salen solas.",
+ p:["3.d4 rompe el centro en la tercera jugada.","Tras Cxc6 bxc6 las negras quedan con peones doblados.","e5 echa al caballo y gana espacio; c4 lo saca de d5."]},
+{id:"londres",s:"w",g:0,n:"Sistema Londres",l:"d2d4 d7d5 c1f4 g8f6 e2e3 e7e6 g1f3 c7c5 c2c3 b8c6 b1d2 f8d6 f4g3 e8g8 f1d3",vs:"Contra 1…d5",
+ d:"Un «sistema»: colocas las piezas casi igual sin importar lo que haga el rival. Es muy sólido y perfecto si no quieres estudiar mucha teoría.",
+ p:["Saca el alfil a f4 ANTES de jugar e3, para que no quede encerrado.","Los peones d4, e3 y c3 forman una cadena muy sólida.","Ag3 evita cambiar tu alfil y mantiene la estructura."]},
+{id:"inglesa",s:"w",g:0,n:"Inglesa",l:"c2c4 e7e5 b1c3 g8f6 g2g3 d7d5 c4d5 f6d5 f1g2 d5b6 g1f3 b8c6 e1g1",vs:"Contra 1…e5",
+ d:"Empiezas por el flanco con c4 y controlas el centro desde lejos. Es como jugar una Siciliana con un tiempo de más.",
+ p:["c4 controla la casilla d5 desde el costado.","El alfil en g2 (fianchetto) domina la gran diagonal.","Cambias en d5 para presionar al caballo con tus piezas."]},
+/* ---------------- Blancas: gambitos ---------------- */
+{id:"gdama",s:"w",g:1,n:"Gambito de dama",l:"d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8g8 g1f3 h7h6 g5h4 b7b6",vs:"Contra 1…d5",
+ d:"Ofreces el peón de c4 para alejar al peón negro de d5 del centro. Se llama gambito, pero no es un sacrificio real: si las negras lo toman, lo recuperas fácil. En esta línea lo rehúsan con …e6.",
+ p:["c4 ataca d5: si las negras capturan, pierden su peón central.","Ag5 clava al caballo de f6, que defiende d5.","Desarrollo normal: e3, Cf3 y luego enroque."]},
+{id:"grey",s:"w",g:1,n:"Gambito de rey",l:"e2e4 e7e5 f2f4 e5f4 g1f3 g7g5 h2h4 g5g4 f3e5 g8f6 d2d4 d7d6 e5d3 f6e4 c1f4",vs:"Contra 1…e5 (aceptado)",
+ d:"El gambito más romántico: entregas el peón de f4 para abrir la columna f y quedarte con el centro. Lleva a partidas muy afiladas, llenas de ataques.",
+ p:["f4 ofrece un peón para desviar el peón de e5 y abrir la columna f.","h4 ataca la cadena de peones negros del flanco de rey.","Axf4 recupera el peón con un desarrollo excelente."]},
+{id:"evans",s:"w",g:1,n:"Gambito Evans",l:"e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 b2b4 c5b4 c2c3 b4a5 d2d4 e5d4 e1g1",vs:"Contra la Italiana (3…Ac5)",
+ d:"Una Italiana con picante: entregas el peón de b4 para ganar tiempos con c3 y d4, y atacar rápido al rey negro.",
+ p:["b4 ataca al alfil: si lo toma, c3 lo echa con tiempo.","c3 y d4 construyen un centro enorme.","Enroca y abre líneas: tienes ventaja de desarrollo por el peón."]},
+{id:"morra",s:"w",g:1,n:"Gambito Smith-Morra",l:"e2e4 c7c5 d2d4 c5d4 c2c3 d4c3 b1c3 b8c6 g1f3 d7d6 f1c4 e7e6 e1g1 g8f6 d1e2 f8e7 f1d1",vs:"Contra la Siciliana (1…c5)",
+ d:"Un arma contra la Siciliana: das un peón y a cambio todas tus piezas salen rápido hacia el centro, con presión en la columna d.",
+ p:["c3 ofrece el peón; tras …dxc3 Cxc3 el caballo sale con tiempo.","Ac4 apunta a f7 y a e6.","De2 y Td1 ponen presión sobre el peón de d6."]},
+{id:"danes",s:"w",g:1,n:"Gambito danés",l:"e2e4 e7e5 d2d4 e5d4 c2c3 d4c3 f1c4 c3b2 c1b2 d7d6 g1f3 b8c6 e1g1",vs:"Contra 1…e5 2…exd4",
+ d:"Entregas DOS peones a cambio de dos alfiles que apuntan directo al rey negro. Es muy agresivo y perfecto para partidas rápidas.",
+ p:["c3 y Ac4 ofrecen peones para abrir líneas.","Tras Axb2, tus dos alfiles miran a f7 y g7.","Enroca rápido: tu desarrollo vale más que los peones."]},
+/* ---------------- Negras: normales ---------------- */
+{id:"najdorf",s:"b",g:0,n:"Siciliana Najdorf",l:"e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 c1e3 e7e5 d4b3 c8e6 f2f3 f8e7 d1d2 e8g8",vs:"Contra 1.e4",
+ d:"La defensa favorita de Fischer y Kasparov. Con 1…c5 luchas por el centro desde el costado y buscas ganar, no solo defenderte.",
+ p:["1…c5 ataca d4 sin copiar a las blancas.","…a6 (la jugada Najdorf) evita que un caballo o alfil vaya a b5.","…e5 y …Ae6 controlan d5, la casilla clave."]},
+{id:"francesa",s:"b",g:0,n:"Francesa (variante del avance)",l:"e2e4 e7e6 d2d4 d7d5 e4e5 c7c5 c2c3 b8c6 g1f3 d8b6 a2a3 c5c4",vs:"Contra 1.e4",
+ d:"Primero preparas …d5 con …e6 y luego atacas la cadena de peones blanca por la base. Es sólida y tiene planes muy claros.",
+ p:["…e6 prepara …d5 para disputar el centro.","…c5 ataca la base de la cadena de peones (d4).","…Db6 suma presión sobre d4 y b2."]},
+{id:"carokann",s:"b",g:0,n:"Caro-Kann (clásica)",l:"e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 c8f5 e4g3 f5g6 h2h4 h7h6 g1f3 b8d7 h4h5 g6h7",vs:"Contra 1.e4",
+ d:"Muy sólida: preparas …d5 con …c6, así tu alfil de casillas claras sale ANTES de cerrar la cadena con …e6. Ideal si te gustan las posiciones seguras.",
+ p:["…c6 apoya …d5 sin encerrar al alfil.","…Af5 saca el alfil «bueno» con tiempo.","…h6 da una casilla de escape al alfil cuando lo persiguen."]},
+{id:"escandinava",s:"b",g:0,n:"Escandinava",l:"e2e4 d7d5 e4d5 d8d5 b1c3 d5a5 d2d4 g8f6 g1f3 c7c6 f1c4 c8f5",vs:"Contra 1.e4",
+ d:"Atacas el peón de e4 en la primera jugada. Es fácil de aprender porque las blancas casi siempre llegan a la misma posición.",
+ p:["1…d5 ataca e4 de inmediato.","La dama se retira a a5, donde no la molestan fácilmente.","…c6 y …Af5 dan una posición sólida y cómoda."]},
+{id:"ortodoxa",s:"b",g:0,n:"Gambito de dama rehusado",l:"d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8g8 g1f3 b8d7",vs:"Contra 1.d4 y 2.c4",
+ d:"La respuesta clásica al Gambito de dama: no tomas el peón y mantienes tu peón firme en d5 con …e6. Sólida como una roca.",
+ p:["…e6 defiende d5 y no entregas el centro.","…Ae7 rompe la clavada del alfil de g5.","Enroca pronto y luego libera el juego con …c5 o …dxc4."]},
+{id:"indiarey",s:"b",g:0,n:"India de rey",l:"d2d4 g8f6 c2c4 g7g6 b1c3 f8g7 e2e4 d7d6 g1f3 e8g8 f1e2 e7e5 e1g1 b8c6 d4d5 c6e7",vs:"Contra 1.d4",
+ d:"Dejas que las blancas ocupen el centro y luego lo atacas. Es una defensa de contraataque: muy rica para jugar a ganar.",
+ p:["El alfil en g7 (fianchetto) mira al centro desde lejos.","…e5 golpea el centro blanco.","Si las blancas cierran con d5, atacas en el flanco de rey con …f5."]},
+{id:"eslava",s:"b",g:0,n:"Eslava",l:"d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 d5c4 a2a4 c8f5 e2e3 e7e6 f1c4 f8b4 e1g1 e8g8",vs:"Contra 1.d4 y 2.c4",
+ d:"Defiendes d5 con …c6 y mantienes libre el camino de tu alfil. Combina solidez con un desarrollo muy cómodo.",
+ p:["…c6 defiende d5 sin encerrar al alfil de c8.","…dxc4 y …Af5: tomas el peón y sacas el alfil antes de …e6.","…Ab4 clava al caballo y enrocas."]},
+/* ---------------- Negras: gambitos ---------------- */
+{id:"doscaballos",s:"b",g:1,n:"Dos caballos (gambito de peón)",l:"e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 f3g5 d7d5 e4d5 c6a5 c4b5 c7c6 d5c6 b7c6 b5e2 h7h6 g5f3 e5e4 f3e5",vs:"Contra la Italiana (3.Ac4)",
+ d:"Contra la Italiana contraatacas con …Cf6. Si las blancas atacan f7 con Cg5, entregas un peón y a cambio ganas muchos tiempos echando a sus piezas.",
+ p:["…d5 bloquea al alfil de c4 y defiende f7.","…Ca5 ataca al alfil; …c6 y …h6 echan a las piezas con tiempo.","…e4 gana espacio: tu desarrollo compensa el peón."]},
+{id:"schliemann",s:"b",g:1,n:"Gambito Schliemann",l:"e2e4 e7e5 g1f3 b8c6 f1b5 f7f5 b1c3 f5e4 c3e4 d7d5 f3e5 d5e4 e5c6 d8g5",vs:"Contra la Española (3.Ab5)",
+ d:"Contra la Española respondes con …f5: un contragolpe agresivo que abre la columna f. Las partidas se vuelven tácticas desde el principio.",
+ p:["…f5 ataca e4 de inmediato.","…d5 echa al caballo de e4 y ocupa el centro.","…Dg5 ataca g2 y al caballo de c6 a la vez."]},
+{id:"falkbeer",s:"b",g:1,n:"Contragambito Falkbeer",l:"e2e4 e7e5 f2f4 d7d5 e4d5 e5e4 d2d3 g8f6 d3e4 f6e4 g1f3 f8c5 d1e2 c8f5",vs:"Contra el Gambito de rey (2.f4)",
+ d:"La mejor manera de castigar el Gambito de rey: en vez de aceptar el peón, entregas uno tú para abrir el centro y sacar las piezas antes.",
+ p:["…d5 contraataca en vez de tomar el peón de f4.","…e4 incomoda el desarrollo del caballo blanco.","…Ac5 y …Af5: piezas activas apuntando al rey blanco."]},
+{id:"albin",s:"b",g:1,n:"Contragambito Albin",l:"d2d4 d7d5 c2c4 e7e5 d4e5 d5d4 g1f3 b8c6 g2g3 c8g4 f1g2 d8d7 e1g1 e8c8",vs:"Contra el Gambito de dama (2.c4)",
+ d:"Contra el Gambito de dama respondes con otro gambito: das el peón de e5 y tu peón de d4 se convierte en una cuña que molesta a las blancas.",
+ p:["…e5 entrega un peón y …d4 gana espacio.","El peón de d4 corta el desarrollo blanco.","Enroque largo (…0-0-0) y ataque con piezas."]},
+{id:"budapest",s:"b",g:1,n:"Gambito Budapest",l:"d2d4 g8f6 c2c4 e7e5 d4e5 f6g4 c1f4 b8c6 g1f3 f8b4 b1d2 d8e7 a2a3 g4e5 f3e5 c6e5 e2e3 b4d2 d1d2 d7d6",vs:"Contra 1.d4 y 2.c4",
+ d:"Sorprendes con …e5 y luego recuperas el peón con los caballos. Tiene trampas famosas: si en la jugada 8 las blancas toman el alfil con axb4??, …Cd3 es jaque mate.",
+ p:["…e5 y …Cg4: el peón de e5 queda atacado.","…Ab4+ y …De7 suman presión: el peón cae.","Recuperas el peón con piezas activas y sin debilidades."]},
+{id:"benko",s:"b",g:1,n:"Gambito Benko",l:"d2d4 g8f6 c2c4 c7c5 d4d5 b7b5 c4b5 a7a6 b5a6 c8a6 b1c3 d7d6 e2e4 a6f1 e1f1 g7g6 g1f3 f8g7",vs:"Contra 1.d4 y 2.c4",
+ d:"Entregas un peón del flanco de dama para abrir las columnas a y b. Durante toda la partida tus torres y tu alfil de g7 presionan ese lado.",
+ p:["…b5 y …a6 ofrecen un peón para abrir columnas.","…Axf1 deja al rey blanco sin enroque.","Alfil en g7 y torres en a8 y b8: presión constante."]}];
+const copById=id=>COPN.find(o=>o.id===id);
+const copLine=o=>o.l.split(" ");
+/* jugadas en notación (SAN) de una línea */
+function copSans(o){if(o._s)return o._s;CH.reset();const s=[];for(const c of copLine(o)){const m=CH.find(c);if(!m){s.push("?");break}s.push(CH.san(m));CH.make(m)}CH.reset();return o._s=s}
+const copNum=(i,s)=>i%2?`${(i>>1)+1}…${s}`:`${(i>>1)+1}.${s}`;
+const copTxt=(o,n)=>copSans(o).slice(0,n).map((s,i)=>i%2?s:`${(i>>1)+1}.${s}`).join(" ");
+const copMy=o=>copLine(o).filter((_,i)=>(i%2===0)===(o.s==="w")).length;
+const copDone=id=>DB.opn[id]&&DB.opn[id].m;
+const copSide=s=>s==="w"?"⚪ Blancas":"⚫ Negras";
+
+/* ---- Lista por color ---- */
+V.copl=v=>{const s=v.s||"w",f=v.f||"all",L=COPN.filter(o=>o.s===s),dn=L.filter(o=>copDone(o.id)).length;
+  const row=o=>{const r=DB.opn[o.id];return`<button class="lrow copr" data-a="copen" data-id="${o.id}"><span>${o.g?"💥":"♟️"}</span><div><b>${esc(o.n)}</b><small>${esc(o.vs)} · ${esc(copTxt(o,4))}…</small></div>${copDone(o.id)?`<em class="okm">✓</em>`:r?`<em class="synp">${r.b}✗</em>`:`<em class="chev"></em>`}</button>`};
+  const grp=(t,ic,arr,desc)=>arr.length?`<div class="sec">${ic} ${t} · ${arr.length}</div><p class="muted copd">${desc}</p>`+arr.map(row).join(""):"";
+  return`${head(s==="w"?"⚪ Aperturas con blancas":"⚫ Aperturas con negras")}
+  <p class="muted">${s==="w"?"Tú mueves primero. Elige un plan para las primeras jugadas.":"Respondes a la primera jugada de las blancas. Cada defensa sirve contra una jugada distinta."} Aprende la línea en el tablero y después juégala <b>de memoria</b>. Dominadas: <b>${dn} de ${L.length}</b>.</p>
+  <button class="btn full copx" style="--lv:var(--accent)" data-a="copexam" data-s="${s}">🧠 Partida de memoria · 5 aperturas al azar</button>
+  <div class="chips copf">${[["all","Todas"],["n","♟️ Normales"],["g","💥 Gambitos"]].map(([k,t])=>`<button class="chip ${f===k?"on":""}" data-a="copfil" data-f="${k}">${t}</button>`).join("")}</div>
+  ${f!=="g"?grp("Normales","♟️",L.filter(o=>!o.g),"Aperturas sólidas: desarrollas las piezas sin entregar material."):""}
+  ${f!=="n"?grp("Gambitos","💥",L.filter(o=>o.g),"Entregas un peón (a veces más) a cambio de desarrollo rápido, iniciativa o ataque."):""}`};
+
+/* ---- Ficha de una apertura: explicación + tablero paso a paso ---- */
+let COPV=null;
+V.copd=v=>{const o=copById(v.id);if(!o)return V.copl({s:"w"});const S=copSans(o),r=DB.opn[o.id];COPV={id:o.id,k:S.length,tok:0};
+  return`${head(esc(o.n))}<div class="coptags"><span class="tag" style="--lv:${o.s==="w"?"#e5e7eb":"#64748b"}">${copSide(o.s)}</span><span class="tag" style="--lv:${o.g?"#f97316":"#22c55e"}">${o.g?"💥 Gambito":"♟️ Normal"}</span><span class="tag" style="--lv:var(--accent)">${esc(o.vs)}</span></div>
+  <div class="lesson"><p>${esc(o.d)}</p><h3>Ideas clave</h3><ul>${o.p.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>
+  <div class="board" id="bd"></div>
+  <div class="copctl"><button class="btn ghost" data-a="copst" data-k="0" aria-label="Inicio">⏮</button><button class="btn ghost" data-a="copst" data-k="-1" aria-label="Atrás">◀</button><button class="btn ghost" data-a="copplay">▶ Ver la línea</button><button class="btn ghost" data-a="copst" data-k="+1" aria-label="Adelante">▶</button><button class="btn ghost" data-a="copst" data-k="${S.length}" aria-label="Final">⏭</button></div>
+  <div class="copml" id="copml"></div>
+  <div class="sec">Practicar</div>
+  ${r?`<p class="muted copd">Intentos de memoria: ${r.n} · Mejor resultado: ${r.b===0?"sin errores ✓":r.b+" error"+(r.b>1?"es":"")}</p>`:""}
+  <div class="row2"><button class="btn ghost" data-a="coptrain" data-id="${o.id}" data-m="g">👣 Con guía</button><button class="btn" style="--lv:var(--accent)" data-a="coptrain" data-id="${o.id}" data-m="m">🧠 De memoria</button></div>`};
+function copDraw(){const V0=COPV;if(!V0||!$("#copml"))return;const o=copById(V0.id),L=copLine(o),S=copSans(o);CH.reset();let last=null;
+  for(let i=0;i<V0.k;i++){const m=CH.find(L[i]);CH.make(m);last=[m&127,m>>7&127]}
+  $("#bd").innerHTML=boardHTML({flip:o.s==="b",last,chk:CH.inCheck()?CH.king():-1,act:"none"});
+  $("#copml").innerHTML=S.map((s,i)=>`<button class="copm ${i<V0.k?"on":""} ${i===V0.k-1?"cur":""} ${(i%2===0)===(o.s==="w")?"me":""}" data-a="copst" data-k="${i+1}">${copNum(i,s)}</button>`).join("")}
+AFTER.copd=()=>copDraw();
+
+/* ---- Práctica: juegas tu lado de memoria; el rival responde según la línea ---- */
+let OT=null;
+const otLive=z=>OT===z&&curV().v==="copt"&&!!$("#otmsg");
+function otStart(id,mode,q,qi,res){const o=copById(id);CH.reset();
+  OT={id,mode,ply:0,err:0,shown:0,tries:0,sel:null,tg:null,last:null,hint:-1,state:"auto",msg:"",tok:Date.now(),q:q||null,qi:qi||0,res:res||[],color:o.s};
+  if(curV().v==="copt")render(true);else go({v:"copt",id})}
+V.copt=()=>{const z=OT,o=copById(z.id);return`<div class="chs">${head(z.q?`🧠 Partida de memoria ${z.qi+1}/${z.q.length}`:z.mode==="m"?"🧠 De memoria":"👣 Con guía")}
+  <div class="pzh"><span><b>${esc(o.n)}</b> <small class="muted">${copSide(o.s)}</small></span><span class="muted" id="otprog"></span></div>
+  <div class="pzmsg" id="otmsg"></div><div class="board" id="bd"></div><div id="otbt" class="pzbt"></div><div id="otres"></div></div>`};
+function otDraw(){const z=OT;if(!z||!otLive(z))return;const o=copById(z.id),L=copLine(o),S=copSans(o),mine=(z.ply%2===0)===(o.s==="w");
+  $("#bd").innerHTML=boardHTML({flip:o.s==="b",sel:z.sel,tg:z.tg,last:z.last,chk:CH.inCheck()?CH.king():-1,hint:z.hint,act:"otq"});
+  const myDone=L.slice(0,z.ply).filter((_,i)=>(i%2===0)===(o.s==="w")).length;
+  $("#otprog").textContent=`Tu jugada ${Math.min(myDone+(z.state==="done"?0:1),copMy(o))} de ${copMy(o)} · ${z.err} error${z.err===1?"":"es"}`;
+  const next=z.ply<L.length?copNum(z.ply,S[z.ply]):"";
+  const name=`la ${esc(o.n)}`;
+  const msgs={auto:"El rival juega…",
+    play:z.mode==="g"?`Juega <b>${next}</b>`:z.ply===0?`Empieza: juega ${name} de memoria`:"Tu turno: ¿cuál es la siguiente jugada?",
+    wrong:`<span class="ko">✗ Esa no es la jugada de la apertura.</span> Inténtalo otra vez${z.tries>=2&&z.mode==="m"?" (te marco la pieza que va)":""}`,
+    ok:`<span class="ok">✓ Bien.</span> ${z.mode==="g"&&next?`Ahora el rival…`:"Sigue…"}`,
+    done:z.err===0&&!z.shown?`<span class="ok">✓ ¡Perfecta${z.mode==="m"?" de memoria":""}!</span> Jugaste toda la línea sin errores.`:`<span class="ok">✓ Línea completa.</span> ${z.err} error${z.err===1?"":"es"}${z.shown?` · ${z.shown} jugada${z.shown>1?"s":""} vista${z.shown>1?"s":""}`:""}`};
+  $("#otmsg").innerHTML=`<div class="pzm ${z.state==="done"?"solved":z.msg||z.state}">${msgs[z.msg||z.state]||""}${z.state==="done"?`<small>${esc(o.n)} · <span class="mono">${esc(copTxt(o,99))}</span></small>`:""}</div>`;
+  const lastQ=z.q&&z.qi>=z.q.length-1;
+  $("#otbt").innerHTML=z.state==="done"
+    ?(z.q?`<button class="btn" style="--lv:var(--accent)" data-a="otnext">${lastQ?"Ver resultado":"Siguiente apertura ▶"}</button><button class="btn ghost" data-a="otretry">↺ Repetir</button>`
+      :`<button class="btn" style="--lv:var(--accent)" data-a="otretry">↺ Repetir</button><button class="btn ghost" data-a="otgame">♟️ Seguir la partida contra un bot</button>`)
+    :`<button class="btn ghost" data-a="othint" ${z.state!=="play"?"disabled":""}>💡 Pista</button><button class="btn ghost" data-a="otshow" ${z.state!=="play"?"disabled":""}>👁 Ver jugada</button>`;
+  if(z.state==="done"&&z.q&&lastQ&&z.sum)$("#otres").innerHTML=z.sum}
+AFTER.copt=()=>{otDraw();otAuto()};
+/* jugada automática del rival (o la tuya si pediste verla) */
+function otAuto(){const z=OT;if(!z||z.state==="done")return;const o=copById(z.id),L=copLine(o);
+  if(z.ply>=L.length)return otFinish();
+  const mine=(z.ply%2===0)===(o.s==="w");if(mine){z.state="play";if(z.mode==="g")z.hint=sqOf(L[z.ply]);otDraw();return}
+  z.state="auto";otDraw();const tok=z.tok;
+  setTimeout(()=>{if(!otLive(z)||z.tok!==tok)return;otMove(CH.find(L[z.ply]),()=>{z.msg="";otAuto()})},z.ply?550:700)}
+function otMove(m,cb){const z=OT,tok=z.tok;slide(m,copById(z.id).s==="b",()=>{if(!otLive(z)||z.tok!==tok)return;const cap=CH.at(m>>7&127);CH.make(m);z.last=[m&127,m>>7&127];z.ply++;
+  SND.play(CH.inCheck()?"check":(m>>17)===2?"castle":cap?"cap":"move");otDraw();cb&&cb()})}
+function otTry(m){const z=OT,o=copById(z.id),want=copLine(o)[z.ply];z.sel=null;z.tg=null;
+  if(CH.coord(m)!==want){z.err++;z.tries++;z.msg="wrong";SND.play("bad");if(z.tries>=2)z.hint=sqOf(want);otDraw();
+    const el=$(`#bd [data-s="${m>>7&127}"]`);if(el)el.classList.add("bad");return}
+  z.tries=0;z.hint=-1;z.msg="ok";z.state="auto";otMove(m,()=>setTimeout(()=>{if(otLive(z)){z.msg="";otAuto()}},250))}
+function otFinish(){const z=OT,o=copById(z.id);z.state="done";z.msg="";z.hint=-1;
+  const clean=z.err===0&&!z.shown;
+  if(z.mode==="m"){const r=DB.opn[o.id]||{n:0,b:99,m:0};r.n++;r.b=Math.min(r.b,z.err+z.shown);if(clean)r.m=1;DB.opn[o.id]=r;save()}
+  if(z.q){z.res[z.qi]={id:o.id,e:z.err+z.shown};
+    if(z.qi>=z.q.length-1){const ok=z.res.filter(r=>r.e===0).length;
+      z.sum=`<div class="panel copsum"><b>Resultado: ${ok} de ${z.q.length} perfectas</b>${z.res.map(r=>`<div class="tr"><span>${esc(copById(r.id).n)}</span><b class="${r.e?"":"ok"}">${r.e?r.e+" ✗":"✓"}</b></div>`).join("")}</div>`}}
+  SND.play(clean?"win":"ok");if(clean)confetti();otDraw()}
+/* elige un bot normal con un ELO parecido al tuyo */
+function copBot(){const L=BOTS.filter(b=>!b.sf&&!b.hidden&&b.elo);return L.slice().sort((a,b)=>Math.abs(a.elo-DB.elo)-Math.abs(b.elo-DB.elo))[0]||L[0]}
+Object.assign(A,{
+  copl(d){go({v:"copl",s:d.s})},
+  copfil(d){const v=curV();v.f=d.f;render(true)},
+  copen(d){go({v:"copd",id:d.id})},
+  copst(d){if(!COPV)return;const o=copById(COPV.id),n=copSans(o).length;COPV.tok++;
+    COPV.k=d.k==="+1"?Math.min(n,COPV.k+1):d.k==="-1"?Math.max(0,COPV.k-1):Math.max(0,Math.min(n,+d.k));SND.play("tap");copDraw()},
+  copplay(){if(!COPV)return;const V0=COPV,tok=++V0.tok,vw=curV(),n=copSans(copById(V0.id)).length;V0.k=0;copDraw();
+    const step=()=>{if(COPV!==V0||V0.tok!==tok||curV()!==vw||!$("#copml")||V0.k>=n)return;V0.k++;copDraw();SND.play("move");setTimeout(step,850)};setTimeout(step,600)},
+  coptrain(d){otStart(d.id,d.m)},
+  copexam(d){const q=shuf(COPN.filter(o=>o.s===d.s)).slice(0,5).map(o=>o.id);otStart(q[0],"m",q,0,[])},
+  otq(d){const z=OT,s=+d.s;if(!z||z.state!=="play")return;
+    if(z.sel!=null&&z.tg&&z.tg.has(s)){const ms=CH.legal().filter(m=>(m&127)===z.sel&&(m>>7&127)===s);return otTry(ms.find(m=>(m>>14&7)===5)||ms[0])}
+    const p=CH.at(s);if(p&&(p&8?"b":"w")===z.color&&z.sel!==s){z.sel=s;z.tg=new Set(CH.legal().filter(m=>(m&127)===s).map(m=>m>>7&127));SND.play("tap")}else{z.sel=null;z.tg=null}
+    if(z.msg==="wrong"||z.msg==="ok")z.msg="";otDraw()},
+  othint(){const z=OT;if(!z||z.state!=="play")return;z.hint=sqOf(copLine(copById(z.id))[z.ply]);SND.play("tap");otDraw()},
+  otshow(){const z=OT;if(!z||z.state!=="play")return;z.shown++;z.state="auto";z.sel=null;z.tg=null;z.hint=-1;z.msg="";z.tries=0;
+    otMove(CH.find(copLine(copById(z.id))[z.ply]),()=>setTimeout(()=>{if(otLive(z))otAuto()},250))},
+  otretry(){const z=OT;otStart(z.id,z.mode)},
+  otnext(){const z=OT;if(!z.q)return;if(z.qi>=z.q.length-1){$("#otres").scrollIntoView({behavior:"smooth"});return}otStart(z.q[z.qi+1],"m",z.q,z.qi+1,z.res)},
+  /* partida de ejemplo: sigue desde el final de la apertura contra un bot, sin reloj */
+  otgame(){const z=OT,o=copById(z.id),L=copLine(o),bot=copBot();startChess(bot,o.s,0);
+    CH.reset();const sans=[],keys=[CH.key()];let last=null;for(const c of L){const m=CH.find(c);sans.push(CH.san(m));CH.make(m);keys.push(CH.key());last=[m&127,m>>7&127]}
+    G=Object.assign({},G,{moves:L.slice(),sans,keys,last,busy:false,scr:null});
+    toast(`Partida contra ${bot.name} desde la ${o.n}`);render(true)}});
+Object.assign(PARENT,{copl:"clearn",copd:"copl",copt:"copd"});
+/* en Aprender: sección de aperturas */
+V.clearn=(f=>()=>{const h=f(),tot=s=>COPN.filter(o=>o.s===s),dn=s=>tot(s).filter(o=>copDone(o.id)).length;
+  const blk=`<div class="sec">Aperturas</div>
+  <button class="lrow" data-a="copl" data-s="w"><span>⚪</span><div><b>Aperturas con blancas</b><small>${tot("w").filter(o=>!o.g).length} normales y ${tot("w").filter(o=>o.g).length} gambitos · dominadas ${dn("w")}/${tot("w").length}</small></div><em class="chev"></em></button>
+  <button class="lrow" data-a="copl" data-s="b"><span>⚫</span><div><b>Aperturas con negras</b><small>${tot("b").filter(o=>!o.g).length} normales y ${tot("b").filter(o=>o.g).length} gambitos · dominadas ${dn("b")}/${tot("b").length}</small></div><em class="chev"></em></button>`;
+  const i=h.indexOf('<div class="sec">Lecciones de táctica</div>');return i>=0?h.slice(0,i)+blk+h.slice(i):h+blk})(V.clearn);
 /* ============ Ciberseguridad: definiciones (con buscador e imagen) y preguntas ============ */
 /* ---- Dibujos: íconos de 40×40 y plantillas (flujo, direcciones, secuencias, capas) ---- */
 const CYC={tx:"var(--text)",mu:"var(--muted)",bg:"var(--surface2)",bl:"#3b82f6",gr:"#22c55e",rd:"#ef4444",ye:"#eab308",pu:"#a855f7",cy:"#06b6d4",or:"#f97316"};
