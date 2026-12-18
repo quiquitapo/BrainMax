@@ -998,6 +998,121 @@ p.copd{margin:2px 2px 8px;font-size:13px}
 .copsum{margin-top:12px}
 .copsum>b{display:block;margin-bottom:6px}
 .copsum .tr{display:flex;justify-content:space-between;gap:12px;align-items:center}.copsum .tr span{flex:1}
+/* ==SALUD-CSS== */
+/* ============ Salud ============ */
+:root{--sfb:color-mix(in srgb,var(--text) 90%,transparent);--sff:color-mix(in srgb,var(--text) 42%,var(--surface));--sfh:#f97316;--sfe:color-mix(in srgb,var(--muted) 70%,#8a6a40);--sfg:color-mix(in srgb,var(--muted) 45%,transparent);--sfbg:var(--surface);
+  --fsk:#f1c6a6;--fsk2:#dfa985;--fhair:#3a2a20;--fblush:rgba(232,110,100,.32);--fline:#a8705a}
+html.pro{--sfh:#e58a4b;--sfb:#e7ece2;--sff:#76836f}
+.tabs div{grid-template-columns:repeat(5,1fr)}
+.slv{padding-bottom:8px}
+.slv .bar h2{font-size:22px}
+.sfig{display:block;width:100%;height:auto}
+.slhero{background:radial-gradient(120% 120% at 100% 0%,rgba(229,138,75,.16),transparent 60%),var(--surface);border:1px solid var(--line);border-radius:20px;padding:14px;margin-bottom:14px}
+.slhm{display:flex;gap:12px;align-items:center}
+.slhmb{display:flex;gap:2px;flex:none;width:44%}
+.slhmb .sbody{width:50%}
+.slht b{font-size:16px}.slht p{margin:4px 0 10px;font-size:13.5px;line-height:1.45;color:var(--muted)}.slht p b{color:var(--text);font-size:inherit}
+.slbig{display:flex;align-items:center;gap:14px;width:100%;text-align:left;padding:14px 16px;margin-bottom:10px;border-radius:18px;background:var(--surface);border:1px solid var(--line);transition:transform .12s}
+.slbig:active,.slrow:active,.slg:active,.slbpi:active,.slfood:active{transform:scale(.98)}
+.slbig b{display:block;font-size:16.5px;margin-bottom:3px}.slbig small{display:block;color:var(--muted);font-size:13px;line-height:1.4}
+.slbi{font-size:26px;width:50px;height:50px;flex:none;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,var(--cc,#7fb24a) 18%,var(--surface2))}
+.slbi.sm{font-size:20px;width:38px;height:38px;border-radius:11px}
+.sldisc{font-size:12px;line-height:1.5;color:var(--muted);margin:18px 4px 4px;padding:10px 12px;border-radius:12px;border:1px dashed var(--line)}
+.slhint{font-size:13.5px;margin:2px 4px 10px}
+.slseg{margin-bottom:6px}
+.slmap{max-width:270px;margin:0 auto}
+.sbody{display:block;width:100%;height:auto}
+.sbody .sil{fill:color-mix(in srgb,var(--text) 7%,var(--surface2))}
+.sbody .smu{fill:color-mix(in srgb,var(--text) 17%,var(--surface2));stroke:var(--surface);stroke-width:1.3;transition:fill .2s}
+.sbody .smu[data-a]{cursor:pointer}.sbody .smu[data-a]:hover{fill:color-mix(in srgb,var(--sfh) 45%,var(--surface2))}
+.sbody .smu.w1{fill:color-mix(in srgb,var(--sfh) 38%,var(--surface2))}.sbody .smu.w2{fill:color-mix(in srgb,var(--sfh) 65%,var(--surface2))}.sbody .smu.w3{fill:var(--sfh)}
+.sbody .smu.on{fill:var(--sfh)}
+.sbody .sdef{fill:none;stroke:var(--surface);stroke-width:1.1;opacity:.75}
+.slgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.slg{display:flex;align-items:center;gap:8px;padding:8px 10px 8px 6px;border-radius:14px;background:var(--surface);border:1px solid var(--line);text-align:left;min-width:0}
+.slg b{display:block;font-size:14px;line-height:1.2}.slg small{display:block;color:var(--muted);font-size:11.5px;margin-top:2px}
+.slgm{width:34px;flex:none}
+.slgh{display:flex;gap:14px;align-items:flex-start;margin-bottom:8px}
+.slghm{width:92px;flex:none}
+.slgh p{margin:8px 0 0;font-size:14.5px;line-height:1.5}
+.slch{margin:4px 0 2px}.slch .chip{font-size:13px;padding:8px 12px}
+.slrow,.slfood,.slpart{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:8px 12px 8px 8px;margin-bottom:8px;border-radius:16px;background:var(--surface);border:1px solid var(--line)}
+.slth{width:76px;height:57px;flex:none;border-radius:11px;background:var(--surface2);overflow:hidden;display:grid;place-items:center}
+.slth.face{width:57px}
+.slth .sfig{width:100%}
+.slrt{min-width:0;flex:1}.slrt b{display:block;font-size:15px;line-height:1.25}.slrt small{display:block;color:var(--muted);font-size:12.5px;line-height:1.35;margin-top:3px}
+.sldone{font-style:normal;color:var(--ok);font-weight:800;flex:none;margin-left:auto}
+.slfig{position:relative;background:radial-gradient(90% 80% at 50% 30%,color-mix(in srgb,var(--sfh) 8%,var(--surface2)),var(--surface2));border:1px solid var(--line);border-radius:20px;padding:10px 10px 30px;margin-bottom:12px}
+.slfig.face .sfig{max-width:250px;margin:0 auto}
+.slfig.dim .sfig{opacity:.55}
+.slanim{position:absolute;left:0;right:0;bottom:8px;text-align:center;font-size:11.5px;color:var(--muted);display:flex;align-items:center;justify-content:center;gap:6px}
+.slkey{display:inline-block;width:14px;height:4px;border-radius:2px;margin-left:8px}.slkey.bad{background:var(--sfh);opacity:.5}.slkey.good{background:var(--sfb)}
+.slghost{--sfb:var(--sfh);--sff:var(--sfh);--sfe:transparent;opacity:.32}
+.slplumb{stroke:#38bdf8;stroke-width:1.3;stroke-dasharray:4 4;opacity:.75}
+.sltags{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:10px}
+.sltags .tag{background:var(--surface2);color:var(--text)}.sltags .tag.hi{background:color-mix(in srgb,var(--sfh) 20%,var(--surface2))}
+.sld{margin:0 0 12px;font-size:15.5px;line-height:1.6}
+.slmus{display:flex;gap:14px;align-items:flex-start;padding:12px;border-radius:16px;background:var(--surface);border:1px solid var(--line)}
+.slmusm{width:74px;flex:none}
+.slmus b{display:block;font-size:12.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin:2px 0 6px}
+.slmus .chips{margin-bottom:10px;gap:6px}.slmus .chip{font-size:13px;padding:7px 11px}
+.slsteps{margin:0;padding:0;list-style:none;counter-reset:st}
+.slsteps li{position:relative;padding:10px 12px 10px 46px;margin-bottom:8px;border-radius:14px;background:var(--surface);border:1px solid var(--line);font-size:15px;line-height:1.5;counter-increment:st}
+.slsteps li:before{content:counter(st);position:absolute;left:10px;top:9px;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:13.5px;background:var(--accent);color:#10150d}
+.slsteps.sm li{font-size:13.5px;padding:8px 10px 8px 40px}.slsteps.sm li:before{width:22px;height:22px;font-size:12px;top:8px}
+.sltip,.slerr{padding:12px 14px;border-radius:14px;margin:12px 0;border:1px solid var(--line)}
+.sltip{background:color-mix(in srgb,#eab308 10%,var(--surface))}.slerr{background:color-mix(in srgb,#ef4444 9%,var(--surface))}
+.sltip>b,.slerr>b{display:block;font-size:13px;margin-bottom:4px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.sltip ul,.slerr ul,.slhab{margin:0;padding-left:18px}.sltip li,.slerr li,.slhab li{font-size:14.5px;line-height:1.5;margin:3px 0}
+.sltip p,.slerr p{margin:0;font-size:14.5px;line-height:1.5}
+.slhab li{margin:6px 0}
+.slinfo{padding:12px 14px;border-radius:16px;background:color-mix(in srgb,var(--cc,var(--accent)) 10%,var(--surface));border:1px solid var(--line);margin-bottom:10px}
+.slinfo p{margin:0;font-size:14.5px;line-height:1.55}
+.slwall{display:flex;gap:10px;align-items:flex-start;padding:10px;border-radius:16px;background:var(--surface);border:1px solid var(--line)}
+.slwall>.sfig{width:34%;flex:none;background:var(--surface2);border-radius:12px;padding:6px 0}
+.slwall .slsteps{flex:1}
+.sev{display:inline-block;font-size:11.5px;font-weight:700;padding:3px 8px;border-radius:999px;letter-spacing:.02em}
+.sev.high{background:rgba(34,197,94,.16);color:#4ade80}.sev.mid{background:rgba(234,179,8,.16);color:#facc15}.sev.low{background:rgba(249,115,22,.15);color:#fb923c}.sev.tmp{background:rgba(148,163,184,.16);color:var(--muted)}
+@media (prefers-color-scheme:light){html:not(.pro) .sev.high{color:#15803d}html:not(.pro) .sev.mid{color:#a16207}html:not(.pro) .sev.low{color:#c2410c}}
+.slsrc{font-size:12.5px;color:var(--muted);margin:-4px 2px 10px}
+.sldet{margin-bottom:8px;border-radius:16px;background:var(--surface);border:1px solid var(--line);overflow:hidden}
+.sldet summary{display:flex;align-items:center;gap:12px;padding:10px 12px;cursor:pointer;list-style:none}
+.sldet summary::-webkit-details-marker{display:none}
+.sldet summary:after{content:"";width:8px;height:8px;border-right:1.8px solid var(--muted);border-bottom:1.8px solid var(--muted);transform:rotate(45deg);margin-left:auto;flex:none;transition:transform .2s}
+.sldet[open] summary:after{transform:rotate(-135deg)}
+.sldet summary b{display:block;font-size:14.5px;line-height:1.3}.sldet summary small{display:block;margin-top:3px}
+.sldet p{margin:0;padding:0 14px 14px 62px;font-size:14px;line-height:1.55;color:color-mix(in srgb,var(--text) 88%,var(--muted))}
+.sldet.myth{background:color-mix(in srgb,#ef4444 6%,var(--surface))}
+.slbp{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.slbpi{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 6px;border-radius:16px;background:linear-gradient(160deg,color-mix(in srgb,var(--cc) 16%,var(--surface)),var(--surface));border:1px solid var(--line);text-align:center}
+.slbpi span{font-size:28px;line-height:1}.slbpi b{font-size:12.5px;line-height:1.25}
+.slem{width:46px;height:46px;flex:none;display:grid;place-items:center;font-size:26px;border-radius:13px;background:color-mix(in srgb,var(--cc,#84cc16) 14%,var(--surface2))}
+.slem.xl{width:84px;height:84px;font-size:50px;border-radius:22px}
+.slfoodh{display:flex;gap:14px;align-items:flex-start;padding:14px;border-radius:18px;background:var(--surface);border:1px solid var(--line)}
+.slfoodh b{display:block;font-size:12.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}.slfoodh p{margin:3px 0 10px;font-size:14.5px;line-height:1.45}
+.slgd{display:flex;gap:12px;padding:12px;margin-bottom:8px;border-radius:16px;background:var(--surface);border:1px solid var(--line)}
+.slgd b{display:block;font-size:15.5px;margin-bottom:3px}.slgd p{margin:0;font-size:14px;line-height:1.55;color:color-mix(in srgb,var(--text) 88%,var(--muted))}
+.slrest{font-size:12.5px;color:var(--muted);text-align:center;margin:-2px 0 8px;letter-spacing:.04em}
+.slprog{height:6px;border-radius:3px;background:var(--surface2);overflow:hidden;margin-bottom:10px}.slprog i{display:block;height:100%;background:var(--accent);transition:width .3s}
+.slpstep{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:center;margin-bottom:8px}
+.slpn{text-align:center;font-size:21px;margin:4px 0 4px}
+.slside{text-align:center;font-size:13.5px;font-weight:700;color:var(--sfh);margin-bottom:2px}
+.slclock{position:relative;width:132px;height:132px;margin:8px auto 10px}
+.slclock svg{width:100%;height:100%;transform:rotate(-90deg)}
+.slclock .bgc{fill:none;stroke:var(--surface2);stroke-width:9}.slclock .fgc{fill:none;stroke:var(--accent);stroke-width:9;stroke-linecap:round;transition:stroke-dashoffset .9s linear}
+.slclock b{position:absolute;inset:0;display:grid;place-items:center;font-size:42px;font-variant-numeric:tabular-nums}
+.slctl{display:grid;grid-template-columns:1fr 2fr 1fr;gap:8px}
+.slctl .btn{padding:13px 6px}
+.slnext{text-align:center;font-size:13.5px;margin:10px 0 0}
+.slhow{display:block;width:100%;text-align:center;margin:4px 0 0}
+.slend{text-align:center;padding:10px 4px}
+.slend .big{font-size:54px}.slend h2{margin:6px 0}.slend .slhmb{width:60%;margin:14px auto}
+.t-salud .tart .si{color:var(--sfh)}
+html.pro .t-salud{--tint:rgba(229,138,75,.17)}
+@media (max-width:380px){.slbp{grid-template-columns:1fr 1fr}.slth{width:64px;height:48px}}
+.slv .tag{--lv:var(--accent)}
+.tile .tart.slart{width:64px;height:64px;padding:2px;background:radial-gradient(circle at 50% 40%,rgba(229,138,75,.18),var(--surface2))}.slart .sfig{width:100%;height:100%}
+/* ==/SALUD-CSS== */
 </style>
 </head>
 <body>
@@ -6146,6 +6261,1103 @@ Object.assign(A,{
 {const f=AFTER.res;AFTER.res=v=>{f&&f(v);const c=S&&S.cfg;
   if(c&&c.syn&&!c.syn.startsWith("mix:")&&!S.synSaved){S.synSaved=1;const n=S.res.length,k=S.res.filter(r=>r.ok).length;
     DB.synd=DB.synd||{};DB.synd[c.syn]=Math.max(DB.synd[c.syn]||0,Math.round(k/n*100));save()}}}
+/* ==SALUD== */
+/* ============ Salud: figura humana animada (SVG) para mostrar cada ejercicio ============
+   Vista lateral ("s", mira a la derecha) o frontal ("f"). Ángulos absolutos en grados: 0 = hacia abajo, 90 = hacia delante (derecha), 180 = arriba.
+   Cada extremidad es [ánguloSuperior, ánguloInferior] o {k:[x,y],b:±1} (cinemática inversa: la mano o el pie van a ese punto). */
+const SFLEN={nk:5,tor:42,ua:24,fa:22,th:36,sh:34,ft:10,hr:8.5};
+const sfD=a=>{a*=Math.PI/180;return[Math.sin(a),Math.cos(a)]};
+const sfAdd=(p,a,l)=>{const d=sfD(a);return[p[0]+d[0]*l,p[1]+d[1]*l]};
+const sfAng=(p,q)=>Math.atan2(q[0]-p[0],q[1]-p[1])*180/Math.PI;
+/* 2 huesos: desde la raíz r hacia el objetivo k, con longitudes a y b; s = lado del codo/rodilla */
+function sfIK(r,k,a,b,s){let dx=k[0]-r[0],dy=k[1]-r[1],d=Math.hypot(dx,dy);const base=sfAng(r,k);
+  if(d>=a+b-.01)return[base,base];d=Math.max(d,Math.abs(a-b)+.01);
+  const c=Math.acos(Math.max(-1,Math.min(1,(a*a+d*d-b*b)/(2*a*d))))*180/Math.PI,j=sfAdd(r,base+s*c,a);return[base+s*c,sfAng(j,k)]}
+function sfLimb(r,sp,a,b,flip){if(!sp)sp=[0,0];let A;
+  if(Array.isArray(sp))A=[sp[0]*flip,sp[1]*flip];
+  else{A=sfIK(r,sp.k,a,b,sp.b||1)}
+  const m=sfAdd(r,A[0],a),e=sfAdd(m,A[1],b);return[r,m,e,A]}
+const sfLerp=(x,y,u)=>{if(typeof x==="number")return typeof y==="number"?x+(y-x)*u:x;
+  if(Array.isArray(x))return x.map((v,i)=>sfLerp(v,y?y[i]:v,u));
+  if(x&&typeof x==="object"){const o={};for(const k in x)o[k]=sfLerp(x[k],y?y[k]:x[k],u);return o}return x};
+const sfMerge=(a,b)=>{const o=Object.assign({},a);for(const k in b||{})o[k]=b[k];return o};
+/* calcula todas las articulaciones. Con p.at=[x,y] y p.g="toe"|"knee"|"hip"|"head"|"heel" la figura se desplaza para que ese punto quede ahí */
+function sfSolve(p,v){if(p.at&&!p._s){const s0=sfSolve(Object.assign({},p,{at:0,h:[0,0],_s:1,a:[0,0],a2:[0,0]}),v),g=p.g||"toe",
+    q=g==="toe"?s0.ft[0]:g==="heel"?s0.G[0][2]:g==="knee"?s0.G[0][1]:g==="head"?s0.head:g==="hip"?s0.H:s0.ft[0];
+    return sfSolve(Object.assign({},p,{h:[p.at[0]-q[0],p.at[1]-q[1]],_s:1}),v)}
+  const L=SFLEN,H=p.h||[100,67],t=p.t==null?180:p.t;
+  if(v==="f"){const nk=sfAdd(H,t,L.tor),pr=t+90,sh=[sfAdd(nk,pr,12.5),sfAdd(nk,pr,-12.5)],hp=[sfAdd(H,pr,7),sfAdd(H,pr,-7)];
+    const up=p.up||0;sh[0][1]-=up;sh[1][1]-=up;const head=sfAdd(nk,t+(p.hd||0),L.nk+L.hr),rot=t-180;
+    /* lado 0 = izquierda de la pantalla; los ángulos van "hacia fuera" en espejo. Con objetivo {k} el lado derecho usa el punto reflejado */
+    const side=(i,sp,root,a,b)=>{if(!sp)sp=[0,0];if(Array.isArray(sp))return sfLimb(root,[(i?sp[0]:-sp[0])+rot,(i?sp[1]:-sp[1])+rot],a,b,1);
+      const k=i&&!sp.own?[2*H[0]-sp.k[0],sp.k[1]]:sp.k;return sfLimb(root,{k,b:i?-(sp.b||1):(sp.b||1)},a,b,1)};
+    const A=[side(0,p.a||[6,4],sh[0],L.ua,L.fa),side(1,p.a2||p.a||[6,4],sh[1],L.ua,L.fa)],G=[side(0,p.l||[3,0],hp[0],L.th,L.sh),side(1,p.l2||p.l||[3,0],hp[1],L.th,L.sh)];
+    return{v,H,nk,head,sh,hp,A,G,t}}
+  const nk=sfAdd(H,t,L.tor),sh=sfAdd(H,t,L.tor-3),head=sfAdd(sfAdd(nk,t+(p.hd||0),L.nk+L.hr),t-90,p.hx||0);
+  const A=[sfLimb(sh,p.a||[6,14],L.ua,L.fa,1),sfLimb(sh,p.a2||p.a||[6,14],L.ua,L.fa,1)];
+  const G=[sfLimb(H,p.l||[0,0],L.th,L.sh,1),sfLimb(H,p.l2||p.l||[0,0],L.th,L.sh,1)];
+  const ft=G.map((g,i)=>{const fa=i?(p.f2??p.f??90):(p.f??90);return sfAdd(g[2],fa,L.ft)});
+  return{v,H,nk,head,sh,A,G,ft,t}}
+/* dibujo */
+const SFC={b:"var(--sfb)",f:"var(--sff)",h:"var(--sfh)",e:"var(--sfe)",g:"var(--sfg)"};
+const sgL=(p,q,w,c,x)=>`<line x1="${p[0].toFixed(1)}" y1="${p[1].toFixed(1)}" x2="${q[0].toFixed(1)}" y2="${q[1].toFixed(1)}" stroke="${c}" stroke-width="${w}" stroke-linecap="round"${x||""}/>`;
+const sfC=(p,r,c,x)=>`<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="${r}" fill="${c}"${x||""}/>`;
+function sfDB(p,ang){const d=sfD(ang+90),a=[p[0]-d[0]*8,p[1]-d[1]*8],b=[p[0]+d[0]*8,p[1]+d[1]*8];
+  return sgL(a,b,3,SFC.e)+sgL(sfAdd(a,ang+90,-1),sfAdd(a,ang+90,2),8,SFC.e)+sgL(sfAdd(b,ang+90,-2),sfAdd(b,ang+90,1),8,SFC.e)}
+function sfDraw(x,p){const s=sfSolve(p,x.v||"s"),hi=x.hi||[],E=x.eq||[],back=[],vf=s.v==="f";
+  const has=(...k)=>k.some(z=>hi.includes(z));
+  const col=(on,far)=>on?SFC.h:(far?SFC.f:SFC.b),op=(on,far)=>on&&far?' opacity=".6"':"";
+  const eqf=k=>E.find(e=>e[0]===k);
+  E.forEach(e=>{const[k,...a]=e;
+    if(k==="bench")back.push(`<rect x="${a[0]}" y="${a[1]}" width="${a[2]}" height="6" rx="3" fill="${SFC.e}"/>`+sgL([a[0]+7,a[1]+5],[a[0]+7,140],3.5,SFC.e)+sgL([a[0]+a[2]-7,a[1]+5],[a[0]+a[2]-7,140],3.5,SFC.e));
+    if(k==="incl")back.push(sgL([a[0],a[1]],[a[2],a[3]],6,SFC.e)+sgL([a[0]+3,a[1]],[a[0]+3,140],3.5,SFC.e)+sgL([a[2]-3,a[3]],[a[2]-3,140],3.5,SFC.e));
+    if(k==="box")back.push(`<rect x="${a[0]}" y="${a[1]}" width="${a[2]}" height="${140-a[1]}" rx="3" fill="${SFC.e}" opacity=".75"/>`);
+    if(k==="wall")back.push(`<rect x="${a[0]}" y="6" width="5" height="134.5" fill="${SFC.e}" opacity=".55"/>`);
+    if(k==="bar")back.push(sgL([a[0],a[1]],[a[2],a[1]],3.5,SFC.e)+sgL([a[0]+2,a[1]],[a[0]+2,2],3,SFC.e)+sgL([a[2]-2,a[1]],[a[2]-2,2],3,SFC.e));
+    if(k==="pbar")back.push(sgL([a[0],a[1]],[a[2],a[1]],4,SFC.e)+sgL([a[0]+6,a[1]],[a[0]+6,140],3.5,SFC.e)+sgL([a[2]-6,a[1]],[a[2]-6,140],3.5,SFC.e));
+    if(k==="mat")back.push(`<rect x="${a[0]}" y="137.5" width="${a[1]}" height="3" rx="1.5" fill="${SFC.h}" opacity=".3"/>`);
+    if(k==="mach")back.push(`<rect x="${a[0]}" y="6" width="8" height="134.5" rx="2" fill="${SFC.e}" opacity=".55"/>`);
+    if(k==="roll")back.push(`<circle cx="${a[0]}" cy="${a[1]}" r="${a[2]||7}" fill="${SFC.e}"/>`);
+    if(k==="desk")back.push(`<rect x="104" y="90" width="92" height="4" rx="2" fill="${SFC.e}"/><rect x="184" y="94" width="4" height="46" fill="${SFC.e}"/><rect x="158" y="40" width="5" height="32" rx="1.5" fill="${SFC.e}"/><rect x="157" y="72" width="7" height="3" fill="${SFC.e}"/><rect x="159.5" y="75" width="2" height="15" fill="${SFC.e}"/>`);
+    if(k==="pad")back.push(`<rect x="${a[0]}" y="${a[1]}" width="${a[2]}" height="${a[3]}" rx="3" fill="${SFC.e}"/>`)});
+  const limb=(L,k1,k2,w1,w2,far)=>sgL(L[0],L[1],w1,col(k1,far),op(k1,far))+sgL(L[1],L[2],w2,col(k2,far),op(k2,far));
+  const fUA=has("ua","bi","tri"),fFA=has("fa"),fTH=has("th","quad","ham","add"),fSH=has("sh","calf"),fGL=has("glu"),
+    fUP=has("tor","pec","back","trap"),fLO=has("tor","abs","obl","low"),fDL=has("dl"),fNK=has("nk");
+  const farA=!vf,farL=!vf;
+  const arm=(i)=>limb(s.A[i],fUA,fFA,7.5,6.5,i&&farA)+sfC(s.A[i][2],3.6,i&&farA?SFC.f:SFC.b);
+  const leg=(i)=>{const g=s.G[i],far=i&&farL;return limb(g,fTH,fSH,10.5,8.5,far)+(vf?sgL(g[2],[g[2][0]+(i?4:-4),g[2][1]+2],5,col(fSH,far),op(fSH,far)):sgL(g[2],s.ft[i],5,col(fSH,far),op(fSH,far)))};
+  let torso,head;
+  if(vf){const[s0,s1]=s.sh,[h0,h1]=s.hp,m0=[(s0[0]*.45+h0[0]*.55)+sfD(s.t+90)[0]*-1,(s0[1]*.45+h0[1]*.55)],m1=[(s1[0]*.45+h1[0]*.55),(s1[1]*.45+h1[1]*.55)];
+    const w=sfD(s.t+90),mm0=[m0[0]+w[0]*2.5,m0[1]+w[1]*2.5],mm1=[m1[0]-w[0]*2.5,m1[1]-w[1]*2.5];
+    torso=`<path d="M${s0.map(n=>n.toFixed(1))}L${s1.map(n=>n.toFixed(1))}L${mm1.map(n=>n.toFixed(1))}L${mm0.map(n=>n.toFixed(1))}Z" fill="${col(fUP)}" stroke="${col(fUP)}" stroke-width="9" stroke-linejoin="round"/>`+
+      `<path d="M${mm0.map(n=>n.toFixed(1))}L${mm1.map(n=>n.toFixed(1))}L${h1.map(n=>n.toFixed(1))}L${h0.map(n=>n.toFixed(1))}Z" fill="${col(fLO)}" stroke="${col(fLO)}" stroke-width="9" stroke-linejoin="round"/>`+
+      sgL(s.nk,sfAdd(s.nk,s.t,5),6.5,col(fNK))+(fDL?sfC(s0,6,SFC.h)+sfC(s1,6,SFC.h):"");
+    head=sfC(s.head,SFLEN.hr,SFC.b)}
+  else{const m=sfAdd(s.H,s.t,SFLEN.tor*.5),ch=sfAdd(sfAdd(s.H,s.t,SFLEN.tor*.66),s.t+90,1.8);
+    const cv=p.cv||0,n=sfD(s.t-90),q=[m[0]+n[0]*cv*2,m[1]+n[1]*cv*2],mid=[(s.H[0]+2*q[0]+s.sh[0])/4,(s.H[1]+2*q[1]+s.sh[1])/4],P=a=>a.map(z=>z.toFixed(1)).join(" ");
+    const hb=sfAdd(s.head,s.t+(p.hd||0),-SFLEN.hr+1);
+    torso=(cv?`<path d="M${P(s.H)}Q${P(q)} ${P(mid)}" fill="none" stroke="${col(fLO)}" stroke-width="13.5" stroke-linecap="round"/><path d="M${P(mid)}Q${P([(q[0]+s.sh[0])/2,(q[1]+s.sh[1])/2])} ${P(s.sh)}" fill="none" stroke="${col(fUP)}" stroke-width="15" stroke-linecap="round"/>`
+      :sgL(s.H,m,13.5,col(fLO))+sgL(ch,s.sh,15,col(fUP))+sgL(m,ch,14,col(fUP&&fLO)))+sgL(s.sh,hb,6.5,col(fNK))+(fGL?sfC(sfAdd(s.H,s.t+90,-2.5),7.2,SFC.h):"")+(fDL?sfC(s.sh,6.2,SFC.h):"");
+    head=sfC(s.head,SFLEN.hr,SFC.b)+sfC(sfAdd(s.head,s.t+(p.hd||0)-90,5),1.25,"var(--sfbg)")+(has("face")?sfC(s.head,SFLEN.hr,"none",` stroke="${SFC.h}" stroke-width="2.5"`):"")}
+  /* objetos en las manos */
+  const held=[];
+  const P2=a=>a.map(z=>z.toFixed(1)).join(" ");
+  if(eqf("db")&&eqf("db")[1]==="n"&&!vf)[0,1].forEach(i=>{held[i]=sfDB(s.A[i][2],s.A[i][3][1]+90).replace(/stroke="var\(--sfe\)"/g,i?'stroke="var(--sff)"':'stroke="var(--sfe)"')});
+  else if(eqf("db"))[0,1].forEach(i=>{const h=s.A[i][2];held[i]=vf?sfDB(h,s.A[i][3][1]):`<circle cx="${h[0].toFixed(1)}" cy="${h[1].toFixed(1)}" r="6.5" fill="${i?SFC.f:SFC.e}" stroke="var(--sfbg)" stroke-width="1"/>`});
+  if(eqf("kb")){const h=s.A[0][2];held[0]=`<circle cx="${h[0].toFixed(1)}" cy="${(h[1]+8).toFixed(1)}" r="7" fill="${SFC.e}"/><path d="M${(h[0]-4).toFixed(1)} ${(h[1]+3).toFixed(1)}Q${h[0].toFixed(1)} ${(h[1]-4).toFixed(1)} ${(h[0]+4).toFixed(1)} ${(h[1]+3).toFixed(1)}" fill="none" stroke="${SFC.e}" stroke-width="2.5"/>`}
+  if(eqf("bb")){const h=s.A[0][2];held[0]=vf?(()=>{const a=s.A[0][2],b=s.A[1][2];return sgL([a[0]-24,a[1]],[b[0]+24,b[1]],3.5,SFC.e)+`<rect x="${(a[0]-30).toFixed(1)}" y="${(a[1]-12).toFixed(1)}" width="6" height="24" rx="2" fill="${SFC.e}"/><rect x="${(b[0]+24).toFixed(1)}" y="${(b[1]-12).toFixed(1)}" width="6" height="24" rx="2" fill="${SFC.e}"/>`})()
+    :`<circle cx="${h[0].toFixed(1)}" cy="${h[1].toFixed(1)}" r="12.5" fill="none" stroke="${SFC.e}" stroke-width="5" opacity=".95"/>`+sfC(h,2.2,SFC.e)}
+  if(eqf("band")){const b=eqf("band");held[2]=vf?sgL(s.A[0][2],s.A[1][2],2.2,SFC.h):b[1]!=null?sgL(s.A[0][2],[b[1],b[2]],2.2,SFC.h):""}
+  if(eqf("wheel")){const h=s.A[0][2];held[2]=`<circle cx="${h[0].toFixed(1)}" cy="${(h[1]+3).toFixed(1)}" r="8" fill="none" stroke="${SFC.e}" stroke-width="4"/>`}
+  if(eqf("bbhip")){const h=sfAdd(s.H,s.t+90,-9);held[2]=`<circle cx="${h[0].toFixed(1)}" cy="${h[1].toFixed(1)}" r="12.5" fill="none" stroke="${SFC.e}" stroke-width="5"/>`+sfC(h,2.2,SFC.e)}
+  if(eqf("plat")){const a=s.G[0][2],d=sfD(s.G[0][3][1]+90);held[2]=sgL([a[0]+d[0]*16+4,a[1]+d[1]*16-4],[a[0]-d[0]*16+4,a[1]-d[1]*16-4],5,SFC.e)}
+  if(eqf("ankpad"))held[2]=(held[2]||"")+sfC(sfAdd(s.G[0][2],s.G[0][3][1]+90,-5),5,SFC.e);
+  if(eqf("hbar")){const a=s.A[0][2],b=s.A[1][2];held[2]=sgL([a[0]-8,a[1]],[b[0]+8,b[1]],3.5,SFC.e)+sgL([(a[0]+b[0])/2,(a[1]+b[1])/2],[(a[0]+b[0])/2,2],1.6,SFC.e)}
+  if(eqf("cablef")){const c=eqf("cablef");held[2]=sgL([c[1],c[2]],s.A[0][2],1.6,SFC.e)+sgL([200-c[1],c[2]],s.A[1][2],1.6,SFC.e)}
+  if(eqf("bandL")){const a=s.G[0][2],b=s.G[1][2];held[2]=sgL([a[0],a[1]-6],[b[0],b[1]-6],2.2,SFC.h)}
+  if(eqf("rope")){const a=s.A[0][2],b=s.A[1][2],y=p.ry??150;held[2]=`<path d="M${P2(a)}Q100 ${y} ${P2(b)}" fill="none" stroke="${SFC.h}" stroke-width="1.8"/>`}
+  if(eqf("cable")){const c=eqf("cable");held[2]=sgL([c[1],c[2]],s.A[0][2],1.6,SFC.e)+`<rect x="${c[1]-4}" y="${c[2]-4}" width="8" height="8" rx="2" fill="${SFC.e}"/>`}
+  if(vf)return back.join("")+leg(0)+leg(1)+torso+arm(0)+arm(1)+head+(held[0]||"")+(held[1]||"")+(held[2]||"");
+  return back.join("")+(held[1]||"")+arm(1)+leg(1)+torso+head+leg(0)+arm(0)+(held[0]||"")+(held[2]||"")}
+/* animación: va de la pose A a la B y vuelve (con pausas) */
+const SFT=[[0,.55],[1,1.25],[1,1.75],[0,2.95]];
+function sfPose(x,ms){if(!x.B)return x.A;const per=(x.dur||3.2)*1000,tt=(ms%per)/per*3.2;let u;
+  if(tt<.55)u=0;else if(tt<1.55)u=(tt-.55)/1;else if(tt<2)u=1;else if(tt<3)u=1-(tt-2)/1;else u=0;u=Math.max(0,Math.min(1,u));u=u*u*(3-2*u);
+  return sfLerp(x.A,x.B,u)}
+function sfSVG(x,cls,still){const ps=still==null?x.A:still==="b"?(x.B||x.A):x.A;
+  return`<svg class="sfig ${cls||""}" viewBox="${x.vb||"0 0 200 150"}" role="img" aria-label="${esc(x.n||"Ilustración del ejercicio")}" ${still?"":`data-sf="${x.id}"`}>`+
+   `${x.noGround?"":`<line x1="6" y1="140.5" x2="194" y2="140.5" stroke="var(--sfg)" stroke-width="1.5" stroke-dasharray="1 4" stroke-linecap="round"/>`}<g>${sfDraw(x,ps)}</g></svg>`}
+let SFRAF=0;const SFREG={};
+function sfTick(ms){const els=document.querySelectorAll("svg.sfig[data-sf]");if(!els.length){SFRAF=0;return}
+  const off=DB.anim==="off"||matchMedia("(prefers-reduced-motion:reduce)").matches;
+  els.forEach(el=>{const x=SFREG[el.dataset.sf];if(!x)return;if(off&&el.dataset.done)return;const g=el.lastElementChild;
+    const p=off?(x.B||x.A):sfPose(x,ms*(DB.anim==="soft"?.75:1));g.innerHTML=sfDraw(x,p);el.dataset.done=1});
+  SFRAF=requestAnimationFrame(sfTick)}
+function sfStart(){if(!SFRAF)SFRAF=requestAnimationFrame(sfTick)}
+/* ---- Mapa muscular (frente y espalda): se toca un músculo para ver sus ejercicios ---- */
+const SBSIL='<ellipse cx="100" cy="33" rx="17.5" ry="22.5"/><path d="M89 48h22l2 26H87z"/>'+
+ '<path d="M100 68H88c-8 5-18 7-28 10-8 3-13 12-13 24l1 10 13 6c2 22 6 40 8 58-2 12-6 22-6 34l37 8z"/>'+
+ '<path d="M49 90c-6 12-9 28-9 48-2 12-4 20-5 32-4 20-7 40-7 62-4 8-4 20 0 28 4 4 10 2 12-4 2-8 2-16 1-23 3-19 7-39 11-61 4-16 8-36 10-54z"/>'+
+ '<path d="M64 205c-4 25-4 57 2 85-2 20-2 40 4 70 1 8 0 16-2 24-2 8 8 12 18 10 4-4 4-14 2-24 2-30 4-55 2-78 4-24 8-52 10-76z"/>';
+const SBM={f:[
+ ["trapecio","M91 61v11l-25 7c10-5 20-9 25-18z"],
+ ["hombros","M64 80c-12 2-18 12-18 26 1 8 3 12 6 16 2-14 8-26 20-34-2-4-4-6-8-8z"],
+ ["pecho","M98 85v37c-6 6-18 8-28 4-8-4-12-12-10-22 2-10 8-16 16-18 8-2 16-1 22-1z"],
+ ["biceps","M54 124c-6 10-10 24-10 36 2 6 8 6 11-2 3-10 5-24 3-36z"],
+ ["antebrazo","M42 170c-6 16-10 36-11 56h7c2-18 8-38 13-54-3-4-6-4-9-2z"],
+ ["abdomen","M98 130l-14 2c-1 18-1 43 1 64 5 6 9 10 13 12z"],
+ ["oblicuos","M82 132c-8 2-12 8-14 18 2 16 4 30 8 42 3 4 6 6 8 6-2-22-3-46-2-66z"],
+ ["cuadriceps","M68 212c-4 24-4 50 2 74 6 4 14 4 18 0 3-18 4-38 2-58-6-8-14-14-22-16z"],
+ ["aductores","M91 224l8-4c0 16-3 32-9 50 0-16 0-32 1-46z"],
+ ["pantorrillas","M70 298c-4 20-2 42 2 62h8c-2-20-2-42 0-62zM82 298c4 18 6 36 4 58h-4c0-20-1-40 0-58z"]],
+ b:[
+ ["trapecio","M100 56l-9 3c-2 8-12 15-27 21 10 6 20 16 28 28l8 20z"],
+ ["hombros","M64 80c-12 2-18 12-18 26 1 8 3 12 6 16 2-14 8-26 20-34-2-4-4-6-8-8z"],
+ ["espalda","M66 87c8 4 18 14 25 25l7 18v30c-8 4-16 4-22 0-8-12-12-28-14-44 0-10 1-21 4-29z"],
+ ["triceps","M50 122c-6 10-9 26-8 40 4 4 8 4 11-2 3-12 5-26 3-38z"],
+ ["antebrazo","M42 170c-6 16-10 36-11 56h7c2-18 8-38 13-54-3-4-6-4-9-2z"],
+ ["lumbar","M98 162l-11 2c-3 12-3 26 0 36l11 4z"],
+ ["gluteos","M99 207c-9-2-23 0-31 8-4 12-2 26 6 32 10 4 20 2 25-3z"],
+ ["isquios","M70 251c-4 16-2 30 2 42l14 1c6-12 8-28 8-42-8 2-16 2-24-1z"],
+ ["pantorrillas","M70 300c-6 14-6 30 0 42 4 6 8 6 10 2v-44zM82 300v44c2 6 6 6 8 0 2-14 2-30-4-44z"]]};
+const SBDEF={f:'<path d="M85 148h13M84.5 166h13.5M85 184h13M76 86c8 0 16 4 22 10M71 230c4 18 6 36 8 52" />',b:'<path d="M82 254c0 14 0 26 2 38M100 128v34" />'};
+function salBody(side,on,opt={}){const mir='transform="matrix(-1 0 0 1 200 0)"',O=on||[];
+  return`<svg class="sbody ${opt.cls||""}" viewBox="18 4 164 396" role="img" aria-label="Mapa muscular ${side==="f"?"de frente":"de espalda"}">
+   <g class="sil">${SBSIL}<g ${mir}>${SBSIL}</g></g>
+   ${SBM[side].map(([k,d])=>{const w=opt.w&&opt.w[k],c=O.includes(k)?"on":w?"w"+w:"";
+     return`<g class="smu ${c}" ${opt.tap===false?"":`data-a="salmus" data-g="${k}"`}><path d="${d}"/><path d="${d}" ${mir}/></g>`}).join("")}
+   <g class="sdef">${SBDEF[side]}<g ${mir}>${SBDEF[side]}</g></g></svg>`}
+/* ---- Grupos musculares ---- */
+const SMG=[
+ ["pecho","Pecho","Pectorales","f","pec","Empuja cosas lejos de ti y junta los brazos delante del cuerpo. Da forma al torso y protege los hombros cuando está equilibrado con la espalda."],
+ ["hombros","Hombros","Deltoides (anterior, lateral y posterior)","f","dl","Levantan el brazo en todas las direcciones. El deltoides lateral es el que da anchura a los hombros; el posterior es clave para la postura."],
+ ["biceps","Bíceps","Bíceps braquial y braquial","f","bi","Doblan el codo y giran la palma hacia arriba. Trabajan en casi todos los tirones (remos y dominadas)."],
+ ["triceps","Tríceps","Tríceps braquial (3 cabezas)","b","tri","Estiran el codo. Son casi dos tercios del volumen del brazo, así que son clave para tener brazos más grandes."],
+ ["antebrazo","Antebrazos y agarre","Flexores y extensores de la muñeca","f","fa","Cierran la mano y mueven la muñeca. Un agarre fuerte se asocia en estudios con mejor salud general y longevidad."],
+ ["abdomen","Abdomen","Recto abdominal y transverso","f","abs","Estabilizan la columna y la flexionan. Un core fuerte protege la espalda baja y transmite la fuerza entre piernas y brazos."],
+ ["oblicuos","Oblicuos","Oblicuos interno y externo","f","obl","Giran e inclinan el tronco y, sobre todo, impiden que se tuerza cuando no quieres. Dan forma a la cintura."],
+ ["espalda","Espalda","Dorsal ancho, romboides y redondo mayor","b","back","Tiran de los brazos hacia el cuerpo. Una espalda fuerte da la forma de «V» y es la base de una buena postura."],
+ ["trapecio","Trapecio y cuello","Trapecio superior, medio e inferior","b","trap","Mueven y estabilizan los omóplatos y sostienen la cabeza. El trapecio medio e inferior suele estar débil en quien pasa horas sentado."],
+ ["lumbar","Zona lumbar","Erectores de la columna y multífidos","b","low","Mantienen la espalda recta al inclinarte y levantar cosas. Se entrenan mejor con resistencia (aguantar) que con flexiones repetidas."],
+ ["gluteos","Glúteos","Glúteo mayor, medio y menor","b","glu","Extienden y estabilizan la cadera. Son los músculos más grandes del cuerpo; unos glúteos débiles se relacionan con dolor de rodilla y espalda."],
+ ["cuadriceps","Cuádriceps","Parte delantera del muslo","f","quad","Estiran la rodilla: te levantan de la silla, suben escaleras y frenan al bajar. Protegen la articulación de la rodilla."],
+ ["isquios","Isquiotibiales","Parte trasera del muslo","b","ham","Doblan la rodilla y extienden la cadera. Son los que más se lesionan al correr; fortalecerlos (sobre todo con el curl nórdico) reduce ese riesgo."],
+ ["aductores","Aductores","Interior del muslo","f","add","Juntan las piernas y estabilizan la pelvis. Fortalecerlos previene lesiones de ingle en deportes como el fútbol."],
+ ["pantorrillas","Pantorrillas","Gemelos y sóleo","b","calf","Te impulsan al caminar, correr y saltar, y ayudan a que la sangre vuelva desde las piernas al corazón."]];
+const smg=k=>SMG.find(g=>g[0]===k)||SMG[0];
+const SEQ=[["all","Todos"],["peso","Sin equipo"],["manc","Mancuernas"],["barra","Barra"],["maq","Gimnasio"],["banda","Banda elástica"]];
+const SEQN={peso:"Sin equipo",manc:"Mancuernas",barra:"Barra",maq:"Máquina o polea",banda:"Banda elástica",fija:"Barra de dominadas",kb:"Pesa rusa"};
+const SLV=["","Principiante","Intermedio","Avanzado"];
+/* ---- Ejercicios: id, nombre, grupos principales, secundarios, equipo, nivel, descripción, pasos|…, consejos|…, errores|…, dosis, figura ---- */
+const SX=[];
+function sx(id,n,g,s,eq,lv,d,how,tip,err,dose,fig){SX.push({id,n,g,s,eq,lv,d,how:how.split("|"),tip:tip?tip.split("|"):[],err:err?err.split("|"):[],dose,fig})}
+const ST={at:[100,138]};
+const PUSH_A={at:[40,138],t:110.4,hd:-22,l:[-69.6,-69.6],f:20.4,a:{k:[139,137],b:1}},PUSH_B={at:[40,138],t:95,hd:-8,l:[-85,-85],f:5,a:{k:[139,137],b:-1}};
+const QUAD={h:[78,98],t:101,a:[0,0],l:[0,-90],f:0};
+/* PECHO */
+sx("flex","Flexiones","pecho","triceps hombros abdomen","peso",1,"El ejercicio de empuje más completo sin equipo: pecho, tríceps y hombros, con el abdomen trabajando para mantener el cuerpo recto.",
+ "Apoya las manos en el suelo un poco más anchas que los hombros, con los dedos hacia delante.|Estira las piernas y aprieta glúteos y abdomen: tu cuerpo debe formar una línea recta de la cabeza a los talones.|Baja doblando los codos a unos 45° del cuerpo (no abiertos en cruz) hasta que el pecho quede a 2–3 cm del suelo.|Empuja el suelo con fuerza hasta estirar los brazos, sin perder la línea recta.",
+ "Si aún no puedes hacer una completa, empieza con flexiones inclinadas (manos en una mesa) y baja la altura cada semana.|Mira al suelo un poco por delante de tus manos para mantener el cuello neutro.",
+ "Dejar caer la cadera (arquea la zona lumbar).|Abrir los codos a 90°: carga en exceso los hombros.|Hacer medio recorrido.",
+ "3 × 8–15 (o hasta 1–2 antes del fallo)",{A:PUSH_A,B:PUSH_B});
+sx("flexinc","Flexiones inclinadas","pecho","triceps hombros","peso",1,"Versión más fácil de las flexiones: al elevar las manos se mueve menos peso. Perfecta para principiantes o para acumular volumen.",
+ "Apoya las manos en el borde de una mesa firme, un banco o una pared.|Da pasos atrás hasta que el cuerpo quede inclinado y en línea recta.|Baja el pecho hacia el borde doblando los codos a 45°.|Empuja hasta estirar los brazos.",
+ "Cuanto más vertical estés, más fácil. Baja la altura de apoyo a medida que progreses.",
+ "Sacar el trasero hacia atrás.|Encoger los hombros hacia las orejas.",
+ "3 × 10–20",{eq:[["box",132,98,50]],A:{at:[38,138],t:124,hd:-25,l:[-56,-56],f:34,a:{k:[140,98],b:1}},B:{at:[38,138],t:112,hd:-12,l:[-68,-68],f:22,a:{k:[140,98],b:1}}});
+sx("flexdec","Flexiones declinadas","pecho","hombros triceps","peso",2,"Con los pies elevados se carga más peso y se enfatiza la parte superior del pecho y el hombro anterior.",
+ "Apoya los empeines o las puntas en una silla o banco estable.|Manos en el suelo algo más anchas que los hombros.|Mantén el cuerpo recto y baja controlando hasta casi tocar el suelo con el pecho.|Empuja hasta estirar los brazos.",
+ "Empieza con una superficie baja (un escalón) antes de pasar a una silla.",
+ "Dejar que la cadera se hunda.|Bajar la cabeza antes que el pecho.",
+ "3 × 6–12",{eq:[["box",6,100,42]],A:{at:[40,100],g:"toe",t:76,hd:-20,l:[-104,-104],f:-14,a:{k:[144,137],b:1}},B:{at:[40,100],g:"toe",t:68,hd:-10,l:[-112,-112],f:-22,a:{k:[144,137],b:1}}});
+sx("banca","Press de banca con barra","pecho","triceps hombros","barra",2,"El clásico para ganar fuerza y masa en el pecho. Permite cargar mucho peso de forma progresiva.",
+ "Túmbate en el banco con los ojos justo debajo de la barra y los pies firmes en el suelo.|Junta los omóplatos y llévalos hacia abajo: el pecho queda «orgulloso» y los hombros protegidos.|Agarra la barra algo más ancha que los hombros, sácala y colócala sobre el pecho con brazos estirados.|Baja controlando hasta tocar la parte baja del pecho, con los codos a unos 45–70° del cuerpo.|Empuja la barra hacia arriba y ligeramente hacia la cara hasta estirar los brazos.",
+ "Usa siempre un compañero que te asista o topes de seguridad cuando vayas pesado.|Mantén las muñecas rectas, con la barra sobre el talón de la mano.",
+ "Rebotar la barra en el pecho.|Levantar los glúteos del banco.|Abrir los codos en cruz.",
+ "Fuerza 4 × 4–6 · Músculo 3 × 8–12",{eq:[["bench",38,107,100],["bb"]],A:{h:[128,101],t:-90,hd:0,a:[180,180],l:{k:[164,135],b:1},f:90},B:{h:[128,101],t:-90,a:{k:[90,88],b:-1},l:{k:[164,135],b:1},f:90}});
+sx("pressmanc","Press de pecho con mancuernas","pecho","triceps hombros","manc",1,"Como el press de banca, pero cada brazo trabaja por separado: más recorrido y corrige diferencias entre lados.",
+ "Siéntate con las mancuernas sobre los muslos y túmbate llevándolas al pecho.|Junta los omóplatos y apoya bien los pies.|Empuja las mancuernas hacia arriba hasta casi juntarlas sobre el pecho.|Baja despacio hasta que los codos queden un poco por debajo del banco.",
+ "Gira ligeramente las palmas hacia ti si te molestan los hombros.",
+ "Bajar demasiado rápido.|Chocar las mancuernas arriba (pierdes tensión).",
+ "3 × 8–12",{eq:[["bench",38,107,100],["db"]],A:{h:[128,101],t:-90,a:[180,180],l:{k:[164,135],b:1},f:90},B:{h:[128,101],t:-90,a:{k:[90,94],b:-1},l:{k:[164,135],b:1},f:90}});
+sx("inclmanc","Press inclinado con mancuernas","pecho","hombros triceps","manc",2,"Con el banco inclinado (30–45°) se trabaja más la parte superior del pecho, la que suele quedarse atrás.",
+ "Ajusta el respaldo a 30–45°.|Apoya la espalda y junta los omóplatos.|Empuja las mancuernas hacia arriba, por encima de la parte alta del pecho.|Baja despacio hasta sentir estiramiento en el pecho.",
+ "30° es suficiente: más inclinación convierte el ejercicio en uno de hombros.",
+ "Arquear demasiado la espalda.|Bajar las mancuernas hacia el abdomen.",
+ "3 × 8–12",{eq:[["incl",62,74,112,118],["db"]],A:{h:[118,112],t:-128,hd:10,a:[160,160],l:{k:[150,136],b:1},f:90},B:{h:[118,112],t:-128,hd:10,a:{k:[100,76],b:-1},l:{k:[150,136],b:1},f:90}});
+sx("apert","Aperturas con mancuernas","pecho","hombros","manc",2,"Aísla el pecho en su función de juntar los brazos. Muy buen estímulo con el músculo estirado.",
+ "Túmbate en un banco con las mancuernas arriba, palmas enfrentadas y codos un poco doblados.|Abre los brazos en arco hacia los lados hasta sentir estiramiento en el pecho.|Vuelve a juntarlas por el mismo arco, como si abrazaras un árbol.",
+ "Mantén la misma flexión de codo todo el recorrido.|Usa menos peso que en el press: aquí manda la técnica.",
+ "Bajar demasiado y forzar el hombro.|Convertirlo en un press doblando los codos.",
+ "3 × 10–15",{v:"f",eq:[["pad",80,14,40,118],["db"]],A:{h:[100,92],a:[30,-30]},B:{h:[100,92],a:[88,96]}});
+sx("fondos","Fondos en paralelas","pecho","triceps hombros","peso",3,"Uno de los mejores ejercicios con peso corporal para pecho bajo y tríceps. Inclinarte hacia delante carga más el pecho.",
+ "Sujétate en las barras con los brazos estirados y los hombros abajo, lejos de las orejas.|Inclina el torso un poco hacia delante y dobla las rodillas.|Baja doblando los codos hasta que los hombros queden a la altura de los codos.|Empuja hasta estirar los brazos.",
+ "Si no puedes con tu peso, usa una banda elástica de asistencia o haz solo la bajada lenta (5 segundos).",
+ "Bajar demasiado (molestias en el hombro).|Encoger los hombros.",
+ "3 × 6–12",{eq:[["pbar",78,80,136]],A:{h:[100,74],t:176,hd:-6,a:{k:[106,80],b:-1},l:[22,-100],f:-10},B:{h:[97,96],t:160,hd:-10,a:{k:[106,80],b:-1},l:[22,-100],f:-10}});
+sx("cruce","Cruce de poleas","pecho","hombros","maq",2,"Mantiene tensión constante en el pecho en todo el recorrido. Ideal para terminar el entrenamiento de pecho.",
+ "Coloca las poleas en alto y agarra un mango con cada mano.|Da un paso adelante, inclina un poco el torso y dobla ligeramente los codos.|Lleva las manos hacia abajo y al centro hasta juntarlas delante de la cadera.|Vuelve despacio hasta sentir estiramiento en el pecho.",
+ "Piensa en juntar los codos, no las manos.",
+ "Tirar con los brazos doblando mucho los codos.|Usar impulso del cuerpo.",
+ "3 × 12–15",{v:"f",eq:[["cablef",14,8]],A:{at:0,h:[100,68],a:[100,110]},B:{h:[100,68],a:[22,-30]}});
+/* ESPALDA */
+sx("domin","Dominadas","espalda","biceps antebrazo","fija",3,"El rey de los ejercicios de espalda con peso corporal: ensancha la espalda (forma de V) y fortalece brazos y agarre.",
+ "Cuélgate de la barra con las palmas hacia delante, algo más abiertas que los hombros.|Lleva los hombros hacia abajo y atrás antes de tirar.|Tira llevando los codos hacia las costillas hasta que la barbilla supere la barra.|Baja despacio hasta estirar casi por completo los brazos.",
+ "¿No puedes hacer una? Haz bajadas lentas de 5 segundos, dominadas con banda o remo invertido.|Piensa en «romper la barra» y bajar los codos hacia los bolsillos.",
+ "Balancearse con las piernas (kipping) para subir.|Medio recorrido sin estirar los brazos.",
+ "3 × 4–10",{v:"f",noGround:1,vb:"0 0 200 160",eq:[["bar",36,12,164]],A:{h:[100,102],a:{k:[72,12],b:1},l:[4,4]},B:{h:[100,74],hd:0,a:{k:[72,12],b:1},l:[4,4]}});
+sx("chin","Dominada supina (chin-up)","espalda","biceps","fija",2,"Con las palmas hacia ti: algo más fácil que la dominada y trabaja mucho más el bíceps.",
+ "Cuélgate con las palmas mirando hacia ti, a la anchura de los hombros.|Saca el pecho y lleva los hombros hacia abajo.|Tira hasta que la barbilla pase la barra.|Baja controlando 2–3 segundos.",
+ "Es una de las mejores opciones para tener bíceps grandes y fuertes.",
+ "Estirar el cuello hacia la barra para «llegar».|Soltar de golpe al bajar.",
+ "3 × 5–10",{v:"f",noGround:1,vb:"0 0 200 160",eq:[["bar",36,12,164]],hi:["back","bi"],A:{h:[100,102],a:{k:[86,12],b:1},l:[4,4]},B:{h:[100,74],a:{k:[86,12],b:1},l:[4,4]}});
+sx("remob","Remo con barra","espalda","trapecio biceps lumbar","barra",2,"Construye una espalda gruesa y fuerte. Además entrena la zona lumbar para mantener la posición inclinada.",
+ "De pie, con la barra en las manos, dobla un poco las rodillas.|Lleva la cadera atrás e inclina el torso hasta unos 45° con la espalda recta.|Tira de la barra hacia el ombligo llevando los codos atrás y juntando los omóplatos.|Baja la barra controlando hasta estirar los brazos.",
+ "Si te cuesta mantener la espalda recta, usa menos peso o cambia al remo con mancuerna con apoyo.",
+ "Redondear la espalda.|Levantar el torso para usar impulso.",
+ "3 × 8–12",{eq:[["bb"]],A:{at:[112,138],t:126,hd:-30,l:[34,-6],a:[0,0]},B:{at:[112,138],t:126,hd:-30,l:[34,-6],a:[-118,4]}});
+sx("remomanc","Remo con mancuerna a una mano","espalda","biceps trapecio","manc",1,"Trabaja cada lado de la espalda por separado y con apoyo, así que es muy seguro para la zona lumbar.",
+ "Apoya una mano y la rodilla del mismo lado en un banco; la otra pierna en el suelo.|Deja colgar la mancuerna con el brazo estirado y la espalda plana.|Tira llevando el codo hacia la cadera, como si arrancaras una cortadora de césped.|Baja despacio hasta estirar el brazo.",
+ "Lleva el codo hacia el bolsillo trasero, no hacia arriba.",
+ "Girar el torso para subir más.|Encoger el hombro.",
+ "3 × 10–12 por lado",{eq:[["bench",122,98,70],["db"]],A:{at:[60,138],t:102,hd:-20,l:[14,-4],l2:[34,-8],a:[2,2],a2:{k:[146,96],b:-1}},B:{at:[60,138],t:102,hd:-20,l:[14,-4],l2:[34,-8],a:[-110,8],a2:{k:[146,96],b:-1}}});
+sx("jalon","Jalón al pecho","espalda","biceps","maq",1,"La alternativa en máquina a las dominadas: permite ajustar el peso para progresar hasta hacer dominadas.",
+ "Siéntate con los muslos bajo los rodillos y agarra la barra algo más ancha que los hombros.|Inclínate apenas hacia atrás y saca pecho.|Tira de la barra hacia la parte alta del pecho llevando los codos abajo y atrás.|Sube la barra controlando hasta estirar los brazos.",
+ "Imagina que tus manos son ganchos: tira con los codos.",
+ "Llevar la barra detrás de la nuca.|Balancear el cuerpo hacia atrás.",
+ "3 × 8–12",{v:"f",eq:[["hbar"]],A:{h:[100,68],a:[150,170]},B:{h:[100,68],a:[60,165]}});
+sx("remoinv","Remo invertido","espalda","biceps trapecio","peso",1,"Remo con tu propio peso bajo una barra baja o una mesa resistente. Ideal para preparar las dominadas y para la postura.",
+ "Colócate bajo una barra a la altura de la cadera (o bajo una mesa firme) y agárrala.|Estira el cuerpo en línea recta con los talones en el suelo.|Tira llevando el pecho a la barra y juntando los omóplatos.|Baja controlando hasta estirar los brazos.",
+ "Más vertical = más fácil. Para hacerlo más difícil, pon los pies elevados.",
+ "Dejar caer la cadera.|Adelantar la cabeza hacia la barra.",
+ "3 × 8–15",{eq:[["pbar",46,36,90]],A:{at:[160,136],g:"heel",t:-120,hd:0,l:[60,60],f:170,a:{k:[66,36],b:1}},B:{at:[160,136],g:"heel",t:-128,hd:0,l:[52,52],f:170,a:{k:[66,36],b:1}}});
+sx("remopolea","Remo sentado en polea","espalda","biceps trapecio","maq",1,"Remo con tensión constante y el torso estable: muy bueno para la espalda media y la postura.",
+ "Siéntate con los pies en la plataforma y las rodillas un poco dobladas.|Agarra el mango con la espalda recta y el pecho alto.|Tira del mango hacia el abdomen llevando los codos pegados atrás y juntando los omóplatos.|Vuelve estirando los brazos sin redondear la espalda.",
+ "Haz una pausa de 1 segundo con los omóplatos juntos.",
+ "Balancear el torso adelante y atrás.|Encoger los hombros.",
+ "3 × 10–12",{eq:[["box",58,118,46],["mach",180],["cable",180,110]],A:{h:[80,114],t:174,a:[90,90],l:[82,96],f:180},B:{h:[80,114],t:184,a:[-26,88],l:[82,96],f:180}});
+sx("facepull","Face pull","hombros","trapecio espalda","maq",1,"Fortalece el deltoides posterior y los rotadores externos del hombro. Uno de los mejores ejercicios para la postura y la salud del hombro.",
+ "Coloca la polea a la altura de la cara con una cuerda.|Agarra los extremos con las palmas hacia abajo y da un paso atrás.|Tira de la cuerda hacia tu cara separando las manos, con los codos altos.|Termina con las manos a los lados de las orejas, como haciendo «doble bíceps». Vuelve despacio.",
+ "Con una banda elástica atada a una puerta puedes hacerlo en casa.",
+ "Tirar con los codos bajos (se convierte en un remo).|Usar demasiado peso y echarse atrás.",
+ "3 × 12–20",{hi:["dl","trap"],eq:[["mach",182],["cable",182,32]],A:{at:[96,138],a:[110,112]},B:{at:[96,138],a:[-90,176]}});
+/* HOMBROS */
+sx("pmilitar","Press militar con barra","hombros","triceps trapecio abdomen","barra",2,"El gran ejercicio de fuerza para los hombros. De pie, además exige un core fuerte.",
+ "De pie, con la barra apoyada en la parte alta del pecho y las manos algo más anchas que los hombros.|Aprieta glúteos y abdomen.|Empuja la barra hacia arriba apartando la cara; cuando pase la frente, mete la cabeza «por la ventana».|Termina con los brazos estirados y la barra sobre la mitad del pie. Baja controlando.",
+ "Los antebrazos deben estar verticales en la posición inicial.",
+ "Arquear mucho la espalda baja.|Empujar la barra hacia delante en vez de hacia arriba.",
+ "4 × 5–8",{eq:[["bb"]],A:{at:[100,138],a:[14,172]},B:{at:[100,138],a:[178,180]}});
+sx("pmanc","Press de hombros con mancuernas","hombros","triceps","manc",1,"Más natural para la articulación que la barra y cada brazo trabaja solo. Se puede hacer de pie o sentado.",
+ "Sube las mancuernas a la altura de los hombros con las palmas hacia delante.|Mantén el abdomen firme y la espalda recta.|Empuja hacia arriba hasta casi juntar las mancuernas sobre la cabeza.|Baja hasta que queden a la altura de las orejas.",
+ "Un ligero giro de las palmas hacia ti suele ser más cómodo para el hombro.",
+ "Arquear la zona lumbar.|Bajar solo hasta la mitad.",
+ "3 × 8–12",{v:"f",eq:[["db"]],A:{h:[100,68],a:[84,172]},B:{h:[100,68],a:[160,178]}});
+sx("elevlat","Elevaciones laterales","hombros","trapecio","manc",1,"El ejercicio clave para el deltoides lateral, el que da anchura y forma redondeada a los hombros.",
+ "De pie, con una mancuerna en cada mano a los lados.|Con los codos un poco doblados, sube los brazos hacia los lados.|Para cuando las manos lleguen a la altura de los hombros.|Baja despacio, en 2–3 segundos.",
+ "Usa poco peso: el deltoides lateral es pequeño.|Piensa en empujar las mancuernas hacia las paredes, no hacia arriba.",
+ "Balancear el cuerpo para subir.|Encoger los hombros hacia las orejas.",
+ "3–4 × 12–20",{v:"f",eq:[["db"]],A:{h:[100,68],a:[10,6]},B:{h:[100,68],a:[86,80]}});
+sx("elevfront","Elevaciones frontales","hombros","pecho","manc",1,"Aísla el deltoides anterior. Útil como complemento; el press ya lo trabaja mucho.",
+ "De pie con las mancuernas delante de los muslos.|Con los brazos casi estirados, sube una o ambas mancuernas hacia delante.|Para a la altura de los ojos.|Baja controlando.",
+ "Si ya haces mucho press, no necesitas mucho volumen de este.",
+ "Echar el torso atrás.|Subir con impulso.",
+ "3 × 12–15",{eq:[["db"]],A:{at:[100,138],a:[4,6]},B:{at:[100,138],a:[92,96]}});
+sx("pajaros","Pájaros (deltoides posterior)","hombros","trapecio espalda","manc",1,"Trabaja la parte trasera del hombro, que suele estar débil en quienes pasan mucho tiempo sentados. Clave para unos hombros equilibrados.",
+ "Inclina el torso hacia delante casi paralelo al suelo, con la espalda recta y las rodillas un poco dobladas.|Deja colgar las mancuernas bajo el pecho, palmas enfrentadas.|Abre los brazos hacia los lados con los codos un poco doblados.|Junta un poco los omóplatos arriba y baja despacio.",
+ "También puedes hacerlo tumbado boca abajo en un banco inclinado para no cargar la espalda.",
+ "Usar mucho peso y tirar con la espalda.|Levantar el torso al subir.",
+ "3 × 12–20",{v:"f",eq:[["db"]],hi:["dl","trap"],A:{h:[100,68],a:[16,-14]},B:{h:[100,68],a:[84,94]}});
+sx("pike","Flexiones pica","hombros","triceps","peso",2,"Press de hombros con tu propio peso. Prepara para las flexiones en pino.",
+ "Ponte en posición de flexión y sube la cadera formando una «V» invertida.|Acerca los pies a las manos todo lo que puedas.|Dobla los codos y baja la cabeza hacia el suelo, entre las manos y algo por delante.|Empuja hasta estirar los brazos.",
+ "Con los pies elevados en una silla es más difícil y se parece más al press vertical.",
+ "Bajar el pecho en lugar de la cabeza (se vuelve una flexión).|Abrir los codos en cruz.",
+ "3 × 6–12",{hi:["dl","tri"],A:{at:[46,138],t:28,hd:-20,l:[-36,-36],f:54,a:{k:[118,137],b:-1}},B:{at:[46,138],t:44,hd:-30,l:[-46,-46],f:44,a:{k:[118,137],b:-1}}});
+/* BÍCEPS */
+sx("curlmanc","Curl con mancuernas","biceps","antebrazo","manc",1,"El ejercicio básico para el bíceps. Cada brazo trabaja por separado.",
+ "De pie, con las mancuernas a los lados y las palmas hacia delante.|Pega los codos al cuerpo.|Sube las mancuernas doblando solo los codos hasta los hombros.|Aprieta el bíceps arriba y baja despacio hasta estirar casi por completo.",
+ "Bajar en 2–3 segundos da tanto o más resultado que subir mucho peso.",
+ "Balancear el torso.|Adelantar los codos al subir.",
+ "3 × 8–12",{eq:[["db"]],A:{at:[100,138],a:[2,4]},B:{at:[100,138],a:[-2,158]}});
+sx("martillo","Curl martillo","biceps","antebrazo","manc",1,"Con las palmas enfrentadas trabaja el braquial y el braquiorradial: da grosor al brazo y fortalece el antebrazo.",
+ "De pie con las mancuernas a los lados y las palmas mirando hacia el cuerpo.|Sube las mancuernas sin girar las muñecas, como si sostuvieras martillos.|Llega hasta el hombro y baja despacio.",
+ "Puedes alternar brazos para concentrarte mejor.",
+ "Separar los codos del cuerpo.|Usar impulso.",
+ "3 × 10–12",{eq:[["db","n"]],hi:["bi","fa"],A:{at:[100,138],a:[2,4]},B:{at:[100,138],a:[-2,150]}});
+sx("curlbarra","Curl con barra","biceps","antebrazo","barra",1,"Permite cargar más peso que con mancuernas. Ideal para progresar en fuerza del bíceps.",
+ "De pie, agarra la barra con las palmas hacia delante a la anchura de los hombros.|Codos pegados a los costados.|Sube la barra hasta el pecho sin mover los codos.|Baja controlando.",
+ "Una barra Z es más cómoda para las muñecas.",
+ "Echar la cadera adelante para levantar.|Soltar la barra de golpe al bajar.",
+ "3 × 8–12",{eq:[["bb"]],A:{at:[100,138],a:[2,6]},B:{at:[100,138],a:[-2,156]}});
+sx("concentrado","Curl concentrado","biceps","","manc",1,"Elimina cualquier trampa: el codo queda apoyado y solo trabaja el bíceps.",
+ "Siéntate en un banco con las piernas abiertas.|Apoya la parte de atrás del brazo en la cara interna del muslo.|Sube la mancuerna hacia el hombro.|Baja despacio hasta estirar el brazo.",
+ "Gira un poco el meñique hacia arriba al final para apretar más el bíceps.",
+ "Mover el hombro para ayudar.",
+ "3 × 10–12 por brazo",{eq:[["box",52,104,48],["db"]],A:{h:[78,100],t:146,hd:-25,a:[8,6],l:[90,0],f:90},B:{h:[78,100],t:146,hd:-25,a:[8,150],l:[90,0],f:90}});
+/* TRÍCEPS */
+sx("fondobanco","Fondos en banco","triceps","pecho hombros","peso",1,"Tríceps en casa con una silla o banco. Fácil de ajustar doblando más o menos las piernas.",
+ "Siéntate en el borde de un banco o silla estable y apoya las manos junto a la cadera.|Saca la cadera del banco con los brazos estirados y las piernas delante.|Baja doblando los codos hacia atrás hasta unos 90°.|Empuja hasta estirar los brazos.",
+ "Con las rodillas dobladas es más fácil; con las piernas estiradas, más difícil.",
+ "Bajar demasiado (estresa el hombro).|Abrir los codos hacia fuera.",
+ "3 × 10–15",{eq:[["bench",30,98,62]],A:{h:[94,92],t:180,hd:0,a:{k:[86,97],b:-1},l:{k:[156,136],b:1},f:150},B:{h:[96,112],t:178,a:{k:[86,97],b:-1},l:{k:[156,136],b:1},f:150}});
+sx("extcabeza","Extensión sobre la cabeza","triceps","","manc",1,"Trabaja la cabeza larga del tríceps con el músculo estirado: la más grande y la que más crece así.",
+ "De pie o sentado, sujeta una mancuerna con ambas manos sobre la cabeza.|Mantén los codos apuntando al frente y cerca de la cabeza.|Baja la mancuerna por detrás de la cabeza doblando los codos.|Estira los brazos hasta arriba.",
+ "Aprieta el abdomen para no arquear la espalda.",
+ "Abrir mucho los codos.|Mover los hombros.",
+ "3 × 10–15",{eq:[["db"]],A:{at:[100,138],a:[172,-16]},B:{at:[100,138],a:[172,178]}});
+sx("rompecraneos","Press francés","triceps","","barra",2,"Extensión de tríceps tumbado. Gran estímulo para todo el tríceps.",
+ "Túmbate en un banco con la barra (o mancuernas) sobre el pecho, brazos estirados.|Inclina un poco los brazos hacia la cabeza.|Dobla solo los codos y baja la barra hacia la frente o justo detrás de la cabeza.|Estira los codos para volver.",
+ "Bajar por detrás de la cabeza suele ser más cómodo para los codos.",
+ "Mover los codos hacia delante y atrás.|Abrir los codos.",
+ "3 × 8–12",{eq:[["bench",38,107,100],["bb"]],A:{h:[128,101],t:-90,a:[192,186],l:{k:[164,135],b:1},f:90},B:{h:[128,101],t:-90,a:[192,-60],l:{k:[164,135],b:1},f:90}});
+sx("tripolea","Extensión de tríceps en polea","triceps","","maq",1,"Tensión constante y fácil de aprender. Muy útil para sumar volumen sin cargar las articulaciones.",
+ "Ponte frente a una polea alta con una cuerda o barra.|Pega los codos a los costados y deja los antebrazos paralelos al suelo.|Empuja hacia abajo hasta estirar los brazos por completo.|Sube despacio sin mover los codos.",
+ "Separa las manos al final si usas cuerda: aprieta más el tríceps.",
+ "Inclinarse encima para usar el peso del cuerpo.|Despegar los codos.",
+ "3 × 10–15",{eq:[["mach",172],["cable",172,14]],A:{at:[100,138],a:[-4,132]},B:{at:[100,138],a:[-4,4]}});
+sx("diamante","Flexiones diamante","triceps","pecho","peso",2,"Flexiones con las manos juntas: cargan mucho más el tríceps.",
+ "Junta las manos bajo el pecho formando un diamante con índices y pulgares.|Cuerpo recto de cabeza a talones.|Baja con los codos pegados al cuerpo hasta rozar las manos con el pecho.|Empuja hasta estirar los brazos.",
+ "Si molestan las muñecas, separa un poco las manos.",
+ "Abrir los codos.|Hundir la cadera.",
+ "3 × 6–12",{hi:["tri"],A:PUSH_A,B:PUSH_B});
+sx("patada","Patada de tríceps","triceps","","manc",1,"Aísla el tríceps en su máxima contracción.",
+ "Inclina el torso hacia delante con la espalda recta (puedes apoyarte en un banco).|Sube el codo hasta que el brazo quede paralelo al torso.|Estira el codo llevando la mancuerna atrás.|Vuelve despacio sin mover el brazo.",
+ "Solo se mueve el antebrazo; el codo queda «clavado».",
+ "Dejar caer el codo.|Balancear la mancuerna.",
+ "3 × 12–15",{eq:[["db"]],A:{at:[112,138],t:118,hd:-30,l:[22,-12],a:[-62,0]},B:{at:[112,138],t:118,hd:-30,l:[22,-12],a:[-62,-62]}});
+/* ANTEBRAZO */
+sx("granjero","Paseo del granjero","antebrazo","trapecio abdomen gluteos","manc",1,"Caminar con peso en las manos: agarre, trapecio y core a la vez. Muy funcional.",
+ "Agarra dos mancuernas pesadas (o bolsas) y ponte de pie bien erguido.|Hombros abajo y atrás, abdomen firme.|Camina con pasos cortos y controlados durante 20–40 metros o 30–60 segundos.|Deja el peso en el suelo con la espalda recta.",
+ "Mira al frente y no dejes que el peso te incline hacia un lado.",
+ "Encorvarse.|Dar pasos largos y rápidos.",
+ "3–4 vueltas de 30–60 s",{eq:[["db","n"]],hi:["fa","trap"],dur:1.6,A:{at:[100,138],a:[2,2],l:[14,-4],l2:[-14,-10]},B:{at:[100,138],a:[2,2],l:[-14,-10],l2:[14,-4]}});
+sx("colgarse","Colgarse de la barra","antebrazo","espalda hombros","fija",1,"Simplemente colgar: mejora el agarre, descomprime la columna y moviliza los hombros.",
+ "Agarra una barra con las palmas hacia delante.|Deja colgar el cuerpo con los brazos estirados.|Mantén los hombros ligeramente activos (no completamente sueltos).|Aguanta respirando con calma.",
+ "Empieza con 3 series de 15–30 segundos y sube poco a poco.",
+ "Soltar de golpe.|Balancearse.",
+ "3 × 20–60 s",{v:"f",noGround:1,vb:"0 0 200 160",eq:[["bar",36,12,164]],hi:["fa"],A:{h:[100,102],a:{k:[74,12],b:1},l:[4,4]}});
+sx("curlinv","Curl inverso","antebrazo","biceps","barra",1,"Curl con las palmas hacia abajo: trabaja los extensores del antebrazo y el braquiorradial. Previene el «codo de tenista».",
+ "Agarra la barra con las palmas hacia abajo.|Codos pegados al cuerpo.|Sube la barra hasta el pecho con las muñecas rectas.|Baja despacio.",
+ "Usa bastante menos peso que en el curl normal.",
+ "Doblar las muñecas.",
+ "3 × 12–15",{eq:[["bb"]],hi:["fa"],A:{at:[100,138],a:[2,6]},B:{at:[100,138],a:[-2,150]}});
+/* ABDOMEN */
+sx("plancha","Plancha","abdomen","oblicuos hombros gluteos","peso",1,"Ejercicio isométrico básico para un core que protege la espalda. Enseña a mantener la columna estable.",
+ "Apoya los antebrazos en el suelo con los codos bajo los hombros.|Estira las piernas y apoya las puntas de los pies.|Aprieta glúteos y abdomen como si fueran a darte un golpe en el estómago.|Mantén una línea recta de la cabeza a los talones y respira con normalidad.",
+ "Mejor 3 planchas de 20–40 s perfectas que una de 3 minutos con mala técnica.",
+ "Subir o hundir la cadera.|Aguantar la respiración.",
+ "3 × 20–45 s",{hi:["abs","obl"],A:{at:[40,138],t:104.3,hd:-12,l:[-75.7,-75.7],f:14.3,a:[0,90]}});
+sx("crunch","Crunch abdominal","abdomen","","peso",1,"Flexión corta del tronco que aísla el recto abdominal (la «tableta»).",
+ "Túmbate boca arriba con las rodillas dobladas y los pies en el suelo.|Cruza los brazos sobre el pecho o pon las manos junto a las sienes (sin tirar del cuello).|Sube solo los hombros del suelo «enrollando» la parte alta de la espalda.|Aprieta 1 segundo y baja despacio.",
+ "El recorrido es corto: no hace falta sentarse del todo.",
+ "Tirar de la cabeza con las manos.|Hacerlo rápido y con impulso.",
+ "3 × 12–20",{eq:[["mat",30,140]],A:{h:[112,131],t:-90,hd:0,a:[160,-60],l:{k:[150,136],b:1},f:90},B:{h:[112,131],t:-116,hd:-12,a:[178,-50],l:{k:[150,136],b:1},f:90}});
+sx("elevpiernas","Elevación de piernas tumbado","abdomen","","peso",2,"Trabaja el abdomen sobre todo en su parte baja y los flexores de la cadera.",
+ "Túmbate boca arriba con las piernas estiradas y los brazos a los lados.|Pega la zona lumbar al suelo.|Sube las piernas juntas hasta la vertical.|Bájalas despacio sin que la espalda se despegue del suelo.",
+ "Si se te arquea la espalda, dobla un poco las rodillas.",
+ "Arquear la zona lumbar al bajar.|Dejar caer las piernas.",
+ "3 × 10–15",{eq:[["mat",20,160]],A:{h:[100,131],t:-90,hd:0,a:[92,92],l:[96,96],f:180},B:{h:[100,131],t:-90,a:[92,92],l:[178,178],f:270}});
+sx("deadbug","Dead bug (bicho muerto)","abdomen","oblicuos","peso",1,"Uno de los ejercicios de core más recomendados por fisioterapeutas: fortalece sin cargar la espalda y enseña a coordinar brazos y piernas.",
+ "Túmbate boca arriba con los brazos hacia el techo y las rodillas dobladas a 90° sobre la cadera.|Pega la zona lumbar al suelo.|Estira a la vez un brazo hacia atrás y la pierna contraria hacia delante, sin tocar el suelo.|Vuelve al centro y cambia de lado.",
+ "Exhala mientras estiras: ayuda a mantener la espalda pegada.",
+ "Despegar la zona lumbar del suelo.|Moverse rápido.",
+ "3 × 8–10 por lado",{eq:[["mat",20,160]],A:{h:[110,131],t:-90,hd:0,a:[180,180],l:[180,90],f:180},B:{h:[110,131],t:-90,a:[-96,-96],a2:[180,180],l:[180,90],l2:[96,96],f:180}});
+sx("escaladores","Escaladores","abdomen","hombros cuadriceps","peso",1,"Core y cardio a la vez: llevas las rodillas al pecho desde la posición de flexión.",
+ "Colócate en plancha alta con las manos bajo los hombros.|Lleva una rodilla hacia el pecho.|Vuelve a estirarla y cambia de pierna.|Mantén la cadera baja y estable.",
+ "Empieza despacio y acelera cuando controles la técnica.",
+ "Subir la cadera.|Rebotar sobre las manos.",
+ "3 × 30 s",{dur:1.4,hi:["abs","th"],A:{at:[40,138],t:110.4,hd:-22,l:[-69.6,-69.6],l2:[-69.6,-69.6],f:20.4,a:{k:[139,137],b:1}},B:{at:[40,138],t:110.4,hd:-22,l:[-69.6,-69.6],l2:[40,-40],f2:40,f:20.4,a:{k:[139,137],b:1}}});
+sx("hollow","Hollow hold","abdomen","","peso",2,"Posición de «banana» de la gimnasia. Fortalece todo el core manteniendo la zona lumbar pegada al suelo.",
+ "Túmbate boca arriba con la zona lumbar pegada al suelo.|Sube a la vez los hombros y las piernas estiradas unos centímetros.|Estira los brazos hacia atrás junto a las orejas.|Aguanta sin que la espalda se despegue.",
+ "Para hacerlo más fácil, dobla las rodillas o lleva los brazos hacia los pies.",
+ "Arquear la zona lumbar.",
+ "3 × 15–30 s",{eq:[["mat",20,160]],A:{h:[106,129],t:-104,hd:-8,a:[-104,-104],l:[100,100],f:190}});
+sx("rueda","Rueda abdominal","abdomen","espalda hombros","peso",3,"Muy exigente para el abdomen porque debe evitar que la espalda se arquee mientras te estiras.",
+ "De rodillas, agarra la rueda bajo los hombros.|Aprieta abdomen y glúteos.|Rueda hacia delante estirando el cuerpo todo lo que puedas sin arquear la espalda.|Vuelve tirando con el abdomen.",
+ "Empieza rodando hacia una pared para limitar el recorrido.",
+ "Arquear la zona lumbar.|Subir la cadera primero al volver.",
+ "3 × 6–12",{eq:[["wheel"],["mat",30,150]],hi:["abs"],A:{at:[66,134],g:"knee",t:132,hd:-30,l:[14,-90],f:-180,a:[-4,-4]},B:{at:[66,134],g:"knee",t:102,hd:-14,l:[-62,-90],f:-180,a:[94,96]}});
+sx("mcgill","Curl-up de McGill","abdomen","","peso",1,"Parte del «Big 3» del Dr. Stuart McGill, investigador de la columna: fortalece el abdomen sin flexionar la zona lumbar.",
+ "Túmbate boca arriba con una pierna doblada y la otra estirada.|Pon las manos bajo la zona lumbar para mantener su curva natural.|Sube apenas la cabeza y los hombros unos centímetros, sin doblar el cuello.|Aguanta 8–10 segundos y baja.",
+ "El movimiento es muy pequeño: la clave es tensar el abdomen como un corsé.",
+ "Aplanar la espalda contra el suelo.|Llevar la barbilla al pecho.",
+ "3 × 5–6 repeticiones de 10 s",{eq:[["mat",30,140]],A:{h:[112,131],t:-90,hd:0,a:[94,-90],l:{k:[150,136],b:1},l2:[92,92],f:90},B:{h:[112,131],t:-98,hd:-4,a:[94,-90],l:{k:[150,136],b:1},l2:[92,92],f:90}});
+/* OBLICUOS */
+sx("planchalat","Plancha lateral","oblicuos","abdomen gluteos","peso",1,"Fortalece los oblicuos y el cuadrado lumbar. Parte del «Big 3» de McGill para una espalda sana.",
+ "Túmbate de lado con el codo bajo el hombro.|Apila los pies (o adelanta el de arriba para más estabilidad).|Sube la cadera hasta formar una línea recta.|Aguanta sin dejar que la cadera caiga y cambia de lado.",
+ "Más fácil: apoya las rodillas dobladas en lugar de los pies.",
+ "Dejar caer la cadera.|Girar el torso hacia el suelo.",
+ "3 × 15–30 s por lado",{v:"f",hi:["obl"],A:{h:[92,97],t:118,a:[118,118],a2:[62,62],l:[0,0]}});
+sx("giroruso","Giro ruso","oblicuos","abdomen","peso",1,"Rotación del tronco sentado. Puedes añadir peso con un disco, una mancuerna o una botella.",
+ "Siéntate con las rodillas dobladas y los talones en el suelo.|Inclina el torso hacia atrás unos 45° con la espalda recta.|Junta las manos y gira el torso para llevarlas a un lado de la cadera.|Gira al otro lado de forma controlada.",
+ "Gira desde las costillas, no solo moviendo los brazos.",
+ "Redondear la espalda.|Hacerlo muy rápido.",
+ "3 × 10–16 giros",{eq:[["mat",40,140]],dur:2,hi:["obl","abs"],A:{h:[96,128],t:-140,hd:30,a:[70,96],a2:[70,96],l:{k:[148,136],b:1},f:120},B:{h:[96,128],t:-140,hd:30,a:[24,40],a2:[110,130],l:{k:[148,136],b:1},f:120}});
+sx("bici","Abdominales bicicleta","oblicuos","abdomen","peso",1,"Combina flexión y rotación del tronco. En estudios de electromiografía es de los que más activan el abdomen.",
+ "Túmbate boca arriba con las manos junto a las sienes.|Sube los hombros y las piernas con las rodillas dobladas.|Lleva un codo hacia la rodilla contraria mientras estiras la otra pierna.|Alterna de lado con control, como pedaleando.",
+ "Lento es mejor: busca la rotación, no la velocidad.",
+ "Tirar del cuello con las manos.|Mover solo los codos sin girar el torso.",
+ "3 × 10–15 por lado",{eq:[["mat",20,160]],dur:1.8,A:{h:[110,130],t:-114,hd:-10,a:[160,-70],l:[150,60],l2:[96,96],f:150},B:{h:[110,130],t:-114,hd:-10,a:[160,-70],l:[96,96],l2:[150,60],f:150}});
+sx("lenador","Leñador con polea o banda","oblicuos","abdomen hombros","banda",1,"Movimiento diagonal como cortar leña: entrena el tronco para rotar con potencia, como en deportes de golpeo.",
+ "Ancla una banda o polea en alto a un lado.|Agarra con ambas manos con los brazos estirados.|Gira el tronco y lleva las manos en diagonal hacia la cadera contraria, pivotando el pie de atrás.|Vuelve controlando y cambia de lado.",
+ "El movimiento sale de la cadera y el tronco, no de los brazos.",
+ "Doblar los brazos.|Redondear la espalda.",
+ "3 × 10–12 por lado",{v:"f",eq:[["cable",182,6]],hi:["obl","abs"],A:{h:[100,68],a:[-140,-140],a2:[140,140]},B:{h:[100,72],a:[30,30],a2:[-30,-30]}});
+/* LUMBAR */
+sx("superman","Superman","lumbar","gluteos espalda","peso",1,"Fortalece toda la cadena de atrás: espalda baja, glúteos y espalda alta.",
+ "Túmbate boca abajo con los brazos estirados por delante.|Sube a la vez brazos, pecho y piernas unos centímetros.|Aguanta 2–3 segundos apretando glúteos.|Baja despacio.",
+ "Mira al suelo para no forzar el cuello.",
+ "Subir demasiado y comprimir la zona lumbar.|Moverse con rebote.",
+ "3 × 10–12",{eq:[["mat",20,160]],hi:["low","glu","back"],A:{h:[86,131],t:90,hd:0,a:[90,90],l:[-90,-90],f:0},B:{h:[86,131],t:99,hd:4,a:[100,100],l:[-99,-99],f:-10}});
+sx("birddog","Bird dog (perro de caza)","lumbar","abdomen gluteos","peso",1,"Parte del «Big 3» de McGill. Fortalece los estabilizadores de la columna sin cargarla. Ideal para el dolor lumbar.",
+ "Colócate a cuatro patas: manos bajo los hombros y rodillas bajo la cadera.|Estira a la vez un brazo hacia delante y la pierna contraria hacia atrás.|Mantén la espalda plana como una mesa, sin girar la cadera.|Aguanta 8–10 segundos y cambia de lado.",
+ "Imagina que llevas un vaso de agua sobre la zona lumbar.",
+ "Levantar la pierna demasiado y arquear la espalda.|Girar la cadera.",
+ "3 × 6–8 por lado (con pausa)",{hi:["low","glu"],A:{h:[78,99],t:101,hd:-10,a:[0,0],l:[0,-90],f:0},B:{h:[78,99],t:101,hd:-10,a:[100,100],a2:[0,0],l:[0,-90],l2:[-92,-92],f:0,f2:0}});
+sx("hiperext","Hiperextensiones","lumbar","gluteos isquios","maq",1,"En el banco romano: fortalece la espalda baja, glúteos e isquiotibiales.",
+ "Colócate en el banco con la cadera justo por delante del cojín y los pies trabados.|Cruza los brazos sobre el pecho.|Baja el torso doblando la cadera con la espalda recta.|Sube hasta que el cuerpo quede en línea recta (no más).",
+ "Apretar los glúteos al subir protege la zona lumbar.",
+ "Subir por encima de la línea recta (hiperextender).|Redondear la espalda al bajar.",
+ "3 × 10–15",{eq:[["pad",96,90,20,8],["pad",42,128,14,10]],hi:["low","glu"],A:{h:[100,88],t:26,hd:-10,a:[100,-120],l:[-45,-45],f:30},B:{h:[100,88],t:132,hd:0,a:[100,-120],l:[-45,-45],f:30}});
+sx("rdl","Peso muerto rumano","isquios","gluteos lumbar","barra",2,"El mejor ejercicio para los isquiotibiales con el músculo estirado. También trabaja glúteos y espalda baja.",
+ "De pie con la barra delante de los muslos y las rodillas un poco dobladas.|Lleva la cadera hacia atrás como si cerraras una puerta con el trasero.|Deja que la barra baje pegada a las piernas, con la espalda recta, hasta sentir estiramiento detrás del muslo.|Vuelve empujando la cadera hacia delante y apretando glúteos.",
+ "No hace falta tocar el suelo: baja hasta donde mantengas la espalda recta (normalmente a mitad de la tibia).",
+ "Redondear la espalda.|Doblar mucho las rodillas (se vuelve una sentadilla).",
+ "3 × 8–10",{eq:[["bb"]],hi:["ham","glu"],A:{at:[112,138],t:180,l:[4,-2],a:[0,0]},B:{at:[112,138],t:102,hd:-20,l:[18,-6],a:[-2,-2]}});
+sx("pmuerto","Peso muerto","gluteos","isquios lumbar trapecio antebrazo cuadriceps","barra",3,"Levantar una barra del suelo: el ejercicio que más músculo trabaja a la vez. Fortalece toda la parte posterior del cuerpo.",
+ "Ponte con la barra sobre la mitad del pie y los pies a la anchura de la cadera.|Agáchate y agarra la barra justo fuera de las piernas.|Baja la cadera hasta que las tibias toquen la barra, saca el pecho y tensa la espalda («dobla» la barra).|Empuja el suelo con las piernas y extiende la cadera hasta quedar erguido, con la barra pegada al cuerpo.|Baja llevando primero la cadera atrás.",
+ "Aprende la técnica con poco peso y, si puedes, con un entrenador.|Respira hondo y aprieta el abdomen antes de cada repetición.",
+ "Redondear la espalda baja.|Tirar con los brazos doblados.|Alejar la barra del cuerpo.",
+ "Fuerza 3–5 × 3–5",{eq:[["bb"]],hi:["glu","ham","low"],A:{at:[112,138],t:132,hd:-20,l:[64,-14],a:[6,6]},B:{at:[112,138],t:180,l:[2,-2],a:[2,2]}});
+/* GLÚTEOS */
+sx("puente","Puente de glúteos","gluteos","isquios lumbar","peso",1,"El ejercicio más sencillo para activar y fortalecer los glúteos. Ideal para principiantes y para quien pasa muchas horas sentado.",
+ "Túmbate boca arriba con las rodillas dobladas y los pies apoyados a la anchura de la cadera.|Aprieta los glúteos y sube la cadera hasta formar una línea recta de rodillas a hombros.|Aguanta 2 segundos arriba.|Baja despacio.",
+ "Empuja con los talones para sentir más el glúteo y menos el cuádriceps.",
+ "Arquear la zona lumbar al subir.|Abrir o cerrar las rodillas.",
+ "3 × 12–20",{eq:[["mat",30,150]],hi:["glu","ham"],A:{h:[112,131],t:-90,hd:0,a:[92,92],l:{k:[150,136],b:1},f:90},B:{h:[112,108],t:-60,hd:-30,a:[62,62],l:{k:[150,136],b:1},f:90}});
+sx("hipthrust","Hip thrust","gluteos","isquios","barra",2,"Con la espalda apoyada en un banco y peso sobre la cadera: el ejercicio con más activación del glúteo mayor según los estudios de electromiografía.",
+ "Apoya la parte baja de los omóplatos en el borde de un banco.|Coloca la barra (con una almohadilla) sobre la cadera y los pies apoyados.|Sube la cadera hasta que el torso quede paralelo al suelo y las tibias verticales.|Aprieta los glúteos 1 segundo y baja controlando.",
+ "Mantén la barbilla hacia el pecho: ayuda a no arquear la espalda.",
+ "Arquear la espalda en lugar de extender la cadera.|Poner los pies demasiado lejos.",
+ "3 × 8–12",{eq:[["bench",14,98,52],["bbhip"]],hi:["glu"],A:{h:[100,126],t:-118,hd:-30,a:[64,64],l:{k:[140,136],b:1},f:90},B:{h:[106,100],t:-92,hd:-50,a:[92,92],l:{k:[140,136],b:1},f:90}});
+sx("patadaglut","Patada de glúteo","gluteos","isquios","peso",1,"A cuatro patas, aísla el glúteo mayor. Se puede hacer con tobillera o banda.",
+ "Colócate a cuatro patas con la espalda plana.|Mantén la rodilla doblada a 90° y lleva el pie hacia el techo.|Sube hasta que el muslo quede paralelo al suelo, apretando el glúteo.|Baja sin apoyar la rodilla y repite.",
+ "No arquees la espalda para subir más: el movimiento es de la cadera.",
+ "Girar la cadera hacia un lado.|Hacerlo con impulso.",
+ "3 × 12–15 por lado",{hi:["glu"],A:{h:[78,99],t:101,hd:-10,a:[0,0],l:[0,-90],f:0},B:{h:[78,99],t:101,hd:-10,a:[0,0],l:[-96,178],l2:[0,-90],f:-90,f2:0}});
+sx("bulgara","Sentadilla búlgara","cuadriceps","gluteos aductores","manc",2,"Sentadilla a una pierna con el pie de atrás elevado. Gran trabajo de glúteo y cuádriceps y corrige diferencias entre piernas.",
+ "Ponte de espaldas a un banco y apoya el empeine de un pie sobre él.|Adelanta el otro pie lo suficiente para que la rodilla no sobrepase mucho la punta.|Baja la cadera en vertical hasta que el muslo delantero quede casi paralelo al suelo.|Empuja con el talón delantero para subir.",
+ "Inclinar un poco el torso hacia delante enfatiza el glúteo; más erguido, el cuádriceps.",
+ "Poner el pie delantero demasiado cerca del banco.|Rebotar abajo.",
+ "3 × 8–12 por pierna",{eq:[["bench",18,104,52],["db"]],hi:["quad","glu"],A:{h:[98,72],t:178,a:[2,2],l:{k:[124,135],b:1},l2:{k:[62,102],b:1},f:90,f2:-100},B:{h:[94,100],t:168,hd:10,a:[2,2],l:{k:[124,135],b:1},l2:{k:[62,102],b:1},f:90,f2:-100}});
+sx("abdlat","Abducción de cadera tumbado","gluteos","","peso",1,"Fortalece el glúteo medio, el que estabiliza la pelvis al caminar y evita que las rodillas se vayan hacia dentro.",
+ "Túmbate de lado con las piernas estiradas y alineadas con el cuerpo.|Apoya la cabeza en el brazo de abajo.|Sube la pierna de arriba unos 30–40°, con la punta del pie mirando al frente.|Baja despacio sin apoyarla del todo.",
+ "Lleva la pierna un poco hacia atrás: así trabaja más el glúteo y menos la cadera delantera.",
+ "Girar la punta del pie hacia el techo.|Rodar la cadera hacia atrás.",
+ "3 × 12–20 por lado",{v:"f",hi:["glu"],A:{h:[100,126],t:90,hd:0,a:[-6,-6],a2:[180,0],l:[0,0],l2:[0,0]},B:{h:[100,126],t:90,a:[-6,-6],a2:[180,0],l:[34,34],l2:[0,0]}});
+sx("monster","Caminata lateral con banda","gluteos","","banda",1,"Con una mini banda en los tobillos o sobre las rodillas: activa el glúteo medio. Gran calentamiento para piernas.",
+ "Coloca una mini banda alrededor de los tobillos o sobre las rodillas.|Flexiona ligeramente rodillas y cadera.|Da pasos laterales cortos manteniendo la banda tensa.|Haz 10–15 pasos hacia un lado y vuelve.",
+ "No dejes que las rodillas se junten.",
+ "Balancear el torso de lado a lado.",
+ "3 × 10–15 pasos por lado",{v:"f",eq:[["bandL"]],hi:["glu"],A:{h:[100,72],a:[14,-30],l:[8,2]},B:{h:[100,72],a:[14,-30],l:[16,8]}});
+/* CUÁDRICEPS */
+sx("sentadilla","Sentadilla","cuadriceps","gluteos aductores","peso",1,"El ejercicio básico para piernas: cuádriceps, glúteos y aductores. Mejora la fuerza para levantarse, subir escaleras y saltar.",
+ "De pie con los pies a la anchura de los hombros y las puntas un poco hacia fuera.|Lleva la cadera atrás y abajo como si te sentaras en una silla baja.|Las rodillas siguen la dirección de los pies (no hacia dentro).|Baja hasta que los muslos queden paralelos al suelo o más, con los talones apoyados.|Sube empujando el suelo.",
+ "Que las rodillas pasen la punta del pie es normal y seguro si no hay dolor.|Si los talones se levantan, coloca una tabla bajo ellos.",
+ "Rodillas hacia dentro.|Redondear la espalda abajo.|Levantar los talones.",
+ "3 × 12–20",{hi:["quad","glu"],A:{h:[100,67],t:180,a:[90,90],l:{k:[100,135],b:1}},B:{h:[78,100],t:140,hd:20,a:[90,90],l:{k:[100,135],b:1}}});
+sx("sentbarra","Sentadilla con barra","cuadriceps","gluteos lumbar aductores","barra",2,"La sentadilla con carga: el gran ejercicio de fuerza para todo el tren inferior.",
+ "Coloca la barra sobre la parte alta de la espalda (no en el cuello) y agárrala firme.|Sácala del soporte y separa los pies a la anchura de los hombros.|Respira hondo, aprieta el abdomen y baja con la cadera atrás y las rodillas hacia fuera.|Baja al menos hasta el paralelo y sube empujando con todo el pie.",
+ "Usa siempre los topes de seguridad del rack.",
+ "Dejar que el pecho caiga hacia delante.|Rodillas hacia dentro al subir.",
+ "Fuerza 4 × 4–6 · Músculo 3 × 8–12",{eq:[["bb"]],hi:["quad","glu"],A:{h:[100,67],t:180,a:[-50,150],l:{k:[100,135],b:1}},B:{h:[80,100],t:146,hd:20,a:[-30,170],l:{k:[100,135],b:1}}});
+sx("goblet","Sentadilla goblet","cuadriceps","gluteos abdomen","manc",1,"Sosteniendo una mancuerna o pesa rusa frente al pecho: la mejor forma de aprender a hacer sentadillas con peso.",
+ "Sostén una mancuerna en vertical o una pesa rusa contra el pecho.|Pies a la anchura de los hombros.|Baja entre las piernas manteniendo el pecho alto y los codos por dentro de las rodillas.|Sube empujando el suelo.",
+ "El peso delante te ayuda a mantener el torso erguido.",
+ "Dejar caer el peso lejos del pecho.",
+ "3 × 10–15",{eq:[["kb"]],hi:["quad","glu"],A:{h:[100,67],t:180,a:[6,160],l:{k:[100,135],b:1}},B:{h:[80,102],t:154,hd:16,a:[30,150],l:{k:[100,135],b:1}}});
+sx("zancada","Zancadas","cuadriceps","gluteos","peso",1,"Ejercicio a una pierna que mejora la fuerza, el equilibrio y corrige diferencias entre lados.",
+ "De pie, da un paso largo hacia delante.|Baja la cadera en vertical hasta que ambas rodillas formen unos 90° y la de atrás casi toque el suelo.|Empuja con el talón delantero para volver.|Alterna de pierna.",
+ "La rodilla delantera apunta a la dirección del pie.",
+ "Dar un paso muy corto (la rodilla se adelanta mucho).|Inclinar el torso.",
+ "3 × 10 por pierna",{hi:["quad","glu"],A:{h:[100,70],t:180,a:[4,10],l:{k:[132,135],b:1},l2:{k:[68,129],b:1},f:90,f2:40},B:{h:[100,100],t:180,a:[4,10],l:{k:[132,135],b:1},l2:{k:[68,129],b:1},f:90,f2:40}});
+sx("prensa","Prensa de piernas","cuadriceps","gluteos","maq",1,"Permite cargar mucho las piernas sin cargar la espalda. Buena opción si tienes molestias lumbares.",
+ "Siéntate con la espalda y la cadera bien apoyadas.|Pon los pies en la plataforma a la anchura de los hombros.|Quita los seguros y baja la plataforma doblando las rodillas hasta unos 90°.|Empuja sin bloquear del todo las rodillas.",
+ "Pies más altos = más glúteo; más bajos = más cuádriceps.",
+ "Despegar la cadera del asiento al bajar.|Bloquear las rodillas de golpe.",
+ "3 × 10–15",{eq:[["incl",36,82,98,128],["plat"]],hi:["quad","glu"],A:{h:[96,122],t:-120,hd:20,a:[60,60],l:{k:[154,72],b:-1},f:150},B:{h:[96,122],t:-120,hd:20,a:[60,60],l:{k:[126,92],b:-1},f:150}});
+sx("extcuad","Extensión de cuádriceps","cuadriceps","","maq",1,"Aísla el cuádriceps. Útil en rehabilitación de rodilla (con indicación) y para sumar volumen.",
+ "Siéntate en la máquina con la espalda apoyada y el rodillo sobre los tobillos.|Agarra los mangos.|Estira las rodillas hasta casi bloquearlas.|Aprieta 1 segundo y baja despacio.",
+ "Controla la bajada: es donde más trabaja.",
+ "Levantar la cadera del asiento.|Usar impulso.",
+ "3 × 12–15",{eq:[["box",56,104,48],["mach",52],["ankpad"]],hi:["quad"],A:{h:[80,100],t:184,a:[20,80],l:[90,6],f:90},B:{h:[80,100],t:184,a:[20,80],l:[90,88],f:170}});
+sx("pared","Sentadilla en pared","cuadriceps","gluteos","peso",1,"Isométrico sin impacto. Estudios recientes muestran que los ejercicios isométricos como este bajan la presión arterial.",
+ "Apoya la espalda en una pared.|Baja deslizándote hasta que las rodillas formen 90°.|Rodillas sobre los tobillos, peso en los talones.|Aguanta respirando con normalidad.",
+ "Si 90° es mucho, empieza más arriba y baja poco a poco con las semanas.",
+ "Rodillas por delante de los pies.|Aguantar la respiración.",
+ "3–4 × 30–60 s",{eq:[["wall",58]],hi:["quad"],A:{h:[72,102],t:180,a:[4,10],l:[90,0],f:90}});
+sx("stepup","Subir al cajón (step-up)","cuadriceps","gluteos","peso",1,"Sube a un banco o escalón. Muy funcional: imita subir escaleras.",
+ "Ponte frente a un banco o escalón estable.|Apoya un pie entero arriba.|Empuja con esa pierna para subir hasta quedar de pie, sin impulsarte con la de abajo.|Baja despacio con la misma pierna.",
+ "Cuanto más alto el cajón, más glúteo.",
+ "Impulsarse con el pie de abajo.|Dejar que la rodilla se vaya hacia dentro.",
+ "3 × 10 por pierna",{vb:"0 -22 200 172",eq:[["box",104,112,56]],hi:["quad","glu"],A:{h:[100,70],t:176,a:[4,10],l:{k:[126,110],b:1},l2:{k:[96,136],b:1},f:90},B:{h:[120,44],t:180,a:[4,10],l:{k:[126,110],b:1},l2:{k:[112,104],b:1},f:90,f2:30}});
+/* ISQUIOS */
+sx("curlfem","Curl femoral tumbado","isquios","pantorrillas","maq",1,"Aísla los isquiotibiales en su función de doblar la rodilla.",
+ "Túmbate boca abajo en la máquina con el rodillo sobre los tobillos.|Agarra los mangos y mantén la cadera pegada.|Lleva los talones hacia los glúteos.|Baja despacio hasta casi estirar.",
+ "Apunta los dedos de los pies hacia las espinillas para más fuerza.",
+ "Levantar la cadera.|Soltar el peso al bajar.",
+ "3 × 10–15",{eq:[["bench",48,110,110],["ankpad"]],hi:["ham"],A:{h:[100,103],t:90,hd:0,a:[10,60],l:[-90,-90],f:0},B:{h:[100,103],t:90,a:[10,60],l:[-90,176],f:-90}});
+sx("nordico","Curl nórdico","isquios","","peso",3,"El ejercicio con más evidencia para prevenir lesiones de isquiotibiales: en estudios con futbolistas redujo estas lesiones alrededor de un 50 %.",
+ "Arrodíllate sobre una superficie blanda y fija los tobillos (bajo un sofá o con un compañero).|Mantén el cuerpo recto de rodillas a cabeza.|Déjate caer hacia delante lo más lento posible frenando con los isquios.|Amortigua con las manos y vuelve empujando un poco.",
+ "Al principio solo podrás controlar parte de la bajada: es normal.",
+ "Doblar la cadera (sacar el trasero).|Caer de golpe.",
+ "2–3 × 3–6",{eq:[["mat",40,140],["pad",44,124,14,10]],hi:["ham"],A:{at:[92,134],g:"knee",t:180,a:[30,100],l:[0,-90],f:-180},B:{at:[92,134],g:"knee",t:128,hd:-10,a:[70,100],l:[-52,-90],f:-180}});
+sx("rdluna","Peso muerto a una pierna","isquios","gluteos","manc",2,"Trabaja isquios y glúteo de una pierna a la vez y mejora mucho el equilibrio.",
+ "De pie sobre una pierna con la rodilla un poco doblada.|Inclina el torso hacia delante mientras la otra pierna se eleva atrás, en línea con la espalda.|Baja hasta que el torso quede casi paralelo al suelo.|Vuelve apretando el glúteo de la pierna de apoyo.",
+ "Mantén la cadera nivelada, sin abrirla hacia un lado.|Empieza sin peso hasta dominar el equilibrio.",
+ "Redondear la espalda.|Girar la cadera.",
+ "3 × 8–10 por pierna",{eq:[["db"]],hi:["ham","glu"],A:{at:[110,138],t:180,a:[2,2],l:[4,-2],l2:[-4,-6],f2:120},B:{at:[110,138],t:96,hd:-10,a:[2,2],l:[14,-6],l2:[-82,-82],f2:10}});
+/* ADUCTORES */
+sx("sumo","Sentadilla sumo","aductores","gluteos cuadriceps","peso",1,"Sentadilla con los pies muy abiertos: trabaja más los aductores y el glúteo.",
+ "Separa los pies bastante más que los hombros con las puntas hacia fuera (unos 45°).|Baja la cadera en vertical llevando las rodillas hacia fuera, en dirección a los pies.|Mantén el torso erguido.|Sube apretando glúteos.",
+ "Puedes sostener una mancuerna o pesa rusa colgando entre las piernas.",
+ "Dejar que las rodillas se cierren.",
+ "3 × 12–15",{v:"f",eq:[["kb"]],hi:["add","glu","quad"],A:{h:[100,72],a:[6,-2],a2:[6,-2],l:{k:[66,136],b:-1}},B:{h:[100,96],a:[2,-8],l:{k:[66,136],b:-1}}});
+sx("zanclat","Zancada lateral","aductores","cuadriceps gluteos","peso",1,"Estira y fortalece el interior del muslo, y mejora el movimiento lateral.",
+ "De pie con los pies bastante separados.|Lleva la cadera hacia un lado doblando esa rodilla mientras la otra pierna queda estirada.|Baja hasta sentir estiramiento en el interior del muslo estirado.|Vuelve al centro empujando y cambia de lado.",
+ "Mantén ambos pies apoyados y apuntando al frente.",
+ "Dejar que la rodilla doblada se vaya hacia dentro.",
+ "3 × 8–10 por lado",{v:"f",hi:["add","quad"],A:{h:[100,74],a:[10,10],l:{k:[62,136],b:-1,own:1},l2:{k:[138,136],b:-1,own:1}},B:{h:[78,98],t:182,a:[20,60],a2:[-6,-60],l:{k:[62,136],b:-1,own:1},l2:{k:[138,136],b:-1,own:1}}});
+sx("copenhague","Plancha Copenhague","aductores","oblicuos","peso",2,"Plancha lateral con la pierna de arriba apoyada en un banco. En futbolistas redujo las lesiones de ingle de forma importante.",
+ "Túmbate de lado y apoya la parte interna de la rodilla (más fácil) o del pie (más difícil) de arriba sobre un banco.|Apoya el antebrazo de abajo bajo el hombro.|Sube la cadera hasta alinear el cuerpo; la pierna de abajo puede quedar colgando o subir junto al banco.|Aguanta y cambia de lado.",
+ "Empieza con la rodilla apoyada y 10–15 segundos.",
+ "Dejar caer la cadera.",
+ "3 × 10–30 s por lado",{v:"f",eq:[["box",6,114,40]],hi:["add","obl"],A:{h:[96,91.5],t:111,a:[111,111],a2:[69,69],l:[0,0],l2:[59,69]}});
+/* PANTORRILLAS */
+sx("talones","Elevación de talones de pie","pantorrillas","","peso",1,"Fortalece los gemelos. Mejor en el borde de un escalón para trabajar todo el recorrido.",
+ "Ponte con la parte delantera de los pies en el borde de un escalón (agárrate a algo).|Baja los talones por debajo del escalón para estirar.|Sube lo más alto que puedas sobre las puntas.|Aguanta 1 segundo arriba y baja despacio.",
+ "Haz pausas abajo (estirado) y arriba: elimina el rebote y da mejores resultados.",
+ "Rebotar.|Hacer medio recorrido.",
+ "3 × 12–20",{hi:["calf"],A:{at:[104,138],f:90},B:{at:[104,138],f:140}});
+sx("talsent","Elevación de talones sentado","pantorrillas","","manc",1,"Con la rodilla doblada trabaja sobre todo el sóleo, el músculo profundo de la pantorrilla.",
+ "Siéntate con los pies apoyados y una mancuerna o peso sobre las rodillas.|Sube los talones todo lo posible.|Aguanta 1 segundo y baja despacio.",
+ "El sóleo responde bien a muchas repeticiones.",
+ "Rebotar en la parte baja.",
+ "3 × 15–25",{eq:[["box",50,104,46]],hi:["calf"],A:{h:[76,100],t:180,a:[20,90],l:[90,0],f:90},B:{h:[76,100],t:180,a:[20,90],l:[90,-8],f:136}});
+sx("comba","Saltar la cuerda","pantorrillas","hombros","peso",1,"Cardio con mucho trabajo de pantorrillas, coordinación y huesos más fuertes por el impacto.",
+ "Sostén los mangos a la altura de la cadera con los codos cerca del cuerpo.|Gira la cuerda con las muñecas, no con los brazos.|Salta solo 2–3 cm sobre la parte delantera de los pies.|Mantén un ritmo constante y respira.",
+ "Empieza con series cortas de 30 segundos: las pantorrillas se cansan rápido.",
+ "Saltar muy alto.|Caer sobre los talones.",
+ "5–10 rondas de 30–60 s",{v:"f",dur:.9,eq:[["rope"]],hi:["calf"],A:{h:[100,68],a:[24,40],l:[2,0],ry:150},B:{h:[100,60],a:[24,40],l:[2,0],ry:-30}});
+/* TRAPECIO Y CUELLO */
+sx("encog","Encogimientos de hombros","trapecio","antebrazo","manc",1,"Trabaja el trapecio superior. Útil para quien quiere un cuello y trapecio más fuertes.",
+ "De pie con una mancuerna en cada mano a los lados.|Sube los hombros en vertical hacia las orejas.|Aguanta 1 segundo arriba.|Baja despacio.",
+ "Solo arriba y abajo: girar los hombros no aporta nada.",
+ "Doblar los codos.|Adelantar la cabeza.",
+ "3 × 12–15",{v:"f",eq:[["db"]],hi:["trap"],A:{h:[100,68],a:[6,4]},B:{h:[100,68],up:7,a:[6,4]}});
+sx("ytw","Elevaciones Y-T-W boca abajo","trapecio","hombros espalda","peso",1,"Fortalece el trapecio medio e inferior y el deltoides posterior: los músculos que tiran de los hombros hacia atrás.",
+ "Túmbate boca abajo con la frente apoyada en una toalla.|Estira los brazos formando una «Y» con los pulgares hacia el techo.|Sube los brazos unos centímetros juntando los omóplatos hacia abajo.|Repite en forma de «T» (brazos en cruz) y de «W» (codos doblados).",
+ "Sin peso es suficiente al principio; luego usa botellas de agua.",
+ "Subir el pecho en vez de los brazos.|Encoger los hombros.",
+ "2–3 × 8–10 de cada letra",{eq:[["mat",20,160]],hi:["trap","dl"],A:{h:[80,131],t:90,hd:-4,a:[94,94],l:[-90,-90],f:0},B:{h:[80,131],t:92,hd:0,a:[112,112],l:[-90,-90],f:0}});
+/* ---- Postura y movilidad (también aparecen en sus músculos) ---- */
+sx("chintuck","Retracción de mentón (chin tuck)","trapecio","","peso",1,"El ejercicio n.º 1 para la cabeza adelantada («cuello de texto»). Fortalece los flexores profundos del cuello, que en estudios mejora el ángulo del cuello y reduce el dolor cervical.",
+ "Siéntate o ponte de pie con la espalda recta y mira al frente.|Lleva la cabeza hacia atrás en horizontal, como si hicieras una «papada», sin mirar hacia abajo.|Notarás un estiramiento en la base del cráneo.|Aguanta 5 segundos y relaja.",
+ "Hazlo varias veces al día: en el semáforo, frente al computador o al mirar el celular.|Para más intensidad, hazlo tumbado boca arriba y despega la cabeza apenas 1 cm.",
+ "Inclinar la cabeza hacia abajo en lugar de llevarla atrás.|Hacerlo con brusquedad.",
+ "2–3 × 10 (5 s cada una), a diario",{hi:["nk"],pos:1,A:{at:[100,138],a:[4,10],hx:5,hd:-6},B:{at:[100,138],a:[4,10],hx:-2,hd:4}});
+sx("angeles","Ángeles en la pared","trapecio","hombros espalda","peso",1,"Moviliza la columna dorsal y fortalece los músculos que retraen los omóplatos. Corrige los hombros redondeados.",
+ "Apoya en la pared la espalda, los glúteos y, si puedes, la cabeza; pies un palmo separados de la pared.|Coloca los brazos en forma de «W» con los codos y el dorso de las manos tocando la pared.|Desliza los brazos hacia arriba hasta formar una «Y», sin despegarlos.|Baja de nuevo a la «W» apretando los omóplatos hacia abajo.",
+ "Si no llegas a tocar la pared con las manos, hazlo hasta donde puedas: mejorará con las semanas.",
+ "Arquear la zona lumbar para «hacer trampa».|Despegar la cabeza o los codos.",
+ "2–3 × 10",{v:"f",hi:["trap","dl"],pos:1,A:{h:[100,68],a:[70,170]},B:{h:[100,68],a:[150,170]}});
+sx("pullapart","Separación con banda","trapecio","hombros espalda","banda",1,"Con una banda elástica: fortalece la parte de atrás de los hombros y el trapecio medio. Ideal para hacer entre horas de escritorio.",
+ "Sujeta una banda con ambas manos al frente, a la altura del pecho, con los brazos estirados.|Separa las manos llevando la banda hacia el pecho.|Junta los omóplatos al final, sin encoger los hombros.|Vuelve despacio.",
+ "Agarre más estrecho = más difícil.",
+ "Doblar los codos.|Arquear la espalda.",
+ "2–3 × 15–20",{v:"f",eq:[["band"]],hi:["trap","dl"],pos:1,A:{h:[100,68],a:[40,-40]},B:{h:[100,68],a:[90,92]}});
+sx("pectoral","Estiramiento de pectoral en la puerta","pecho","","peso",1,"Estira el pecho y la parte delantera del hombro, que se acortan al pasar muchas horas sentado y redondean la postura.",
+ "Ponte en el marco de una puerta y apoya el antebrazo con el codo a la altura del hombro.|Da un pequeño paso adelante con el pie del mismo lado.|Gira suavemente el torso en dirección contraria hasta sentir estiramiento en el pecho.|Aguanta 30 segundos respirando y cambia de lado.",
+ "Cambia la altura del codo (más arriba o más abajo) para estirar distintas partes del pecho.",
+ "Forzar hasta sentir dolor u hormigueo en el brazo.|Arquear la espalda baja.",
+ "2–3 × 30 s por lado",{eq:[["mach",64]],hi:["pec"],pos:1,A:{at:[106,138],t:180,a:[-88,180],l:[8,0],l2:[-8,-6]},B:{at:[110,138],t:174,a:[-96,178],l:[14,-4],l2:[-10,-8]}});
+sx("gatocamello","Gato-camello","lumbar","abdomen","peso",1,"Moviliza toda la columna, alivia la rigidez y el dolor de espalda. Recomendado como calentamiento por McGill.",
+ "Colócate a cuatro patas: manos bajo los hombros y rodillas bajo la cadera.|Inhala mientras dejas caer el abdomen, sacas pecho y miras al frente (vaca).|Exhala mientras redondeas la espalda hacia el techo y llevas la barbilla al pecho (gato).|Alterna lento y sin forzar.",
+ "Muévete vértebra a vértebra; el objetivo es movilidad, no estiramiento extremo.",
+ "Hacerlo rápido.|Doblar los codos.",
+ "2 × 8–10 ciclos",{hi:["low","back"],pos:1,A:{h:[78,99],t:101,hd:-30,cv:-4,a:[0,0],l:[0,-90],f:0},B:{h:[78,99],t:101,hd:40,cv:6,a:[0,0],l:[0,-90],f:0}});
+sx("flexcadera","Estiramiento de flexores de cadera","cuadriceps","gluteos","peso",1,"Estar sentado muchas horas acorta los flexores de la cadera, que tiran de la pelvis hacia delante y aumentan la curva lumbar.",
+ "Ponte en posición de caballero: una rodilla en el suelo (sobre un cojín) y el otro pie delante.|Aprieta el glúteo del lado de la rodilla apoyada y mete la pelvis (como guardar la cola).|Lleva la cadera suavemente hacia delante hasta sentir estiramiento delante del muslo de atrás.|Sube el brazo de ese lado para estirar más. Aguanta 30 s y cambia.",
+ "La clave es apretar el glúteo: sin eso, solo arqueas la espalda.",
+ "Arquear la zona lumbar.|Adelantar tanto que la rodilla delantera pase mucho el pie.",
+ "2–3 × 30 s por lado",{hi:["quad"],pos:1,A:{h:[96,97],t:180,a:[4,8],l:{k:[128,135],b:1},l2:{k:[60,130],b:-1},f:90,f2:-90},B:{h:[104,100],t:184,a:[174,178],l:{k:[128,135],b:1},l2:{k:[60,130],b:-1},f:90,f2:-90}});
+sx("nino","Postura del niño","lumbar","espalda","peso",1,"Postura de descanso del yoga que estira la espalda, los dorsales y la cadera. Relaja y ayuda a descomprimir.",
+ "Arrodíllate y siéntate sobre los talones con las rodillas algo separadas.|Inclínate hacia delante y apoya la frente en el suelo.|Estira los brazos por delante con las palmas apoyadas.|Respira lento y profundo durante 30–60 segundos.",
+ "Lleva las manos hacia un lado para estirar más el dorsal del lado contrario.",
+ "Forzar si hay dolor de rodilla (pon un cojín entre glúteos y talones).",
+ "2–3 × 30–60 s",{hi:["low","back"],pos:1,A:{h:[78,99],t:101,hd:-10,a:[0,0],l:[0,-90],f:0},B:{h:[68,118],t:80,hd:10,cv:3,a:[82,86],l:[63,-90],f:-90}});
+sx("trapest","Estiramiento de trapecio superior","trapecio","","peso",1,"Alivia la tensión del cuello y los hombros, típica del estrés y del uso del computador.",
+ "Siéntate recto y sujeta el borde de la silla con una mano para bajar ese hombro.|Inclina la cabeza hacia el lado contrario, llevando la oreja al hombro.|Con la otra mano, añade una presión muy suave sobre la cabeza.|Aguanta 30 segundos y cambia de lado.",
+ "Gira un poco la nariz hacia la axila para estirar el elevador de la escápula.",
+ "Tirar fuerte de la cabeza.|Subir el hombro del lado estirado.",
+ "2 × 30 s por lado",{v:"f",hi:["trap"],pos:1,A:{h:[100,68],hd:0,a:[8,4],a2:[150,-80]},B:{h:[100,68],hd:22,a:[8,4],a2:[146,-60]}});
+sx("toracica","Extensión torácica en silla","espalda","trapecio","peso",1,"Mejora la movilidad de la parte alta de la espalda, que se encorva con el tiempo sentado. Ayuda a enderezar la postura sin forzar la zona lumbar.",
+ "Siéntate en una silla con respaldo bajo que te llegue a media espalda.|Entrelaza las manos detrás de la cabeza con los codos juntos.|Inclínate hacia atrás sobre el respaldo, extendiendo la parte alta de la espalda.|Vuelve y repite. También puedes hacerlo tumbado sobre un rodillo de espuma.",
+ "Mantén las costillas «abajo»: el movimiento es de la espalda alta, no de la baja.",
+ "Arquear la zona lumbar.|Tirar del cuello con las manos.",
+ "2 × 10",{eq:[["box",58,104,44],["pad",50,74,8,34]],hi:["back"],pos:1,A:{h:[82,100],t:180,hd:4,a:[158,-30],l:[90,0],f:90},B:{h:[82,100],t:198,hd:-14,cv:-3,a:[178,-20],l:[90,0],f:90}});
+sx("isquioest","Estiramiento de isquiotibiales","isquios","","peso",1,"Unos isquios flexibles facilitan agacharse con la espalda recta y alivian tensión en la zona lumbar.",
+ "De pie, apoya el talón de una pierna en un escalón o silla baja con la rodilla estirada.|Mantén la espalda recta.|Inclínate desde la cadera hacia delante hasta sentir estiramiento detrás del muslo.|Aguanta 30 s y cambia.",
+ "Saca un poco el trasero hacia atrás: así estiras el isquio y no la espalda.",
+ "Redondear la espalda para llegar más lejos.",
+ "2–3 × 30 s por pierna",{eq:[["box",130,112,40]],hi:["ham"],pos:1,A:{at:[96,138],g:"toe",t:180,a:[6,10],l2:[0,0],l:{k:[146,108],b:1},f:160},B:{at:[96,138],t:140,hd:-12,a:[60,60],l2:[0,0],l:{k:[146,108],b:1},f:160}});
+sx("sentprof","Sentadilla profunda","cuadriceps","gluteos aductores lumbar","peso",1,"Quedarse en cuclillas mejora la movilidad de tobillos, cadera y espalda baja. En muchas culturas es una postura de descanso diaria.",
+ "Separa los pies a la anchura de los hombros o un poco más, con las puntas hacia fuera.|Baja todo lo posible manteniendo los talones en el suelo.|Junta las manos y empuja suavemente las rodillas hacia fuera con los codos.|Respira y quédate 30–60 segundos.",
+ "Si se te levantan los talones, sujétate a algo o pon un libro bajo ellos.",
+ "Forzar con dolor de rodilla.",
+ "2–3 × 30–60 s",{hi:["glu","add"],pos:1,A:{h:[100,67],t:180,a:[4,10],l:{k:[100,135],b:1}},B:{h:[86,112],t:156,hd:14,a:[30,150],l:{k:[100,135],b:1}}});
+sx("retesc","Retracción escapular sentado","trapecio","espalda","peso",1,"Despierta los músculos que llevan los hombros atrás. Perfecto como «pausa activa» cada hora frente a la pantalla.",
+ "Siéntate al borde de la silla con la espalda recta.|Con los brazos a los lados y los codos doblados, junta los omóplatos hacia atrás y abajo.|Aguanta 5 segundos sin encoger los hombros.|Relaja y repite.",
+ "Imagina que quieres guardar los omóplatos en los bolsillos de atrás del pantalón.",
+ "Encoger los hombros hacia las orejas.|Sacar la barriga y arquear la espalda.",
+ "2 × 10 (5 s)",{eq:[["box",58,104,44]],hi:["trap","back"],pos:1,A:{h:[82,100],t:178,a:[14,100],l:[90,0],f:90},B:{h:[82,100],t:182,a:[-22,92],l:[90,0],f:90}});
+sx("jumpjack","Saltos de tijera","pantorrillas","hombros cuadriceps","peso",1,"Cardio básico para calentar todo el cuerpo y subir pulsaciones.",
+ "De pie con los pies juntos y los brazos a los lados.|Salta abriendo las piernas y subiendo los brazos por encima de la cabeza.|Salta de nuevo volviendo a la posición inicial.|Mantén un ritmo constante.",
+ "Versión sin impacto: abre una pierna cada vez en lugar de saltar.",
+ "Caer con las rodillas rígidas.",
+ "3 × 30–45 s",{v:"f",dur:1.1,hi:["calf","dl"],A:{h:[100,68],a:[8,6],l:[3,0]},B:{h:[100,66],a:[158,166],l:[15,15]}});
+sx("burpee","Burpees","cuadriceps","pecho hombros abdomen","peso",2,"Ejercicio de cuerpo completo muy intenso: sentadilla, plancha y salto. Excelente para la condición física.",
+ "De pie, agáchate y apoya las manos en el suelo.|Salta con los pies hacia atrás hasta quedar en plancha (puedes añadir una flexión).|Salta con los pies de vuelta hacia las manos.|Salta hacia arriba con los brazos por encima de la cabeza.",
+ "Sin salto ni flexión es mucho más fácil: adapta la versión a tu nivel.",
+ "Hundir la cadera en la plancha.|Caer con las rodillas rígidas.",
+ "3–5 × 8–12",{hi:["quad","pec"],dur:2.4,A:{h:[78,100],t:140,hd:20,a:[12,6],l:{k:[100,135],b:1}},B:{at:[40,138],t:110.4,hd:-22,l:[-69.6,-69.6],f:20.4,a:{k:[139,137],b:1}}});
+/* ---- Rostro: ilustración animada de frente ("f") o de perfil ("p") ---- */
+const SFH="var(--sfh)";
+function faceF(p,hi,ext){const ey=p.ey??1,br=p.br||0,m=p.m??1,mo=p.mo||0,sm=p.sm||0,pk=p.pk||0,ch=p.ch||0,pl=p.pl||0,pr=p.pr||0,lc=p.lc||0;
+  const H=s=>hi&&hi.includes(s);
+  /* contorno de la cabeza (con mejillas infladas) */
+  const head=`M100 24C138 24 158 52 158 90C${158+pr*10} 116 ${150+pr*8} 146 120 172C110 180 90 180 80 172C${50-pl*8} 146 ${42-pl*10} 116 42 90C42 52 62 24 100 24Z`;
+  let o=`<path d="M86 166h28l6 34H80z" fill="var(--fsk2)"/><ellipse cx="41" cy="100" rx="7" ry="13" fill="var(--fsk2)"/><ellipse cx="159" cy="100" rx="7" ry="13" fill="var(--fsk2)"/>`+
+   `<path d="${head}" fill="var(--fsk)"/>`+
+   `<path d="M44 82C42 46 66 20 100 20s58 26 56 62c-8-18-22-30-40-32-14 8-34 10-58 8-6 6-10 14-14 24z" fill="var(--fhair)"/>`;
+  /* músculos resaltados */
+  if(H("zig"))o+=`<path d="M62 104 88 ${140-sm*3}M138 104 112 ${140-sm*3}" stroke="${SFH}" stroke-width="7" stroke-linecap="round" opacity=".55"/>`;
+  if(H("buc"))o+=`<ellipse cx="${66-pl*4}" cy="134" rx="${12+pl*4}" ry="14" fill="${SFH}" opacity=".4"/><ellipse cx="${134+pr*4}" cy="134" rx="${12+pr*4}" ry="14" fill="${SFH}" opacity=".4"/>`;
+  if(H("ooc"))o+=`<ellipse cx="76" cy="94" rx="19" ry="14" fill="none" stroke="${SFH}" stroke-width="5" opacity=".5"/><ellipse cx="124" cy="94" rx="19" ry="14" fill="none" stroke="${SFH}" stroke-width="5" opacity=".5"/>`;
+  if(H("oor"))o+=`<ellipse cx="100" cy="140" rx="${22-pk*8}" ry="12" fill="none" stroke="${SFH}" stroke-width="6" opacity=".5"/>`;
+  if(H("mej"))o+=`<ellipse cx="70" cy="${118-ch*9}" rx="14" ry="10" fill="${SFH}" opacity=".45"/><ellipse cx="130" cy="${118-ch*9}" rx="14" ry="10" fill="${SFH}" opacity=".45"/>`;
+  /* mejillas (rubor que sube al sonreír) */
+  o+=`<ellipse cx="68" cy="${122-ch*9}" rx="11" ry="${7+ch*1.5}" fill="var(--fblush)"/><ellipse cx="132" cy="${122-ch*9}" rx="11" ry="${7+ch*1.5}" fill="var(--fblush)"/>`;
+  /* cejas */
+  o+=`<path d="M62 ${76-br*7}Q76 ${70-br*8} 90 ${76-br*5}M110 ${76-br*5}Q124 ${70-br*8} 138 ${76-br*7}" stroke="var(--fhair)" stroke-width="4.5" fill="none" stroke-linecap="round"/>`;
+  /* ojos (se entrecierran al sonreír de verdad) */
+  const e=(cx)=>{const h=8*ey;return`<path d="M${cx-12} 93Q${cx} ${93-h} ${cx+12} 93Q${cx} ${93+h*.8} ${cx-12} 93Z" fill="#fff"/>`+(ey>.15?`<circle cx="${cx}" cy="93" r="${Math.min(4.6,5*ey)}" fill="#3b2a1e"/>`:"")+
+    `<path d="M${cx-12} 93Q${cx} ${93-h} ${cx+12} 93" stroke="#3b2a1e" stroke-width="1.6" fill="none"/>`+(ch>.4?`<path d="M${cx+13} 96l4 2M${cx+13} 92l4-1" stroke="var(--fline)" stroke-width="1.2" opacity="${ch-.3}"/>`:"")};
+  o+=e(76).replace(/M64 93Q76/,"M64 93Q76")+e(124).replace(/l4 2/g,"l4 2");
+  /* nariz */
+  o+=`<path d="M100 98c-3 10-7 20-9 24 3 3 13 3 18 0" stroke="var(--fline)" stroke-width="2" fill="none" stroke-linecap="round"/>`;
+  /* boca */
+  const w=22*m*(1-pk*.55)+sm*4,cy=142-sm*2,up=sm*8;
+  if(pk>.5)o+=`<ellipse cx="100" cy="142" rx="${7+mo*2}" ry="${6+mo*3}" fill="#b0564f"/><ellipse cx="100" cy="142" rx="3" ry="${2+mo*3}" fill="#5a1f1c"/>`;
+  else{const top=cy-2-mo*4,bot=cy+2+mo*10+(lc?-2:0);
+    o+=`<path d="M${100-w} ${cy-up}Q100 ${top-up*.2} ${100+w} ${cy-up}Q100 ${bot+up*.9} ${100-w} ${cy-up}Z" fill="${mo>.1?"#5a1f1c":"#b0564f"}"/>`+
+     (mo>.1&&!lc?`<path d="M${100-w*.7} ${top+1-up*.1}Q100 ${top+5} ${100+w*.7} ${top+1-up*.1}" stroke="#fff" stroke-width="3" fill="none"/>`:"")+
+     (lc?`<path d="M${100-w} ${cy-up}Q100 ${top-up*.2} ${100+w} ${cy-up}M${100-w} ${cy-up}Q100 ${bot+up*.9} ${100+w} ${cy-up}" stroke="#b0564f" stroke-width="5" fill="none"/>`:"")}
+  if(pl>.2)o+=`<path d="M${46-pl*12} 124q-6 14 4 26" stroke="var(--fline)" stroke-width="1.4" fill="none" opacity=".6"/>`;
+  if(pr>.2)o+=`<path d="M${154+pr*12} 124q6 14-4 26" stroke="var(--fline)" stroke-width="1.4" fill="none" opacity=".6"/>`;
+  /* dedos (masaje) */
+  if(p.fx!=null)o+=[[p.fx,p.fy],[200-p.fx,p.fy]].map(([x,y])=>`<ellipse cx="${x}" cy="${y}" rx="6" ry="9" fill="var(--fsk2)" stroke="var(--fline)" stroke-width="1.4"/>`).join("");
+  return o+(ext||"")}
+function faceP(p,hi,ext){const hx=p.hx||0,tl=p.tl||0,tp=p.tp||0,jf=p.jf||0,H=s=>hi&&hi.includes(s);
+  /* perfil mirando a la derecha. hx = cabeza adelantada, tl = mirar hacia arriba (grados), tp = lengua 0 abajo → 1 en el paladar, jf = mandíbula adelantada */
+  const a=-tl*Math.PI/180,px=80,py=150,T=(x,y)=>[px+hx+(x-px)*Math.cos(a)-(y-py)*Math.sin(a),py+(x-px)*Math.sin(a)+(y-py)*Math.cos(a)],P=q=>q.map(n=>n.toFixed(1)).join(" ");
+  const nape=T(62,138),thr=T(104,158),tr=`translate(${hx} 0) rotate(${-tl} ${px} ${py})`;
+  let o=`<path d="M14 200C24 182 52 176 66 174L108 176C128 178 156 186 176 200Z" fill="var(--fsk2)"/>`+
+   `<path d="M${P(nape)}Q${P([(nape[0]+66)/2-4,(nape[1]+186)/2])} 66 186L110 186Q${P([(thr[0]+110)/2+2,(thr[1]+186)/2])} ${P(thr)}Z" fill="var(--fsk2)"/>`;
+  if(H("cuello"))o+=`<path d="M${P([thr[0]-14,thr[1]-2])}Q${P([(thr[0]+96)/2-8,(thr[1]+184)/2])} 92 182" stroke="${SFH}" stroke-width="10" fill="none" stroke-linecap="round" opacity=".5"/>`;
+  if(H("platisma"))o+=`<path d="M${P([thr[0]-2,thr[1]+2])}Q${P([(thr[0]+108)/2+3,(thr[1]+184)/2])} 108 184" stroke="${SFH}" stroke-width="11" fill="none" stroke-linecap="round" opacity=".55"/>`;
+  const lip=jf?`C${154+jf} 124 ${154+jf} 128 ${150+jf} 130C${152+jf} 136 ${152+jf} 142 ${146+jf*.6} 146`:`C154 124 154 128 150 130C152 136 152 142 146 146`;
+  o+=`<g transform="${tr}"><path d="M60 140C48 120 44 96 48 76C54 44 80 28 108 30C134 32 150 50 152 72C153 78 152 82 150 84L160 104C162 107 160 110 156 110L152 112C154 116 155 118 153 121L150 122${lip}C140 150 130 150 120 148C112 150 106 152 102 158C88 162 70 154 60 140Z" fill="var(--fsk)"/>`+
+   `<path d="M47 86C44 50 72 24 108 27C136 29 154 48 153 70C144 58 128 50 110 51C96 52 86 58 80 70C72 68 64 72 62 82C56 80 50 82 47 86Z" fill="var(--fhair)"/>`+
+   `<ellipse cx="84" cy="96" rx="8" ry="12" fill="var(--fsk2)"/><path d="M82 90q4 6 0 12" stroke="var(--fline)" stroke-width="1.4" fill="none"/>`+
+   `<path d="M132 86q6-4 12 0" stroke="#3b2a1e" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M130 76q8-5 17-1" stroke="var(--fhair)" stroke-width="3.5" fill="none" stroke-linecap="round"/>`+
+   `<path d="M150 122l-6 .5" stroke="#9c4a44" stroke-width="1.6" stroke-linecap="round"/>`;
+  if(p.tongue){const L=(lo,up)=>lo+(up-lo)*tp,tg=`M112 ${L(132,124)}Q${L(130,128)} ${L(126,108)} ${L(146,124)} ${L(118,116)}Q150 ${L(127,121)} 146 ${L(130,124)}Q128 ${L(137,129)} 112 ${L(136,130)}Z`;
+    o+=`<path d="M151 113Q132 104 110 114" stroke="var(--fline)" stroke-width="1.6" stroke-dasharray="3 3" fill="none"/>`+
+     `<path d="${tg}" fill="#d77a73" stroke="#9c4a44" stroke-width="1.2"/>`+
+     `<text x="122" y="101" font-size="8.5" fill="var(--fline)" text-anchor="middle">paladar</text>`}
+  o+=`</g>`;
+  return o+(ext||"")}
+/* flechas */
+const fArr=(x1,y1,x2,y2)=>{const a=Math.atan2(y2-y1,x2-x1),h=7;return`<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" stroke="var(--sfh)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`};
+function faceDraw(x,p){const ext=(x.ar||[]).map(a=>fArr(...a)).join("");return x.v==="p"?faceP(p,x.hi,ext):faceF(p,x.hi,ext)}
+const SFACE=[];
+function sfx(id,n,ev,evn,d,how,tip,dose,fig){SFACE.push({id,n,ev,evn,d,how:how.split("|"),tip:tip?tip.split("|"):[],dose,fig:Object.assign({id:"f_"+id,face:1},fig)})}
+/* nivel de evidencia: 3 alta · 2 moderada · 1 baja · 0 solo efecto temporal */
+sfx("mejillas","Elevación de mejillas",2,"Estudio en JAMA Dermatology (2018)","Del programa de yoga facial que se probó en la Universidad Northwestern: tras 20 semanas, las participantes tenían mejillas más llenas y parecían, en promedio, unos 3 años más jóvenes según evaluadores que no sabían quién había entrenado.",
+ "Abre la boca formando una «O» y cubre los dientes con los labios.|Sin abrir más la boca, sonríe con las comisuras para elevar las mejillas.|Coloca los dedos suavemente sobre la parte alta de las mejillas y siente cómo suben.|Mantén 30 segundos, relaja y repite.",
+ "El estudio fue pequeño (16 personas que lo completaron, sin grupo de control), así que tómalo como algo prometedor, no como una garantía.|La constancia es la clave: en el estudio se practicaba 30 minutos al día las primeras 8 semanas.",
+ "3 × 30 s",{hi:["mej","zig"],A:{m:1,mo:0,sm:0,ch:0},B:{m:.55,mo:.5,sm:.8,ch:1,pk:.2},ar:[[52,132,52,112],[148,132,148,112]]});
+sfx("sonrisa","Sonrisa auténtica (de Duchenne)",3,"Muchos estudios sobre atractivo percibido","Una sonrisa real activa también los músculos de alrededor de los ojos (orbicular). En estudios, las caras sonrientes se valoran como más atractivas, confiables y cercanas que las neutras. Es la mejora de atractivo más inmediata que existe.",
+ "Frente al espejo, piensa en algo que te haga reír de verdad.|Observa cómo se elevan las mejillas y se forman pequeñas arrugas en los extremos de los ojos.|Practica sonreír así a propósito, primero con la boca cerrada y luego mostrando los dientes.|Mantén 5 segundos, relaja y repite. Úsala en fotos y al saludar.",
+ "Una sonrisa «solo de boca» se percibe como forzada: los ojos son la clave.|Mantener contacto visual mientras sonríes multiplica el efecto.",
+ "10 repeticiones de 5 s",{hi:["zig","ooc"],A:{m:1,sm:0,ch:0,ey:1},B:{m:1.25,sm:1,ch:1,ey:.55,mo:.35}});
+sfx("lengua","Postura correcta de la lengua",1,"Hábito saludable · no cambia los huesos en adultos","En reposo la lengua debería apoyarse entera en el paladar, con los labios cerrados y respirando por la nariz. Es lo que enseñan los terapeutas miofuncionales y favorece la respiración nasal y una buena deglución. En niños en crecimiento puede influir en el desarrollo; en adultos no hay estudios que demuestren que cambie la forma de la mandíbula («mewing»).",
+ "Cierra los labios y junta suavemente los dientes (sin apretar).|Di «nnn»: nota dónde toca la punta de la lengua, justo detrás de los dientes de arriba.|Desde ahí, sube el resto de la lengua hasta que toda quede pegada al paladar.|Respira por la nariz y mantén la postura mientras lees o trabajas.",
+ "Si respiras siempre por la boca o roncas mucho, consulta a un otorrino: la causa puede ser nasal.",
+ "Varias veces al día",{v:"p",hi:[],A:{tongue:1,tp:0},B:{tongue:1,tp:1},ar:[[176,134,176,112]]});
+sfx("perfil","Retracción de mentón (perfil y cuello)",2,"Mejora la postura del cuello","Con la cabeza adelantada, la papada y el cuello se ven peor de perfil. Llevar la cabeza a su sitio mejora al instante el perfil de la mandíbula y, entrenado a diario, fortalece los músculos profundos del cuello.",
+ "Mira al frente con la espalda recta.|Lleva la cabeza hacia atrás en horizontal, sin bajar la barbilla.|Aguanta 5 segundos sintiendo el estiramiento en la nuca.|Relaja y repite.",
+ "Es exactamente el mismo ejercicio que se recomienda para el «cuello de texto».",
+ "2–3 × 10 (5 s)",{v:"p",hi:["cuello"],A:{hx:12,tl:-6},B:{hx:-2,tl:0},ar:[[188,104,170,104]]});
+sfx("platisma","Estiramiento de cuello hacia el techo",1,"Poca evidencia científica","Estira y activa el platisma, el músculo fino que cubre la parte delantera del cuello. Es agradable y relaja la zona, pero no hay estudios sólidos de que reafirme el cuello por sí solo.",
+ "Siéntate recto y lleva la cabeza hacia atrás, mirando al techo.|Adelanta un poco la mandíbula inferior, como si quisieras besar el techo.|Notarás tensión en la parte delantera del cuello.|Mantén 10 segundos y vuelve despacio.",
+ "Muévete sin brusquedad; si tienes problemas cervicales, evita llevar la cabeza muy atrás.",
+ "2 × 8 (10 s)",{v:"p",hi:["platisma"],A:{tl:0},B:{tl:24,jf:5},ar:[[176,64,186,42]]});
+sfx("inflar","Inflar y pasar aire",1,"Poca evidencia científica","Trabaja el buccinador y los músculos de alrededor de la boca. Forma parte de varios programas de ejercicios faciales y de terapia miofuncional.",
+ "Toma aire y llena las mejillas con la boca cerrada.|Pasa el aire de una mejilla a la otra lentamente.|Hazlo durante 30 segundos sin soltar el aire por los labios.|Descansa y repite.",
+ "Es más útil como ejercicio de control muscular que como «tonificador» de la cara.",
+ "3 × 30 s",{hi:["buc"],dur:1.8,A:{m:.6,lc:1,pl:1,pr:.15},B:{m:.6,lc:1,pl:.15,pr:1}});
+sfx("labios","Beso y sonrisa (labios)",1,"Poca evidencia científica","Alterna fruncir los labios y sonreír amplio: trabaja el orbicular de los labios y los músculos de la sonrisa. Es un buen calentamiento facial.",
+ "Junta los labios hacia delante como para dar un beso exagerado.|Luego estíralos en una sonrisa amplia con la boca cerrada.|Alterna lentamente 10 veces.",
+ "",
+ "2 × 10",{hi:["oor"],A:{m:1,pk:1},B:{m:1.3,sm:.9,ch:.6}});
+sfx("drenaje","Masaje de drenaje (desinflamar)",0,"Efecto temporal","Masajear con suavidad desde el centro de la cara hacia las orejas y luego hacia el cuello ayuda a mover el líquido acumulado, por eso la cara se ve menos hinchada por la mañana. El efecto es temporal (horas): no cambia la estructura del rostro.",
+ "Con la cara limpia, aplica un poco de crema o aceite para que los dedos se deslicen.|Desliza los dedos desde los lados de la nariz hacia las orejas con presión muy ligera.|Desde las orejas, baja por los lados del cuello hasta las clavículas.|Repite 5–10 veces. Puedes usar un rodillo o gua sha frío.",
+ "Presión muy suave: el sistema linfático está justo bajo la piel.|Dormir bien, menos sal y menos alcohol por la noche reducen la hinchazón matutina.",
+ "1–2 min por la mañana",{hi:[],A:{fx:88,fy:116},B:{fx:52,fy:104},ar:[[84,132,54,120],[116,132,146,120]]});
+/* hábitos con la mejor evidencia para el aspecto del rostro */
+const SHAB=[
+ ["☀️","Protector solar todos los días",3,"El sol causa hasta el 80 % del envejecimiento visible de la piel. En un ensayo con 903 adultos en Australia (Annals of Internal Medicine, 2013), quienes usaron protector a diario no mostraron más envejecimiento de la piel tras 4,5 años, mientras el grupo de uso ocasional sí lo mostró. Usa FPS 30 o más, incluso nublado, y reaplica si estás al aire libre."],
+ ["😴","Dormir 7–9 horas",3,"En un estudio publicado en el BMJ (2010), las mismas personas fotografiadas tras dormir poco fueron valoradas como menos atractivas, menos saludables y más cansadas. Otro estudio (2017) mostró que con solo dos noches de mal sueño la gente tiene menos ganas de socializar con esa persona."],
+ ["🚭","No fumar",3,"En estudios con gemelos idénticos, el gemelo fumador mostraba más arrugas, flacidez y bolsas bajo los ojos que su hermano. El tabaco reduce el flujo de sangre a la piel y destruye colágeno."],
+ ["⚖️","Bajar el exceso de grasa corporal",3,"La «mandíbula marcada» y los pómulos dependen sobre todo del porcentaje de grasa total: no se puede quemar grasa solo de la cara con ejercicios. Los estudios muestran que una menor grasa facial se percibe como más saludable y atractiva. Aquí sí ayuda el ejercicio de todo el cuerpo y la alimentación."],
+ ["🥕","Comer frutas y verduras de colores",2,"Un estudio de la Universidad de St Andrews (2012) mostró que comer unas 3 porciones más de frutas y verduras al día durante 6 semanas cambia el tono de la piel (por los carotenoides) de forma visible, y ese tono se percibe como más saludable y atractivo."],
+ ["🧴","Retinoides (con indicación dermatológica)",3,"La tretinoína y otros retinoides tópicos son de los tratamientos con más evidencia contra arrugas finas y manchas por sol. Irritan al principio: úsalos de noche, poco a poco y siempre con protector solar. Consulta a un dermatólogo."],
+ ["🧍","Buena postura",2,"Cuello largo, hombros atrás y pecho abierto: la postura cambia cómo se ve la mandíbula de perfil y transmite seguridad. Mira la sección de Postura para corregirla."],
+ ["💧","Hidratación y crema hidratante",2,"Una crema hidratante mejora la barrera de la piel y su aspecto. Beber suficiente agua evita que la piel se vea apagada si estabas deshidratado, aunque beber de más no aporta un efecto extra."],
+ ["🍷","Menos alcohol",2,"El alcohol hincha la cara, empeora el sueño y deshidrata. En un estudio con más de 3.000 personas, beber mucho se asoció con más bolsas bajo los ojos, líneas y pérdida de volumen facial."],
+ ["✂️","Cuidado personal",2,"Un corte de pelo que vaya con la forma de tu cara, cejas y barba ordenadas, dientes limpios y una piel cuidada cambian mucho la impresión que das. Si tienes acné, un dermatólogo puede tratarlo: hay tratamientos muy eficaces."]];
+/* mitos y prácticas peligrosas */
+const SMYTH=[
+ ["Mewing: «cambia la forma de la mandíbula en adultos»","No hay estudios que lo demuestren. Los huesos de la cara de un adulto no se remodelan con la presión de la lengua. Lo que sí puede pasar es que, al apretar la lengua y la mandíbula, la cara se vea más definida en el momento (por la postura). Mantener la lengua en el paladar es un buen hábito, pero no esperes cambios en el hueso."],
+ ["Bone smashing (golpearse la cara)","Peligroso. Golpearse los huesos de la cara para «estimular» su crecimiento no tiene ninguna base científica y puede causar fracturas, daño en nervios, asimetrías e infecciones. Nunca lo hagas."],
+ ["Ejercitadores de mandíbula y chicles muy duros","Pueden sobrecargar la articulación de la mandíbula (ATM) y causar dolor, chasquidos o dolor de cabeza. El músculo masetero puede crecer un poco, pero el cambio visual es pequeño frente al riesgo."],
+ ["«Quemar la grasa de la cara con ejercicios faciales»","La grasa no se pierde solo en la zona que ejercitas. Para afinar la cara hay que reducir la grasa corporal total con alimentación y ejercicio."],
+ ["«El yoga facial borra todas las arrugas»","La evidencia es limitada y de estudios pequeños. Para las arrugas, el protector solar diario y los retinoides tienen muchísima más evidencia. Repetir mucho ciertos gestos (como fruncir el ceño) incluso puede marcar más las líneas de expresión."],
+ ["«Los rodillos y el gua sha esculpen la cara»","Reducen la hinchazón durante unas horas al mover líquido, pero no cambian la forma de la cara ni el hueso."]];
+/* ---- Postura: problemas, cómo detectarlos y qué hacer ---- */
+const SPOS=[
+ {id:"cabeza",n:"Cabeza adelantada («cuello de texto»)",ic:"📱",
+  d:"La cabeza se adelanta respecto a los hombros por mirar pantallas. Según un modelo biomecánico (Hansraj, 2014), inclinar la cabeza 60° para mirar el celular equivale a cargar el cuello con unos 27 kg. Provoca tensión en la nuca, dolor de cabeza y un perfil con «papada».",
+  test:"De pie, de lado frente a un espejo o con una foto de perfil: la oreja debería quedar sobre el hombro. Si la oreja está claramente por delante, tienes la cabeza adelantada.",
+  bad:{at:[100,138],hx:8,hd:-14,cv:4,a:[16,20]},good:{at:[100,138],hx:-1,hd:2,a:[4,10]},
+  ex:["chintuck","trapest","pectoral","angeles","ytw","retesc"],
+  hab:["Sube la pantalla del computador a la altura de los ojos.","Lleva el celular a la altura de la cara en vez de bajar la cabeza.","Haz 10 retracciones de mentón cada vez que te sientes frente a la pantalla."]},
+ {id:"hombros",n:"Hombros redondeados y espalda encorvada",ic:"🐢",
+  d:"Los hombros caen hacia delante y la parte alta de la espalda se curva (cifosis postural). Suele deberse a un pecho «acortado» por estar sentado y a músculos débiles entre los omóplatos. Hace que te veas más bajo y menos seguro.",
+  test:"De pie y relajado, mira tus manos: si ves los nudillos (el dorso de la mano mirando al frente), tus hombros probablemente están rotados hacia delante. Con buena postura los pulgares miran al frente.",
+  bad:{at:[100,138],hx:4,hd:-8,cv:6,a:[20,22]},good:{at:[100,138],a:[2,8]},
+  ex:["pectoral","angeles","pullapart","facepull","toracica","remoinv","ytw"],
+  hab:["Por cada ejercicio de empuje (flexiones, press), haz uno o dos de tirón (remos).","Abre el pecho y junta suavemente los omóplatos varias veces al día.","Duerme de lado con una almohada entre los brazos o boca arriba."]},
+ {id:"lordosis",n:"Curva lumbar exagerada (pelvis hacia delante)",ic:"🍑",
+  d:"La pelvis se inclina hacia delante y la zona lumbar se arquea de más. Pasa a menudo con flexores de cadera acortados por estar sentado, glúteos poco activos y un abdomen débil. Puede dar sensación de «barriga hacia fuera» y cargar la zona lumbar.",
+  test:"Apoya la espalda contra una pared con los talones a unos 5 cm: si entre la pared y la zona lumbar cabe mucho más que tu mano plana (por ejemplo, el puño), la curva puede estar aumentada.",
+  bad:{at:[100,138],t:186,cv:-5,a:[4,10],l:[-4,0]},good:{at:[100,138],a:[4,10]},
+  ex:["flexcadera","puente","deadbug","plancha","birddog","sentprof"],
+  hab:["Levántate y camina 2–3 minutos cada 30–45 minutos sentado.","Al estar de pie, aprieta suavemente los glúteos y lleva el ombligo hacia dentro.","Fortalece glúteos y abdomen al menos 2 veces por semana."]},
+ {id:"lumbar",n:"Dolor lumbar por estar sentado",ic:"🪑",
+  d:"La mayoría de los dolores de espalda baja no se deben a una lesión grave. La evidencia muestra que mantenerse activo, caminar y fortalecer el tronco funciona mejor que el reposo. El «Big 3» del investigador Stuart McGill (curl-up, plancha lateral y bird dog) está pensado para fortalecer sin cargar la columna.",
+  test:"Si el dolor baja por la pierna, hay hormigueo, pérdida de fuerza, fiebre o dolor nocturno intenso, consulta a un médico antes de hacer ejercicio.",
+  bad:{h:[80,100],t:166,cv:5,hd:-10,a:[40,80],l:[90,0],f:90},good:{h:[80,100],t:180,a:[20,80],l:[90,0],f:90},seat:1,
+  ex:["gatocamello","mcgill","planchalat","birddog","puente","flexcadera"],
+  hab:["Caminar a diario es de lo mejor que puedes hacer por tu espalda.","Al levantar algo del suelo, dobla la cadera y las rodillas con la espalda recta.","Cambia de postura a menudo: la mejor postura es la siguiente."]},
+ {id:"rodillas",n:"Rodillas hacia dentro (valgo)",ic:"🦵",
+  d:"Al agacharte, saltar o bajar escaleras las rodillas se van hacia dentro. Se relaciona con glúteo medio débil y poco control, y aumenta el riesgo de lesiones de rodilla (como el ligamento cruzado anterior) y dolor delante de la rodilla.",
+  test:"Frente a un espejo, haz 5 sentadillas a una pierna lentas: si la rodilla se mete claramente hacia dentro del pie, trabaja el glúteo medio y el control.",
+  bad:{h:[100,70],a:[10,4],l:[-9,24]},good:{h:[100,68],a:[10,4],l:[7,5]},front:1,
+  ex:["abdlat","monster","puente","sentadilla","stepup","bulgara"],
+  hab:["Al hacer sentadillas, piensa en «abrir el suelo» con los pies y empujar las rodillas hacia fuera.","Calienta las piernas con caminata lateral con banda."]},
+ {id:"escritorio",n:"Postura sentado frente al computador",ic:"💻",
+  d:"Pasar muchas horas sentado favorece casi todos los problemas anteriores. No existe una postura perfecta que puedas mantener 8 horas: lo más importante es tener un puesto bien ajustado y moverte a menudo.",
+  test:"Siéntate como trabajas y revisa: ¿los pies apoyados?, ¿la pantalla a la altura de los ojos?, ¿los codos cerca de 90°?, ¿la espalda apoyada?",
+  bad:{h:[80,100],t:160,cv:6,hx:6,hd:-12,a:[30,70],l:[90,0],f:90},good:{h:[80,100],t:182,a:[6,90],l:[90,0],f:90},seat:1,desk:1,
+  ex:["chintuck","retesc","pectoral","flexcadera","gatocamello","trapest"],
+  hab:["Pantalla a un brazo de distancia y con el borde superior a la altura de los ojos.","Pies apoyados en el suelo (o en un reposapiés) y rodillas a la altura de la cadera.","Codos a unos 90° y cerca del cuerpo; muñecas rectas.","Regla 20-20-20 para la vista: cada 20 minutos, mira algo a 6 metros (20 pies) durante 20 segundos.","Cada 30–45 minutos, levántate y muévete 2 minutos: hay más evidencia a favor de las pausas que de cualquier silla."]}];
+const SPOSI="La postura «perfecta» no existe y la relación entre postura y dolor es más débil de lo que se cree. Lo que sí está claro: moverse a menudo, tener músculos fuertes y una buena movilidad hace que estés más cómodo, que te duela menos y que te veas más erguido y seguro.";
+/* ---- Alimentos: qué parte del cuerpo ayudan y por qué ---- */
+const SFOOD={
+ salmon:["🐟","Pescado azul (salmón, sardina, jurel, atún)","Omega-3 (EPA y DHA), proteína, vitamina D","1 porción (unos 120 g) 2 veces por semana"],
+ huevo:["🥚","Huevo","Proteína completa, colina, luteína, vitamina B12, vitamina D","1–2 al día en una dieta equilibrada"],
+ espinaca:["🥬","Espinaca y hojas verdes (kale, acelga)","Luteína, zeaxantina, folato, vitamina K, hierro, magnesio","1 taza cruda o ½ cocida al día"],
+ zanahoria:["🥕","Zanahoria","Betacaroteno (se convierte en vitamina A)","1 mediana"],
+ camote:["🍠","Camote (batata)","Betacaroteno, fibra, potasio","1 mediano"],
+ citricos:["🍊","Cítricos (naranja, limón, pomelo)","Vitamina C, flavonoides","1–2 frutas al día"],
+ pimenton:["🫑","Pimentón (pimiento) rojo","Vitamina C (más que la naranja), carotenoides","½ unidad"],
+ kiwi:["🥝","Kiwi","Vitamina C, fibra, enzima actinidina","1–2 al día"],
+ arandanos:["🫐","Arándanos y frutos rojos","Antocianinas (flavonoides), vitamina C, fibra","1 taza"],
+ nueces:["🌰","Nueces","Omega-3 vegetal (ALA), polifenoles, vitamina E","1 puñado (30 g)"],
+ almendras:["🥜","Almendras y frutos secos","Vitamina E, magnesio, grasas saludables, calcio","1 puñado (30 g)"],
+ semillas:["🌻","Semillas (zapallo, maravilla, chía, linaza)","Zinc, magnesio, vitamina E, omega-3 vegetal","1–2 cucharadas"],
+ palta:["🥑","Palta (aguacate)","Grasas monoinsaturadas, vitamina E, potasio, fibra","¼–½ unidad"],
+ oliva:["🫒","Aceite de oliva extra virgen","Grasa monoinsaturada, polifenoles antiinflamatorios","2–4 cucharadas al día como grasa principal"],
+ tomate:["🍅","Tomate (mejor cocinado)","Licopeno, vitamina C","1–2 tomates o salsa casera"],
+ avena:["🌾","Avena","Betaglucano (fibra soluble), carbohidratos complejos, hierro","40–60 g"],
+ legumbres:["🫘","Legumbres (lentejas, porotos, garbanzos)","Proteína, fibra, hierro, folato, zinc","3–4 veces por semana"],
+ yogur:["🥛","Yogur natural y kéfir","Proteína, calcio, probióticos","1 porción al día"],
+ leche:["🧀","Lácteos (leche, queso)","Calcio, proteína, vitamina B12, vitamina D (si está fortificada)","2–3 porciones al día"],
+ pollo:["🍗","Pollo y pavo","Proteína magra, vitamina B6, niacina","1 porción (100–150 g)"],
+ carne:["🥩","Carne roja magra","Hierro hemo (se absorbe muy bien), zinc, vitamina B12","Máx. 2–3 veces por semana"],
+ platano:["🍌","Plátano (banana)","Potasio, carbohidratos rápidos, vitamina B6","1 unidad"],
+ chocolate:["🍫","Chocolate negro (70 % o más)","Flavanoles del cacao, magnesio, hierro","1–2 onzas (20 g)"],
+ cafe:["☕","Café y té","Cafeína, polifenoles; el té verde tiene L-teanina","Hasta 3–4 tazas de café al día (adultos)"],
+ ajo:["🧄","Ajo y cebolla","Alicina, compuestos azufrados, prebióticos (inulina)","1–2 dientes al día"],
+ brocoli:["🥦","Brócoli y crucíferas (repollo, coliflor)","Sulforafano, vitamina C, vitamina K, fibra, calcio","1 taza"],
+ cerezas:["🍒","Cerezas ácidas (guindas)","Melatonina natural, antocianinas","1 taza o su jugo sin azúcar"],
+ ostras:["🦪","Mariscos (choritos, almejas, ostras)","Zinc (las ostras son la mayor fuente), vitamina B12, hierro, yodo","1 porción por semana"],
+ agua:["💧","Agua","Hidratación","Bebe cuando tengas sed; la orina debería ser amarillo pálido"],
+ tofu:["🍱","Tofu y soya","Proteína vegetal completa, calcio (si está cuajado con calcio), isoflavonas","1 porción (100–150 g)"],
+ cacahuete:["🥜","Maní (cacahuete) y mantequilla de maní","Proteína, niacina, magnesio, grasas saludables","1 puñado o 1–2 cucharadas"],
+ curcuma:["🟡","Cúrcuma (con pimienta negra)","Curcumina (la pimienta aumenta su absorción)","En comidas, a gusto"],
+ ciruela:["🟣","Ciruelas pasas","Fibra, sorbitol, vitamina K, boro","5–6 unidades"],
+ fermentados:["🥒","Fermentados (chucrut, kimchi, encurtidos fermentados)","Bacterias beneficiosas (probióticos)","Pequeñas porciones a diario"],
+ arroz:["🍚","Arroz, papa y cereales integrales","Carbohidratos (energía para entrenar), fibra si son integrales","Según tu actividad"]};
+/* partes del cuerpo: [alimento, por qué ayuda] y qué evitar */
+const SBP=[
+ {id:"ojos",n:"Ojos y vista",ic:"👁️",c:"#3b82f6",d:"La retina necesita vitamina A, antioxidantes y omega-3. En el gran estudio AREDS2 (Instituto Nacional del Ojo de EE. UU.), la luteína, la zeaxantina, las vitaminas C y E y el zinc frenaron el avance de la degeneración macular en personas con riesgo.",
+  f:[["espinaca","La luteína y la zeaxantina se acumulan en la mácula (el centro de la retina) y la protegen de la luz azul y del daño oxidativo."],["huevo","La yema tiene luteína y zeaxantina en una forma que el cuerpo absorbe muy bien gracias a su grasa."],["zanahoria","El betacaroteno se convierte en vitamina A, imprescindible para ver con poca luz. Su falta causa «ceguera nocturna»."],["camote","Muy rico en betacaroteno: una sola unidad cubre de sobra la vitamina A del día."],["salmon","El DHA es un componente estructural de la retina; un consumo regular de pescado se asocia con menos ojo seco y menos degeneración macular."],["pimenton","La vitamina C protege el cristalino y los vasos del ojo del daño oxidativo."],["almendras","La vitamina E protege las membranas de las células del ojo."],["ostras","El zinc ayuda a transportar la vitamina A desde el hígado hasta la retina."]],
+  no:"Ojo: ningún alimento corrige la miopía. Para la fatiga visual, aplica la regla 20-20-20 frente a pantallas."},
+ {id:"cerebro",n:"Cerebro, memoria y concentración",ic:"🧠",c:"#a855f7",d:"La dieta MIND (mezcla de la mediterránea y la DASH), rica en hojas verdes, frutos rojos, frutos secos, legumbres, pescado y aceite de oliva, se asoció en estudios de seguimiento con un envejecimiento cerebral más lento.",
+  f:[["salmon","El DHA forma gran parte de las membranas de las neuronas. Comer pescado se asocia con mejor memoria y menos deterioro cognitivo."],["arandanos","Sus flavonoides (antocianinas) se asociaron en estudios con mejor memoria; frutos rojos al menos 2 veces por semana es parte de la dieta MIND."],["espinaca","En un estudio con casi 1.000 adultos mayores, una porción diaria de hojas verdes se asoció con un cerebro «11 años más joven» en pruebas cognitivas."],["nueces","Omega-3 vegetal y polifenoles; un puñado al día forma parte de la dieta mediterránea."],["huevo","La colina es necesaria para fabricar acetilcolina, un mensajero clave para la memoria."],["cafe","La cafeína mejora la atención y el tiempo de reacción a corto plazo. Evítala 6–8 h antes de dormir."],["chocolate","Los flavanoles del cacao mejoran el flujo de sangre al cerebro."],["agua","Una deshidratación de solo 1–2 % ya empeora la concentración y el ánimo."]],
+  no:"El exceso de azúcar y de ultraprocesados se asocia con peor memoria. Dormir bien es tan importante como la dieta."},
+ {id:"piel",n:"Piel",ic:"✨",c:"#ec4899",d:"La piel necesita vitamina C para fabricar colágeno, grasas saludables para su barrera y antioxidantes frente al sol. Ningún alimento reemplaza al protector solar.",
+  f:[["pimenton","La vitamina C es imprescindible para fabricar colágeno, la proteína que da firmeza a la piel."],["kiwi","Uno o dos kiwis cubren la vitamina C del día; en estudios se asoció a mejor aspecto de la piel."],["citricos","Vitamina C y flavonoides que ayudan a proteger del daño oxidativo."],["tomate","El licopeno (sobre todo en tomate cocinado con aceite) dio una protección modesta frente a las quemaduras solares en ensayos."],["zanahoria","Los carotenoides se acumulan en la piel y le dan un tono más saludable que se percibe como más atractivo."],["salmon","El omega-3 ayuda a la barrera de la piel y tiene efecto antiinflamatorio."],["palta","Grasas saludables y vitamina E para una piel hidratada desde dentro."],["semillas","El zinc participa en la reparación de la piel; su déficit empeora el acné y la cicatrización."]],
+  no:"El exceso de azúcar daña el colágeno (glicación). En algunas personas, la leche y los alimentos con mucho azúcar empeoran el acné."},
+ {id:"cabello",n:"Cabello y uñas",ic:"💇",c:"#f59e0b",d:"El pelo está hecho de proteína (queratina) y es de lo primero que el cuerpo «sacrifica» si faltan nutrientes. La falta de hierro, proteína o zinc puede causar caída del cabello.",
+  f:[["huevo","Proteína completa y biotina. La biotina solo ayuda si tienes déficit (que es raro)."],["carne","Hierro hemo y zinc: el déficit de hierro es una causa frecuente de caída del cabello, sobre todo en mujeres."],["legumbres","Hierro y proteína vegetal; combínalas con vitamina C para absorber mejor el hierro."],["semillas","Zinc y vitamina E. Las semillas de zapallo son una gran fuente de zinc."],["salmon","Proteína, omega-3 y vitamina D, cuyo déficit se asocia a algunos tipos de caída."],["espinaca","Hierro y folato para las células de crecimiento rápido del folículo."],["ostras","La mayor fuente de zinc: su déficit hace que el pelo se debilite y caiga."]],
+  no:"Las dietas muy restrictivas o la pérdida de peso rápida suelen causar caída de cabello 2–3 meses después. Ante caída intensa, pide un análisis de sangre (hierro, vitamina D, tiroides)."},
+ {id:"corazon",n:"Corazón y circulación",ic:"❤️",c:"#ef4444",d:"El estudio PREDIMED (más de 7.000 personas) mostró que una dieta mediterránea con aceite de oliva extra virgen o frutos secos redujo cerca de un 30 % los infartos y accidentes cerebrovasculares.",
+  f:[["oliva","Su grasa y polifenoles mejoran el colesterol y protegen los vasos; fue clave en el estudio PREDIMED."],["avena","El betaglucano baja el colesterol LDL («malo»): unos 3 g al día (≈ 70–80 g de avena en hojuelas) tienen efecto demostrado."],["salmon","El omega-3 baja los triglicéridos y se asocia con menos muertes por enfermedad cardíaca."],["nueces","Comer frutos secos con frecuencia se asocia con menos enfermedad cardiovascular."],["legumbres","Fibra y proteína sin grasa saturada; bajan el colesterol y ayudan a controlar el azúcar en sangre."],["platano","El potasio ayuda a contrarrestar la sal y a bajar la presión arterial."],["palta","Grasas monoinsaturadas que mejoran el perfil de colesterol."],["arandanos","Sus flavonoides se asocian con menor presión arterial."]],
+  no:"Lo que más daña: exceso de sal, grasas trans, embutidos y bebidas azucaradas. Y el tabaco."},
+ {id:"musculo",n:"Músculos y recuperación",ic:"💪",c:"#22c55e",d:"Para ganar músculo hace falta entrenar con fuerza y comer suficiente proteína. Un metaanálisis (Morton, 2018) encontró que el beneficio se estabiliza alrededor de 1,6 g de proteína por kg de peso al día, repartida en 3–5 comidas.",
+  f:[["pollo","Proteína magra de alta calidad, rica en leucina, el aminoácido que «enciende» la creación de músculo."],["huevo","Proteína completa y barata; comer el huevo entero estimula más el músculo que solo la clara."],["yogur","El yogur griego y el kéfir aportan mucha proteína (caseína y suero) y calcio."],["salmon","Proteína y omega-3, que podría ayudar a la recuperación y la inflamación."],["legumbres","Proteína vegetal; combinadas con cereales completan todos los aminoácidos."],["tofu","Proteína vegetal completa, ideal en dietas vegetarianas."],["arroz","Los carbohidratos llenan el glucógeno: la energía que usas al entrenar fuerte."],["platano","Carbohidrato fácil de digerir antes de entrenar y potasio."],["cacahuete","Proteína vegetal barata y grasas saludables: práctico para sumar calorías y proteína si te cuesta ganar peso."]],
+  no:"Suplemento con más evidencia: la creatina monohidrato (3–5 g al día) mejora la fuerza y la masa muscular. La proteína en polvo es solo comida práctica, no imprescindible."},
+ {id:"huesos",n:"Huesos y dientes",ic:"🦴",c:"#e2e8f0",d:"El hueso necesita calcio, vitamina D, vitamina K y proteína, y sobre todo impacto y ejercicio de fuerza, que es lo que le dice al cuerpo que lo refuerce.",
+  f:[["leche","La fuente de calcio más fácil de absorber, y muchas veces está fortificada con vitamina D."],["yogur","Calcio y proteína; los fermentados se toleran mejor si tienes intolerancia a la lactosa."],["salmon","Las sardinas y el salmón en lata con espinas aportan calcio y vitamina D, difícil de conseguir en otros alimentos."],["brocoli","Calcio bien absorbido y vitamina K, que ayuda a fijar el calcio en el hueso."],["espinaca","Vitamina K y magnesio (su calcio se absorbe poco por los oxalatos)."],["almendras","Calcio, magnesio y proteína."],["tofu","El tofu cuajado con calcio es una gran fuente vegetal de calcio."],["ciruela","En ensayos con mujeres posmenopáusicas, comer ciruelas pasas a diario ayudó a conservar la densidad ósea."]],
+  no:"La vitamina D se produce sobre todo con el sol en la piel: 10–20 minutos de sol en brazos y cara varias veces por semana. El exceso de alcohol, el tabaco y el sedentarismo debilitan los huesos."},
+ {id:"articulaciones",n:"Articulaciones y tendones",ic:"🦵",c:"#14b8a6",d:"Las articulaciones se benefician de un peso saludable (cada kilo de más se multiplica en la rodilla al caminar), de alimentos antiinflamatorios y de la vitamina C para fabricar colágeno.",
+  f:[["salmon","El omega-3 tiene efecto antiinflamatorio y en estudios redujo la rigidez y el dolor en la artritis reumatoide."],["oliva","Sus polifenoles (como el oleocantal) tienen un efecto antiinflamatorio parecido al del ibuprofeno, aunque mucho más suave."],["citricos","La vitamina C es necesaria para formar el colágeno de tendones y cartílagos."],["curcuma","En estudios con artrosis de rodilla, la curcumina alivió el dolor de forma parecida a algunos antiinflamatorios, con menos efectos secundarios."],["brocoli","El sulforafano frenó el daño del cartílago en estudios de laboratorio."],["cerezas","Las cerezas ácidas se asociaron con menos ataques de gota y menos dolor muscular tras el ejercicio."]],
+  no:"La gelatina o el colágeno con vitamina C 30–60 minutos antes de ejercitar tendones tiene evidencia preliminar. Lo que más ayuda: movimiento regular y fortalecer los músculos que rodean la articulación."},
+ {id:"defensas",n:"Defensas (sistema inmune)",ic:"🛡️",c:"#06b6d4",d:"El sistema inmune necesita vitaminas C y D, zinc, proteína y un intestino sano. Ningún alimento «blinda» contra enfermedades, pero las carencias sí las debilitan.",
+  f:[["citricos","La vitamina C apoya a los glóbulos blancos; tomarla regularmente acorta un poco la duración de los resfriados."],["kiwi","Aporta más vitamina C que la naranja en menos cantidad."],["pimenton","Uno de los alimentos con más vitamina C."],["ajo","La alicina tiene efecto antimicrobiano; en un estudio pequeño se asoció con menos resfriados."],["yogur","Los probióticos ayudan a mantener sanas las bacterias del intestino, donde vive gran parte del sistema inmune."],["ostras","El zinc es clave para las células de defensa; las pastillas de zinc al inicio de un resfriado pueden acortarlo."],["salmon","Vitamina D: su déficit se asocia con más infecciones respiratorias."],["brocoli","Vitamina C y compuestos que activan defensas antioxidantes."]],
+  no:"Dormir menos de 6 horas multiplica el riesgo de resfriarse (en un estudio, unas 4 veces más ante el mismo virus). El estrés crónico y el alcohol también bajan las defensas."},
+ {id:"intestino",n:"Intestino y digestión",ic:"🦠",c:"#84cc16",d:"La fibra alimenta a las bacterias buenas del intestino. Un estudio de Stanford (2021) mostró que comer alimentos fermentados a diario aumentó la diversidad de bacterias y redujo marcadores de inflamación.",
+  f:[["avena","Fibra soluble que alimenta a las bacterias beneficiosas y regula el tránsito."],["legumbres","Mucha fibra y almidón resistente: el alimento favorito de tus bacterias intestinales."],["kiwi","Dos kiwis al día mejoraron el estreñimiento en ensayos clínicos, tanto o más que las ciruelas."],["ciruela","Su fibra y sorbitol tienen un efecto laxante suave comprobado."],["yogur","Bacterias vivas que contribuyen a una microbiota sana."],["fermentados","En el estudio de Stanford, comer fermentados a diario aumentó la diversidad de la microbiota y redujo la inflamación."],["ajo","Contiene inulina, una fibra prebiótica que alimenta a las bacterias buenas."],["agua","Necesaria para que la fibra funcione y evitar el estreñimiento."]],
+  no:"La mayoría de los adultos come menos de la mitad de la fibra recomendada (25–30 g al día). Auméntala poco a poco para evitar gases."},
+ {id:"sueno",n:"Sueño y descanso",ic:"😴",c:"#6366f1",d:"Lo que comes y cuándo lo comes afecta a tu sueño. La cafeína y el alcohol son los que más lo empeoran.",
+  f:[["kiwi","En un estudio, comer 2 kiwis una hora antes de dormir durante 4 semanas ayudó a dormirse antes y a dormir más."],["cerezas","Las cerezas ácidas contienen melatonina; su jugo aumentó el tiempo de sueño en estudios pequeños."],["leche","Contiene triptófano, el precursor de la serotonina y la melatonina."],["almendras","Magnesio, relacionado con la relajación muscular y un sueño de mejor calidad."],["salmon","En un estudio, comer pescado azul 3 veces por semana se asoció con mejor sueño, quizá por la vitamina D y el omega-3."],["avena","Carbohidratos complejos que facilitan la entrada de triptófano al cerebro."]],
+  no:"La cafeína dura muchas horas en el cuerpo: evítala 6–8 h antes de dormir. El alcohol te duerme antes pero empeora la calidad del sueño. Cena 2–3 h antes de acostarte."},
+ {id:"energia",n:"Energía y rendimiento",ic:"⚡",c:"#eab308",d:"La energía estable viene de carbohidratos de absorción lenta, suficiente hierro, buena hidratación y dormir bien.",
+  f:[["avena","Carbohidratos complejos que liberan energía poco a poco y evitan bajones."],["platano","Energía rápida y fácil de digerir antes de entrenar."],["legumbres","Hierro y carbohidratos lentos. El déficit de hierro es la causa nutricional de cansancio más común en el mundo."],["agua","Perder un 2 % de agua corporal reduce el rendimiento físico y mental."],["nueces","Grasas y proteína que dan saciedad y energía estable."],["cafe","Mejora el rendimiento y retrasa la fatiga (3 mg por kg de peso, unos 60 minutos antes de entrenar)."],["arroz","El combustible principal para entrenamientos intensos."]],
+  no:"Las bebidas energéticas y el azúcar dan un pico de energía seguido de un bajón. Si estás siempre cansado, revisa tu sueño y pide un análisis de hierro y vitamina B12."},
+ {id:"sangre",n:"Sangre (hierro y anemia)",ic:"🩸",c:"#dc2626",d:"El hierro transporta el oxígeno en la sangre. Su falta causa cansancio, palidez, caída del cabello y peor rendimiento. Es más frecuente en mujeres, vegetarianos y deportistas.",
+  f:[["carne","El hierro de la carne (hemo) se absorbe 2–3 veces mejor que el de los vegetales."],["legumbres","Gran fuente de hierro vegetal; acompáñalas con limón, pimentón o tomate."],["espinaca","Hierro vegetal y folato, necesario para fabricar glóbulos rojos."],["citricos","La vitamina C puede duplicar o triplicar la absorción del hierro vegetal si se come en la misma comida."],["ostras","Hierro y vitamina B12 (su falta también causa anemia)."],["semillas","Las semillas de zapallo aportan hierro y zinc."]],
+  no:"El té y el café en la misma comida reducen mucho la absorción del hierro: tómalos al menos 1 hora antes o después."}];
+/* ---- Rutinas guiadas: [id de ejercicio (o "f:" rostro / "rest"), segundos, lados] ---- */
+const SRUT=[
+ {id:"oficina",n:"Pausa de postura (oficina)",ic:"💻",d:"Para hacer en la silla y junto al escritorio. Despierta los músculos que se apagan sentado y estira los que se acortan.",
+  s:[["chintuck",40],["retesc",40],["trapest",60,2],["pectoral",60,2],["angeles",45],["flexcadera",60,2],["gatocamello",40]]},
+ {id:"rostro",n:"Rostro y cuello",ic:"🙂",d:"Ejercicios faciales del estudio de yoga facial, postura de la lengua y cuello. Hazla frente a un espejo.",
+  s:[["f:labios",30],["f:mejillas",40],["rest",10],["f:mejillas",40],["f:inflar",30],["f:sonrisa",40],["f:perfil",45],["f:lengua",40],["f:drenaje",60]]},
+ {id:"espalda",n:"Espalda sana (Big 3 de McGill)",ic:"🪑",d:"La rutina del investigador Stuart McGill para fortalecer el tronco sin cargar la columna. Ideal si pasas muchas horas sentado.",
+  s:[["gatocamello",45],["mcgill",50],["rest",15],["planchalat",40,2],["rest",15],["birddog",60,2],["rest",15],["mcgill",40],["planchalat",30,2]]},
+ {id:"casa",n:"Cuerpo completo en casa",ic:"🏠",d:"Sin equipo. 3 vueltas de 6 ejercicios que trabajan todos los grupos grandes. Ajusta el ritmo a tu nivel.",
+  s:[["jumpjack",40],["rest",15],...[1,2,3].flatMap(r=>[["sentadilla",40],["rest",15],["flex",35],["rest",15],["puente",40],["rest",15],["zancada",40],["rest",15],["superman",35],["rest",15],["plancha",35],["rest",r<3?60:0]].filter(x=>x[1]))]},
+ {id:"core",n:"Abdomen y core",ic:"🔥",d:"10 minutos para un abdomen fuerte que protege tu espalda.",
+  s:[["deadbug",45],["rest",15],["plancha",40],["rest",15],["bici",40],["rest",15],["planchalat",30,2],["rest",15],["hollow",30],["rest",15],["escaladores",30],["rest",15],["elevpiernas",40]]},
+ {id:"manana",n:"Movilidad al despertar",ic:"🌅",d:"Suave, para quitar la rigidez de la mañana y empezar el día con energía.",
+  s:[["gatocamello",45],["nino",40],["flexcadera",60,2],["sentprof",40],["angeles",40],["isquioest",60,2]]},
+ {id:"cardio",n:"Cardio sin equipo (HIIT)",ic:"⚡",d:"Intervalos de alta intensidad: 30 s a tope y 15 s de descanso. Sube las pulsaciones en poco tiempo.",
+  s:[["jumpjack",30],["rest",15],["escaladores",30],["rest",15],["sentadilla",30],["rest",15],["burpee",30],["rest",15],["jumpjack",30],["rest",15],["escaladores",30],["rest",15],["zancada",30],["rest",15],["burpee",30]]}];
+/* ---- Registro de figuras y utilidades ---- */
+SX.forEach(x=>{const f=Object.assign({id:x.id,n:x.n},x.fig);if(!f.hi)f.hi=[...new Set(x.g.split(" ").map(g=>smg(g)[4]))];x.fig=f;SFREG[x.id]=f});
+SFACE.forEach(x=>{x.fig.n=x.n;SFREG[x.fig.id]=x.fig});
+const sxById=id=>SX.find(x=>x.id===id),sfaceById=id=>SFACE.find(x=>x.id===id);
+const sGroups=x=>x.g.split(" "),sSec=x=>x.s?x.s.split(" ").filter(Boolean):[];
+/* figura (ejercicio, rostro o postura) como SVG; still: "a"|"b" para miniaturas sin animación */
+function salFig(x,cls,still){if(!x)return"";if(x.face){const ps=still==="a"?x.A:still?(x.B||x.A):x.A;
+    return`<svg class="sfig sface ${cls||""}" viewBox="0 0 200 200" role="img" aria-label="${esc(x.n||"")}" ${still?"":`data-sf="${x.id}"`}><g>${faceDraw(x,ps)}</g></svg>`}
+  return sfSVG(x,cls,still)}
+sfTick=function(ms){const els=document.querySelectorAll("svg.sfig[data-sf]"),pf=document.querySelectorAll("g[data-pf]");if(!els.length&&!pf.length){SFRAF=0;return}
+  const off=DB.anim==="off"||matchMedia("(prefers-reduced-motion:reduce)").matches;
+  pf.forEach(g=>{const x=SFREG[g.dataset.pf];if(!x||(off&&g.dataset.done))return;g.innerHTML=sfDraw(x,off?x.B:sfPose(x,ms));g.dataset.done=1});
+  els.forEach(el=>{const x=SFREG[el.dataset.sf];if(!x)return;if(off&&el.dataset.done)return;const g=el.lastElementChild;
+    const p=off?(x.B||x.A):sfPose(x,ms*(DB.anim==="soft"?.75:1));g.innerHTML=x.face?faceDraw(x,p):sfDraw(x,p);el.dataset.done=1});
+  SFRAF=requestAnimationFrame(sfTick)};
+NAVH.push(()=>setTimeout(sfStart,0));
+const sLog=()=>DB.salog||(DB.salog=[]);
+function sWeek(){const w={},since=Date.now()-7*864e5;sLog().filter(e=>e[0]>=since).forEach(([t,id])=>{const x=sxById(id);if(!x)return;
+  sGroups(x).forEach(g=>w[g]=(w[g]||0)+2);sSec(x).forEach(g=>w[g]=(w[g]||0)+1)});
+  const o={};for(const k in w)o[k]=w[k]>=6?3:w[k]>=3?2:1;return o}
+const sDoneToday=id=>sLog().some(e=>e[1]===id&&day(new Date(e[0]))===day());
+const sEv=n=>[["Solo efecto temporal","tmp"],["Evidencia baja","low"],["Evidencia moderada","mid"],["Evidencia alta","high"]][n];
+const sEvTag=n=>{const[e,c]=sEv(n);return`<span class="sev ${c}">${"●".repeat(n)}${"○".repeat(3-n)} ${e}</span>`};
+const sMin=r=>{const t=r.s.reduce((a,s)=>a+s[1]*(s[2]||1),0);return Math.max(1,Math.round(t/60))};
+const sNameOf=id=>id==="rest"?"Descanso":id.startsWith("f:")?(sfaceById(id.slice(2))||{n:""}).n:(sxById(id)||{n:""}).n;
+const sFigOf=id=>id.startsWith("f:")?(sfaceById(id.slice(2))||{}).fig:SFREG[id];
+function sRow(x,extra){const G=smg(sGroups(x)[0]);return`<button class="slrow" data-a="salx" data-id="${x.id}"><span class="slth">${salFig(x.fig,"",x.fig.B?"b":"a")}</span>
+  <span class="slrt"><b>${esc(x.n)}</b><small>${SEQN[x.eq]||""} · ${SLV[x.lv]}${extra?` · ${extra}`:` · ${G[1]}`}</small></span>${sDoneToday(x.id)?`<em class="sldone">✓</em>`:`<em class="chev"></em>`}</button>`}
+const sDisc=`<p class="sldisc">ℹ️ Información educativa basada en estudios, no reemplaza a un profesional de la salud. Si tienes dolor, una lesión o una condición médica, consulta antes de empezar.</p>`;
+const sHead=(t,ic)=>`<div class="bar"><button class="ib" data-a="back" aria-label="Volver">←</button><h2>${ic?ic+" ":""}${t}</h2></div>`;
+IC.salud='<path d="M12 20s-7.2-4.4-8.7-9A4.7 4.7 0 0 1 12 6.7 4.7 4.7 0 0 1 20.7 11c-.3.9-.7 1.7-1.2 2.5"/><path d="M3.5 13h3.8l1.6-2.6 2.6 5 1.7-3.4h1.3"/><path d="M17 15.5v5M14.5 18h5"/>';
+/* ---- Vistas ---- */
+V.sal=()=>{const w=sWeek(),n=Object.keys(w).length,ses=new Set(sLog().filter(e=>e[0]>=Date.now()-7*864e5).map(e=>day(new Date(e[0])))).size;
+  const big=(a,ic,t,s,c,d)=>`<button class="slbig" data-a="${a}" ${d||""} style="--cc:${c}"><span class="slbi">${ic}</span><span><b>${t}</b><small>${s}</small></span><em class="chev"></em></button>`;
+  return`<div class="slv">`+`<div class="bar"><h2>${I("salud","💪")} Salud</h2></div>
+  <div class="slhero"><div class="slhm"><div class="slhmb">${salBody("f",[],{w,tap:false,cls:"mini"})}${salBody("b",[],{w,tap:false,cls:"mini"})}</div>
+   <div class="slht"><b>Tu semana</b>${n?`<p>Entrenaste <b>${n}</b> ${n===1?"grupo muscular":"grupos musculares"} en <b>${ses}</b> ${ses===1?"día":"días"}. Las zonas más intensas son las que más trabajaste.</p>`:`<p>Cuando marques un ejercicio como hecho o termines una rutina, aquí verás qué partes del cuerpo trabajaste esta semana.</p>`}
+   <button class="btn sm" style="--lv:var(--accent)" data-a="salmap">Elegir músculo</button></div></div></div>
+  ${big("salmap","💪","Entrena por músculo",`Toca una parte del cuerpo y mira ${SX.length} ejercicios explicados con animación, paso a paso.`,"#e0894a")}
+  ${big("salrl","▶️","Rutinas guiadas",`${SRUT.length} rutinas con animación, temporizador y pitidos: postura, rostro, espalda, casa, core y cardio.`,"#7fb24a")}
+  ${big("salpos","🧍","Corregir la postura","Cabeza adelantada, hombros redondeados, curva lumbar, rodillas… cómo detectarlo y qué ejercicios lo corrigen.","#38bdf8")}
+  ${big("salface","🙂","Rostro y atractivo","Ejercicios faciales reales con su nivel de evidencia, los hábitos que más cambian tu aspecto y los mitos peligrosos.","#ec4899")}
+  ${big("salfood","🥗","Alimentos y tu cuerpo",`Qué comer para los ojos, cerebro, piel, cabello, corazón, músculos, huesos y más (${Object.keys(SFOOD).length} alimentos).`,"#84cc16")}
+  ${big("salguide","📘","Guía para entrenar bien","Cuántas series y repeticiones, descanso, progreso, calentamiento y cuánto ejercicio recomienda la OMS.","#c9925a")}
+  ${sDisc}</div>`};
+V.salm=v=>{const side=v.side||"f",w=sWeek();
+  return`<div class="slv">`+sHead("Entrena por músculo","💪")+`<div class="chips slseg"><button class="chip ${side==="f"?"on":""}" data-a="salside" data-s="f">De frente</button><button class="chip ${side==="b"?"on":""}" data-a="salside" data-s="b">De espalda</button></div>
+  <p class="muted slhint">Toca un músculo en el dibujo para ver sus ejercicios.</p>
+  <div class="slmap">${salBody(side,[],{w})}</div>
+  <div class="sec">Todos los grupos</div><div class="slgrid">${SMG.map(g=>{const n=SX.filter(x=>sGroups(x).includes(g[0])).length;
+    return`<button class="slg" data-a="salmus" data-g="${g[0]}"><span class="slgm">${salBody(g[3],[g[0]],{tap:false,cls:"tiny"})}</span><span><b>${g[1]}</b><small>${n} ejercicios${w[g[0]]?" · ✓ esta semana":""}</small></span></button>`}).join("")}</div></div>`};
+V.salmg=v=>{const G=smg(v.g),eq=v.eq||"all",all=SX.filter(x=>sGroups(x).includes(G[0])),sec=SX.filter(x=>!sGroups(x).includes(G[0])&&sSec(x).includes(G[0]));
+  const f=l=>eq==="all"?l:l.filter(x=>eq==="maq"?["maq","fija"].includes(x.eq):x.eq===eq);
+  const L=f(all),L2=f(sec),eqs=SEQ.filter(e=>e[0]==="all"||all.concat(sec).some(x=>e[0]==="maq"?["maq","fija"].includes(x.eq):x.eq===e[0]));
+  return`<div class="slv">`+sHead(esc(G[1]))+`<div class="slgh"><div class="slghm">${salBody(G[3],[G[0]],{tap:false})}</div><div><div class="tag">${esc(G[2])}</div><p>${esc(G[5])}</p></div></div>
+  <div class="chips slch">${eqs.map(e=>`<button class="chip ${eq===e[0]?"on":""}" data-a="saleq" data-e="${e[0]}">${e[1]}</button>`).join("")}</div>
+  <div class="sec">Ejercicios principales · ${L.length}</div>${L.length?L.map(x=>sRow(x)).join(""):`<p class="muted">No hay ejercicios con este equipo. Prueba con «Todos».</p>`}
+  ${L2.length?`<div class="sec">También lo trabajan · ${L2.length}</div>`+L2.map(x=>sRow(x,"secundario")).join(""):""}</div>`};
+V.salx=v=>{const x=sxById(v.id);if(!x)return V.sal();const gs=sGroups(x),ss=sSec(x),done=sDoneToday(x.id);
+  const side=smg(gs[0])[3];
+  return`<div class="slv">`+sHead(esc(x.n))+`<div class="slfig">${salFig(x.fig,"lg")}${x.fig.B?`<span class="slanim">▶ Animación: posición inicial ⇄ final</span>`:`<span class="slanim">⏱ Posición que debes mantener</span>`}</div>
+  <div class="sltags"><span class="tag">${SLV[x.lv]}</span><span class="tag">${SEQN[x.eq]}</span><span class="tag hi">${esc(x.dose)}</span></div>
+  <p class="sld">${esc(x.d)}</p>
+  <div class="slmus"><div class="slmusm">${salBody(side,gs,{tap:false,w:Object.fromEntries(ss.map(s=>[s,1]))})}</div><div>
+   <b>Músculos principales</b><div class="chips">${gs.map(g=>`<button class="chip on" data-a="salmus" data-g="${g}">${smg(g)[1]}</button>`).join("")}</div>
+   ${ss.length?`<b>También trabajan</b><div class="chips">${ss.map(g=>`<button class="chip" data-a="salmus" data-g="${g}">${smg(g)[1]}</button>`).join("")}</div>`:""}</div></div>
+  <div class="sec">Cómo hacerlo</div><ol class="slsteps">${x.how.map(s=>`<li>${esc(s)}</li>`).join("")}</ol>
+  ${x.tip.length?`<div class="sltip"><b>💡 Consejos</b><ul>${x.tip.map(s=>`<li>${esc(s)}</li>`).join("")}</ul></div>`:""}
+  ${x.err.length?`<div class="slerr"><b>⚠️ Errores comunes</b><ul>${x.err.map(s=>`<li>${esc(s)}</li>`).join("")}</ul></div>`:""}
+  <button class="btn full ${done?"ghost":""}" style="--lv:var(--accent)" data-a="saldone" data-id="${x.id}">${done?"✓ Hecho hoy · tocar para deshacer":"✓ Lo hice hoy"}</button>
+  ${sDisc}</div>`};
+/* ---- Rutinas ---- */
+V.salr=()=>`<div class="slv">`+sHead("Rutinas guiadas","▶️")+`<p class="muted slhint">Cada rutina te guía con la animación, un temporizador y pitidos al cambiar de ejercicio. Solo dale a empezar.</p>`+
+  SRUT.map(r=>{const n=r.s.filter(s=>s[0]!=="rest").length,c=sLog().filter(e=>e[1]==="r:"+r.id).length;
+   return`<button class="slbig" data-a="salrut" data-id="${r.id}"><span class="slbi">${r.ic}</span><span><b>${esc(r.n)}</b><small>${sMin(r)} min · ${n} ejercicios${c?` · completada ${c} ${c===1?"vez":"veces"}`:""}</small></span><em class="chev"></em></button>`}).join("")+`</div>`;
+V.salrd=v=>{const r=SRUT.find(z=>z.id===v.id);if(!r)return V.salr();
+  return`<div class="slv">`+sHead(esc(r.n),r.ic)+`<p class="sld">${esc(r.d)}</p><div class="sltags"><span class="tag hi">⏱ ${sMin(r)} min</span><span class="tag">${r.s.filter(s=>s[0]!=="rest").length} ejercicios</span></div>
+  <button class="btn full big" style="--lv:var(--accent);margin:14px 0 6px" data-a="salgo" data-id="${r.id}">▶ Empezar rutina</button>
+  <div class="sec">Pasos</div>`+r.s.map(([id,sec,sides])=>id==="rest"?`<div class="slrest">Descanso · ${sec} s</div>`:
+   `<button class="slrow" ${id.startsWith("f:")?`data-a="salfx" data-id="${id.slice(2)}"`:`data-a="salx" data-id="${id}"`}><span class="slth">${salFig(sFigOf(id),"",sFigOf(id)&&sFigOf(id).B?"b":"a")}</span><span class="slrt"><b>${esc(sNameOf(id))}</b><small>${sec} s${sides?" por lado":""}</small></span><em class="chev"></em></button>`).join("")+`</div>`};
+/* reproductor */
+let SALP=null;
+function salPlan(r){const out=[];r.s.forEach(([id,sec,sides])=>{if(sides){out.push({id,sec,side:1},{id,sec,side:2})}else out.push({id,sec})});return out}
+V.salplay=()=>{const P=SALP;if(!P)return V.salr();
+  if(P.end)return`<div class="slv">`+sHead(esc(P.r.n),P.r.ic)+`<div class="slend"><div class="big">🎉</div><h2>¡Rutina completada!</h2><p class="muted">${sMin(P.r)} minutos · ${P.r.s.filter(s=>s[0]!=="rest").length} ejercicios. Quedó registrada en tu semana.</p>
+   <div class="slhmb">${salBody("f",[],{w:sWeek(),tap:false,cls:"mini"})}${salBody("b",[],{w:sWeek(),tap:false,cls:"mini"})}</div>
+   <button class="btn full" style="--lv:var(--accent)" data-a="salagain">Repetir</button><button class="btn ghost full" style="margin-top:8px" data-a="back">Volver</button></div></div>`;
+  const st=P.plan[P.i],rest=st.id==="rest",nx=P.plan.slice(P.i+1).find(s=>s.id!=="rest"),fig=sFigOf(rest?(nx?nx.id:"rest"):st.id);
+  return`<div class="slv slpl">`+sHead(esc(P.r.n),P.r.ic)+`<div class="slprog"><i style="width:${P.i/P.plan.length*100}%"></i></div>
+  <div class="slpstep">${rest?"Descanso":`Paso ${P.plan.slice(0,P.i+1).filter(s=>s.id!=="rest").length} de ${P.plan.filter(s=>s.id!=="rest").length}`}</div>
+  <div class="slfig ${rest?"dim":""}">${fig?salFig(fig,"lg"):""}</div>
+  <h3 class="slpn">${rest?(nx?"Prepárate: "+esc(sNameOf(nx.id)):"Último descanso"):esc(sNameOf(st.id))}</h3>
+  ${st.side?`<div class="slside">${st.side===1?"Lado 1 (derecho)":"Lado 2 (izquierdo) · cambia de lado"}</div>`:""}
+  <div class="slclock"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="bgc"/><circle id="slring" cx="60" cy="60" r="52" class="fgc" style="stroke-dasharray:326.7;stroke-dashoffset:${326.7*(1-P.left/st.sec)}"/></svg><b id="slsec">${P.left}</b></div>
+  <div class="slctl"><button class="btn ghost" data-a="salprev" aria-label="Anterior">⏮</button><button class="btn" style="--lv:var(--accent)" data-a="salpause" id="slpb">${P.pause?"▶ Seguir":"⏸ Pausa"}</button><button class="btn ghost" data-a="salnext" aria-label="Siguiente">⏭</button></div>
+  ${!rest&&nx?`<p class="muted slnext">Después: ${esc(sNameOf(nx.id))}</p>`:""}
+  ${!rest&&!st.id.startsWith("f:")?`<button class="link sm slhow" data-a="salx" data-id="${st.id}">¿Cómo se hace? Ver explicación</button>`:!rest?`<button class="link sm slhow" data-a="salfx" data-id="${st.id.slice(2)}">¿Cómo se hace? Ver explicación</button>`:""}
+  </div>`};
+function salStop(){if(SALP&&SALP.iv){clearInterval(SALP.iv);SALP.iv=0}try{SALP&&SALP.wl&&SALP.wl.release()}catch(e){}if(SALP)SALP.wl=null}
+function salTick(){const P=SALP;if(!P||P.pause||P.end)return;P.left--;
+  if(P.left<=3&&P.left>0)SND.play("tick");
+  if(P.left<=0){salStep(1);return}
+  const st=P.plan[P.i];
+  const s=$("#slsec"),r=$("#slring");if(s)s.textContent=P.left;if(r)r.style.strokeDashoffset=326.7*(1-P.left/st.sec)}
+function salStep(d){const P=SALP;P.i+=d;if(P.i<0)P.i=0;
+  if(P.i>=P.plan.length){P.end=1;salStop();const t=Date.now();sLog().push([t,"r:"+P.r.id]);
+    [...new Set(P.plan.map(s=>s.id).filter(id=>id!=="rest"&&!id.startsWith("f:")))].forEach(id=>sLog().push([t,id]));
+    if(sLog().length>600)DB.salog=sLog().slice(-600);save();SND.play("win");render(true);return}
+  P.left=P.plan[P.i].sec;SND.play(P.plan[P.i].id==="rest"?"tap":"ok");render(true)}
+NAVH.push(v=>{if(v.v!=="salplay"&&v.v!=="salx"&&v.v!=="salfx")salStop();else if(v.v!=="salplay"&&SALP)SALP.pause=1});
+AFTER.salplay=()=>{const P=SALP;if(!P||P.end)return;if(!P.iv)P.iv=setInterval(salTick,1000);
+  if(!P.wl&&navigator.wakeLock)navigator.wakeLock.request("screen").then(w=>{if(SALP)SALP.wl=w}).catch(()=>{})};
+/* ---- Postura ---- */
+function sPosFig(p,cls){const sid="pos_"+p.id;
+  if(!SFREG[sid]){const eq=[];if(p.seat)eq.push(["box",54,104,44]);if(p.desk)eq.push(["desk"]);
+    SFREG[sid]={id:sid,n:p.n,v:p.front?"f":"s",hi:[],eq,A:p.bad,B:p.good,dur:4.2}}
+  const x=SFREG[sid],ghost=`<g class="slghost">${sfDraw(Object.assign({},x,{eq:[]}),x.A)}</g>`,
+    plumb=p.front||p.seat?"":`<line x1="90" y1="4" x2="90" y2="140" class="slplumb"/>`;
+  return`<svg class="sfig ${cls||""}" viewBox="0 0 200 150" role="img" aria-label="${esc(p.n)}"><line x1="6" y1="140.5" x2="194" y2="140.5" stroke="var(--sfg)" stroke-width="1.5" stroke-dasharray="1 4" stroke-linecap="round"/>${ghost}<g data-pf="${sid}"></g>${plumb}</svg>`}
+V.salp=()=>`<div class="slv">`+sHead("Corregir la postura","🧍")+`<div class="slinfo"><p>${esc(SPOSI)}</p></div>
+  <div class="sec">Test de la pared (1 minuto)</div>
+  <div class="slwall">${sfSVG({id:"walltest",n:"Test de la pared",vb:"58 0 84 146",eq:[["wall",86]],hi:[],A:{at:[112,138],a:[4,10]}},"","a").replace("</svg>",`<circle cx="94" cy="11" r="3" fill="var(--sfh)"/><circle cx="95" cy="40" r="3" fill="var(--sfh)"/><circle cx="96" cy="72" r="3" fill="var(--sfh)"/><path d="M93 50h6" stroke="var(--sfh)" stroke-width="2"/><circle cx="91.5" cy="128" r="3" fill="var(--sfh)"/></svg>`)}
+   <ol class="slsteps sm"><li>Ponte de espaldas a una pared con los talones a unos 5 cm.</li><li>Glúteos y omóplatos deben tocar la pared.</li><li>La parte de atrás de la cabeza debería tocarla sin levantar la barbilla. Si no llega, tienes la cabeza adelantada.</li><li>Entre la zona lumbar y la pared debería caber tu mano plana. Si cabe el puño, la curva lumbar es grande; si no cabe la mano, la espalda está muy plana.</li></ol></div>
+  <div class="sec">¿Qué quieres corregir?</div>`+SPOS.map(p=>`<button class="slbig" data-a="salpd" data-id="${p.id}"><span class="slbi">${p.ic}</span><span><b>${esc(p.n)}</b><small>${esc(p.d.slice(0,110).replace(/\s+\S*$/,""))}…</small></span><em class="chev"></em></button>`).join("")+
+  `<button class="btn full" style="--lv:var(--accent);margin-top:8px" data-a="salrut" data-id="oficina">▶ Rutina «Pausa de postura» (${sMin(SRUT[0])} min)</button>${sDisc}</div>`;
+V.salpd=v=>{const p=SPOS.find(z=>z.id===v.id);if(!p)return V.salp();
+  return`<div class="slv">`+sHead(esc(p.n),p.ic)+`<div class="slfig pos">${sPosFig(p,"lg")}<span class="slanim"><i class="slkey bad"></i>Postura incorrecta  <i class="slkey good"></i>Postura corregida</span></div>
+  <p class="sld">${esc(p.d)}</p>
+  <div class="sltip"><b>🔎 Cómo saber si lo tienes</b><p>${esc(p.test)}</p></div>
+  <div class="sec">Ejercicios que lo corrigen</div>${p.ex.map(sxById).filter(Boolean).map(x=>sRow(x)).join("")}
+  <div class="sec">Hábitos del día a día</div><ul class="slhab">${p.hab.map(h=>`<li>${esc(h)}</li>`).join("")}</ul>
+  <p class="muted slhint">Constancia: 10 minutos al día durante 4–8 semanas suele bastar para notar cambios en la fuerza y la movilidad.</p>${sDisc}</div>`};
+/* ---- Rostro ---- */
+V.salf=()=>`<div class="slv">`+sHead("Rostro y atractivo","🙂")+`<div class="slinfo"><p><b>Lo que de verdad funciona.</b> Aquí cada ejercicio indica cuánta evidencia científica tiene. Lo que más cambia el aspecto de la cara son los hábitos (protector solar, sueño, grasa corporal, postura) y una sonrisa auténtica; los ejercicios faciales ayudan algo, sobre todo a las mejillas, y también te enseñamos qué tendencias son mito o peligrosas.</p></div>
+  <button class="btn full" style="--lv:var(--accent);margin:6px 0 2px" data-a="salrut" data-id="rostro">▶ Rutina guiada de rostro (${sMin(SRUT[1])} min)</button>
+  <div class="sec">Ejercicios faciales</div>`+SFACE.map(f=>`<button class="slrow" data-a="salfx" data-id="${f.id}"><span class="slth face">${salFig(f.fig,"","b")}</span><span class="slrt"><b>${esc(f.n)}</b><small>${sEvTag(f.ev)}</small></span><em class="chev"></em></button>`).join("")+
+  `<div class="sec">Lo que más cambia tu aspecto</div>`+SHAB.map(([ic,t,ev,d],i)=>`<details class="sldet"><summary><span class="slbi sm">${ic}</span><span><b>${t}</b><small>${sEvTag(ev)}</small></span></summary><p>${esc(d)}</p></details>`).join("")+
+  `<div class="sec">Mitos y prácticas peligrosas</div>`+SMYTH.map(([t,d])=>`<details class="sldet myth"><summary><span class="slbi sm">${/Peligroso/.test(d)?"⛔":"❌"}</span><span><b>${esc(t)}</b></span></summary><p>${esc(d)}</p></details>`).join("")+sDisc+`</div>`;
+V.salfx=v=>{const f=sfaceById(v.id);if(!f)return V.salf();
+  return`<div class="slv">`+sHead(esc(f.n))+`<div class="slfig face">${salFig(f.fig,"lg")}<span class="slanim">▶ Animación del movimiento</span></div>
+  <div class="sltags">${sEvTag(f.ev)}<span class="tag hi">${esc(f.dose)}</span></div><p class="slsrc">📚 ${esc(f.evn)}</p>
+  <p class="sld">${esc(f.d)}</p>
+  <div class="sec">Cómo hacerlo</div><ol class="slsteps">${f.how.map(s=>`<li>${esc(s)}</li>`).join("")}</ol>
+  ${f.tip.length?`<div class="sltip"><b>💡 Ten en cuenta</b><ul>${f.tip.map(s=>`<li>${esc(s)}</li>`).join("")}</ul></div>`:""}${sDisc}</div>`};
+/* ---- Alimentos ---- */
+const sNorm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+function sFoodSearch(q){q=sNorm(q.trim());if(!q)return[];return Object.keys(SFOOD).filter(k=>sNorm(SFOOD[k][1]+" "+SFOOD[k][2]).includes(q))}
+const sFoodRow=(k,why)=>{const F=SFOOD[k];return`<button class="slfood" data-a="salfd" data-id="${k}"><span class="slem">${F[0]}</span><span class="slrt"><b>${esc(F[1])}</b><small>${esc(why||F[2])}</small></span><em class="chev"></em></button>`};
+V.salfo=v=>{const q=v.q||"";
+  return`<div class="slv">`+sHead("Alimentos y tu cuerpo","🥗")+`<label class="cysb"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><input id="salq" type="search" placeholder="Busca un alimento o nutriente: huevo, hierro, omega-3…" value="${esc(q)}" autocomplete="off" enterkeyhint="search" aria-label="Buscar alimento"></label>
+  <div id="salres">${sFoodList(q)}</div></div>`};
+function sFoodList(q){if(q){const L=sFoodSearch(q);return L.length?`<div class="sec">${L.length} resultado${L.length>1?"s":""}</div>`+L.map(k=>sFoodRow(k)).join(""):`<div class="cyempty">No encontré «${esc(q)}». Prueba con otra palabra, por ejemplo «vitamina C», «proteína» o «calcio».</div>`}
+  return`<div class="sec">¿Qué parte del cuerpo quieres cuidar?</div><div class="slbp">${SBP.map(b=>`<button class="slbpi" data-a="salfb" data-id="${b.id}" style="--cc:${b.c}"><span>${b.ic}</span><b>${esc(b.n)}</b></button>`).join("")}</div>
+   <div class="slinfo" style="margin-top:14px"><p><b>La base:</b> ningún alimento aislado hace milagros. Lo que tiene más evidencia es un patrón de alimentación tipo mediterráneo: verduras y frutas de colores, legumbres, cereales integrales, pescado, frutos secos y aceite de oliva, con pocos ultraprocesados y bebidas azucaradas.</p></div>
+   <div class="sec">Todos los alimentos · ${Object.keys(SFOOD).length}</div>`+Object.keys(SFOOD).sort((a,b)=>SFOOD[a][1].localeCompare(SFOOD[b][1],"es")).map(k=>sFoodRow(k)).join("")}
+V.salfb=v=>{const b=SBP.find(z=>z.id===v.id);if(!b)return V.salfo({});
+  return`<div class="slv">`+sHead(esc(b.n),b.ic)+`<div class="slinfo" style="--cc:${b.c}"><p>${esc(b.d)}</p></div>
+  <div class="sec">Alimentos que ayudan · ${b.f.length}</div>${b.f.map(([k,why])=>sFoodRow(k,why)).join("")}
+  ${b.no?`<div class="slerr"><b>👀 Ojo</b><p>${esc(b.no)}</p></div>`:""}${sDisc}</div>`};
+V.salfd=v=>{const F=SFOOD[v.id];if(!F)return V.salfo({});const parts=SBP.filter(b=>b.f.some(f=>f[0]===v.id));
+  return`<div class="slv">`+sHead(esc(F[1]))+`<div class="slfoodh"><span class="slem xl">${F[0]}</span><div><b>Nutrientes clave</b><p>${esc(F[2])}</p><b>Porción orientativa</b><p>${esc(F[3])}</p></div></div>
+  <div class="sec">Ayuda a · ${parts.length} ${parts.length===1?"parte del cuerpo":"partes del cuerpo"}</div>`+parts.map(b=>`<button class="slpart" data-a="salfb" data-id="${b.id}" style="--cc:${b.c}"><span class="slem">${b.ic}</span><span class="slrt"><b>${esc(b.n)}</b><small>${esc(b.f.find(f=>f[0]===v.id)[1])}</small></span><em class="chev"></em></button>`).join("")+sDisc+`</div>`};
+AFTER.salfo=v=>{const i=$("#salq");if(!i)return;let tm=0;i.oninput=()=>{clearTimeout(tm);tm=setTimeout(()=>{v.q=i.value;$("#salres").innerHTML=sFoodList(v.q)},120)};i.onkeydown=e=>{if(e.key==="Enter")i.blur()}};
+/* ---- Guía ---- */
+const SGUIDE=[
+ ["🗓️","¿Cuánto ejercicio necesito?","La Organización Mundial de la Salud recomienda a los adultos 150–300 minutos de actividad moderada a la semana (caminar rápido, bici suave) o 75–150 de actividad intensa (correr), más ejercicios de fuerza para todos los grupos musculares al menos 2 días por semana. Cualquier cantidad es mejor que nada: incluso 10 minutos suman."],
+ ["🔢","Series y repeticiones","Para ganar músculo funcionan rangos muy amplios (de 6 a 30 repeticiones) siempre que termines cerca del fallo: deja 1–3 repeticiones «en reserva». Para fuerza máxima, pesos altos con 3–6 repeticiones. Para resistencia, 15 o más."],
+ ["📈","Volumen semanal","Los estudios muestran que hacer unas 10 o más series por semana para cada músculo da más crecimiento que menos de 5. Repártelas en 2 o más días: entrenar cada músculo 2 veces por semana funciona mejor que 1."],
+ ["⏱️","Descanso entre series","En ejercicios grandes (sentadilla, press, remo), descansa 2–3 minutos: rindes más en la siguiente serie. En ejercicios pequeños (curl, elevaciones), con 1–1,5 minutos basta."],
+ ["⬆️","Progresión","El cuerpo solo mejora si le pides un poco más que la vez anterior: una repetición más, un poco más de peso, mejor técnica o más control. Anota lo que haces para saber cuándo subir."],
+ ["🔥","Calentamiento","5–10 minutos de movimiento suave y luego 1–2 series ligeras del primer ejercicio. Los estiramientos largos (30 s o más) mejor al final o en otro momento."],
+ ["😴","Recuperación","El músculo crece mientras descansas: duerme 7–9 horas, come suficiente proteína (alrededor de 1,6 g por kg de peso al día si buscas ganar músculo) y deja unas 48 horas antes de entrenar fuerte el mismo grupo."],
+ ["🧩","Rutina simple para empezar","3 días por semana de cuerpo completo: una sentadilla o zancada, un empuje (flexiones o press), un tirón (remo o dominada), un ejercicio de bisagra (puente o peso muerto rumano) y uno de core (plancha o dead bug). 2–3 series de cada uno."],
+ ["🛑","Cuándo parar","Las agujetas y el cansancio son normales. Para si sientes dolor agudo en una articulación, mareo, dolor en el pecho o falta de aire anormal, y consulta a un médico."]];
+V.salg=()=>`<div class="slv">`+sHead("Guía para entrenar bien","📘")+SGUIDE.map(([ic,t,d])=>`<div class="slgd"><span class="slbi sm">${ic}</span><div><b>${t}</b><p>${esc(d)}</p></div></div>`).join("")+sDisc+`</div>`;
+/* ---- Navegación ---- */
+Object.assign(PARENT,{sal:"home",salm:"sal",salmg:"salm",salx:v=>SALP&&!SALP.end&&stack.some(s=>s.v==="salplay")?"salplay":stack.some(s=>s.v==="salpd")?"salpd":stack.some(s=>s.v==="salrd")?"salrd":"salmg",salr:"sal",salrd:"salr",salplay:"salrd",salp:"sal",salpd:"salp",salf:"sal",salfx:v=>stack.some(s=>s.v==="salplay")?"salplay":stack.some(s=>s.v==="salrd")?"salrd":"salf",salfo:"sal",salfb:"salfo",salfd:v=>stack.some(s=>s.v==="salfb")?"salfb":"salfo",salg:"sal"});
+Object.assign(A,{
+  salud(){$("#modal").innerHTML="";stack=[{v:"home"}];go({v:"sal"})},
+  salmap(){go({v:"salm"})},salrl(){go({v:"salr"})},salpos(){go({v:"salp"})},salface(){go({v:"salf"})},salfood(){go({v:"salfo"})},salguide(){go({v:"salg"})},
+  salside(d){curV().side=d.s;render(true)},
+  salmus(d){SND.play("tap");go({v:"salmg",g:d.g})},
+  saleq(d){curV().eq=d.e;render(true)},
+  salx(d){go({v:"salx",id:d.id})},salfx(d){go({v:"salfx",id:d.id})},
+  saldone(d){const L=sLog(),i=L.findIndex(e=>e[1]===d.id&&day(new Date(e[0]))===day());
+    if(i>=0){L.splice(i,1);toast("Marca quitada")}else{L.push([Date.now(),d.id]);if(L.length>600)DB.salog=L.slice(-600);SND.play("ok");toast("¡Bien hecho! Quedó registrado en tu semana 💪")}save();render(true)},
+  salrut(d){go({v:"salrd",id:d.id})},
+  salgo(d){const r=SRUT.find(z=>z.id===d.id);salStop();SALP={r,plan:salPlan(r),i:0,left:0,pause:0};SALP.left=SALP.plan[0].sec;SND.play("ok");go({v:"salplay"})},
+  salagain(){A.salgo({id:SALP.r.id})},
+  salpause(){if(!SALP)return;SALP.pause=!SALP.pause;const b=$("#slpb");if(b)b.textContent=SALP.pause?"▶ Seguir":"⏸ Pausa"},
+  salnext(){if(SALP)salStep(1)},salprev(){if(SALP)salStep(-1)},
+  salpd(d){go({v:"salpd",id:d.id})},
+  salfb(d){go({v:"salfb",id:d.id})},salfd(d){go({v:"salfd",id:d.id})}});
+/* ---- Pestaña e inicio ---- */
+tabsHTML=(f=>function(){const h=f();return h.replace(/(<button data-a="tab" data-v="hist">)/,`<button data-a="salud" data-v="sal"><i>${I("salud","💪")}</i>Salud</button>$1`)})(tabsHTML);
+{const r=render;render=function(k){r.apply(this,arguments);const v=curV();if(v.v==="sal"){$("#tabs").style.display="";document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("on",b.dataset.v==="sal"))}}}
+V.home=(f=>function(){const h=f.apply(this,arguments),w=Object.keys(sWeek()).length;
+  const t=`<button class="tile t-salud wide" data-a="salud"><span class="tart slart">${salFig(SFREG.sentadilla)}</span><span class="tt"><b>Salud</b><small>Ejercicios por músculo, postura, rostro y alimentos que cuidan cada parte del cuerpo.</small></span><em class="tst">${w?`${w} músculos esta semana`:"Empezar ›"}</em></button>`;
+  const i=h.indexOf('<button class="tile t-learn');return i>=0?h.slice(0,i)+t+h.slice(i):h})(V.home);
+/* ==/SALUD== */
 render();
 </script>
 </body>
