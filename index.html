@@ -1112,7 +1112,129 @@ html.pro .t-salud{--tint:rgba(229,138,75,.17)}
 @media (max-width:380px){.slbp{grid-template-columns:1fr 1fr}.slth{width:64px;height:48px}}
 .slv .tag{--lv:var(--accent)}
 .tile .tart.slart{width:64px;height:64px;padding:2px;background:radial-gradient(circle at 50% 40%,rgba(229,138,75,.18),var(--surface2))}.slart .sfig{width:100%;height:100%}
+/* ---- Dientes ---- */
+.tsc,.tarch{display:block;width:100%;height:auto}
+.tsc .ttl,.tarch .ttl{font:600 7.5px system-ui,sans-serif;fill:var(--muted)}
+.tsc .ttl.dk{fill:#7a2a33}
+.tptr{stroke:var(--muted);stroke-width:.8;fill:none}.tdot{fill:var(--muted)}
+.taxis{stroke:var(--sfg);stroke-width:1;stroke-dasharray:2 3}
+.tarc{fill:none;stroke:var(--sfh);stroke-width:1.4}
+.tarr{fill:none;stroke:var(--sfh);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.tvib{animation:tvib .2s ease-in-out infinite alternate}
+@keyframes tvib{from{transform:translate(-1.3px,-1.3px)}to{transform:translate(1.3px,1.3px)}}
+.tvib2{animation:tvib2 .45s ease-in-out infinite alternate}@keyframes tvib2{from{transform:translateX(-5px)}to{transform:translateX(5px)}}
+.tvib3{animation:tvib3 .6s ease-in-out infinite alternate}@keyframes tvib3{from{transform:translateX(-12px)}to{transform:translateX(12px)}}
+.tvert{animation:tvert .5s ease-in-out infinite alternate}@keyframes tvert{from{transform:translateY(-6px)}to{transform:translateY(6px)}}
+.tscrape{animation:tscr 1.6s ease-in infinite}@keyframes tscr{0%{transform:translateY(0);opacity:0}12%{opacity:1}80%{transform:translateY(78px);opacity:1}100%{transform:translateY(84px);opacity:0}}
+.tfloss{animation:tfl .7s ease-in-out infinite alternate}@keyframes tfl{from{transform:translateY(0)}to{transform:translateY(-22px)}}
+.tinter{animation:tint .8s ease-in-out infinite alternate}@keyframes tint{from{transform:translateX(18px)}to{transform:translateX(-6px)}}
+.tdrop{animation:tdrop 1.1s ease-in infinite}@keyframes tdrop{from{transform:translateY(-8px);opacity:0}20%{opacity:1}to{transform:translateY(36px);opacity:0}}
+[data-anim="off"] .tsc *{animation:none!important}
+@media (prefers-reduced-motion:reduce){.tsc *{animation:none!important}}
+.tat{fill:color-mix(in srgb,var(--text) 14%,var(--surface2));stroke:var(--surface);stroke-width:.8;transition:fill .3s}
+.tat.on{fill:#38bdf8}
+.tsurf{fill:none;stroke:var(--sfh);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.tbhero{display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:18px;background:var(--surface);border:1px solid var(--line);margin-bottom:6px}
+.tbhero{flex-wrap:wrap}.tbhero .btn{margin-left:auto;flex:1 1 190px}
+.tbhs{text-align:center;min-width:54px}.tbhs b{display:block;font-size:22px;line-height:1.1}.tbhs small{font-size:11.5px;color:var(--muted)}
+.tbstep{display:flex;gap:12px;align-items:center;padding:10px;margin-bottom:10px;border-radius:18px;background:var(--surface);border:1px solid var(--line)}
+.tbstep.col{flex-direction:column;align-items:stretch}
+.tbsc{flex:none;width:44%;max-width:220px;border-radius:14px;background:var(--surface2);padding:4px}
+.tbstep.col .tbsc{width:100%;max-width:320px;margin:0 auto}
+.tbsc.solo{width:70%;margin:10px auto}
+.tbst{min-width:0}.tbstep.col .tbst{padding:2px 4px}
+.tbst b{display:flex;gap:8px;align-items:center;font-size:15px;line-height:1.25;margin-bottom:4px}
+.tbst b i{font-style:normal;flex:none;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:12px;background:#38bdf8;color:#082230}
+.tbst p{margin:0;font-size:13.5px;line-height:1.5;color:color-mix(in srgb,var(--text) 88%,var(--muted))}
+.tbstep.col .slsteps{margin-top:6px}
+.tbtbl{border-radius:14px;overflow:hidden;border:1px solid var(--line);margin-bottom:6px}
+.tbr{display:grid;grid-template-columns:1.1fr 1.1fr 1fr;gap:8px;padding:9px 12px;font-size:13.5px;background:var(--surface)}
+.tbr+.tbr{border-top:1px solid var(--line)}.tbr.h{background:var(--surface2);font-weight:700;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.tbpl{display:flex;gap:10px;align-items:center;margin:6px 0 4px}
+.tbpl .tbmap{width:44%;flex:none}.tbpl .tbsc{width:56%;max-width:none}
+.slclock.sm{width:104px;height:104px}.slclock.sm b{font-size:34px}
 /* ==/SALUD-CSS== */
+/* ==ANDROID-CSS== */
+/* ============ Android Studio ============ */
+:root{--asf:var(--surface2);--asl:color-mix(in srgb,var(--text) 22%,transparent)}
+.adv{padding-bottom:8px}
+.asw{border-radius:14px;overflow:hidden;background:#1e1f22;line-height:0}
+.asw:has(.light){background:var(--surface2)}
+.asc{display:block;width:100%;height:auto;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.amono{font-family:ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace}
+.ahi{fill:none;stroke:#f59e0b;stroke-width:1.2;stroke-dasharray:3 2}
+.aco{animation:acop 2.4s ease-in-out infinite}.aco:nth-of-type(2n){animation-delay:.4s}
+@keyframes acop{0%,100%{opacity:1}50%{opacity:.75}}
+.atap{animation:atap 1.1s ease-out infinite;transform-origin:78px 90px;transform-box:view-box}
+@keyframes atap{0%{transform:scale(.6);opacity:0}30%{opacity:1}100%{transform:scale(1.25);opacity:0}}
+.al{animation:afl 3.2s ease-in-out infinite}.al1{animation-delay:-1s}.al2{animation-delay:-2s}
+@keyframes afl{0%,100%{translate:0 0}50%{translate:0 -3px}}
+[data-anim="off"] .asc *{animation:none!important}
+@media (prefers-reduced-motion:reduce){.asc *{animation:none!important}}
+.adhero{padding:12px;border-radius:20px;background:radial-gradient(120% 120% at 100% 0%,rgba(61,220,132,.14),transparent 60%),var(--surface);border:1px solid var(--line);margin-bottom:12px}
+.adhi{margin-bottom:10px}
+.adhero p{margin:0 2px 10px;font-size:14.5px;line-height:1.5}
+.adhero small{color:var(--muted);font-size:12.5px;margin-left:2px}
+.adbar{height:7px;border-radius:4px;background:var(--surface2);overflow:hidden;margin:0 2px 6px}.adbar i{display:block;height:100%;background:#3ddc84;border-radius:4px}
+.adrow{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:10px 12px 10px 10px;margin-bottom:8px;border-radius:16px;background:var(--surface);border:1px solid var(--line)}
+.adrow:active,.adnext:active{transform:scale(.98)}
+.adn{width:42px;height:42px;flex:none;border-radius:12px;display:grid;place-items:center;font-size:21px;background:color-mix(in srgb,var(--cc) 22%,var(--surface2))}
+.adv>.tag{margin:0 0 10px}
+.adp{margin:0 0 12px;font-size:15px;line-height:1.6}
+.adp code,.adlg code,.adst code,.adtbl code,.sltip code,.slerr code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em;padding:1px 5px;border-radius:5px;background:var(--surface2);word-break:break-word}
+.adfig{margin:4px 0 14px}.adfig figcaption{font-size:12.5px;color:var(--muted);text-align:center;margin-top:6px;line-height:1.4}
+.adleg{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
+.adlg{display:flex;gap:10px;padding:10px 12px;border-radius:14px;background:var(--surface);border:1px solid var(--line)}
+.adlg>i{font-style:normal;flex:none;width:22px;height:22px;border-radius:50%;background:#f59e0b;color:#1b1306;font-weight:800;font-size:12px;display:grid;place-items:center;margin-top:1px}
+.adlg b{display:block;font-size:14.5px}.adlg p{margin:2px 0 0;font-size:13.5px;line-height:1.5;color:color-mix(in srgb,var(--text) 88%,var(--muted))}
+.adst{margin-bottom:12px}
+.adcode{margin:4px 0 14px;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.adch{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 8px 6px 12px;background:var(--surface2);font:600 12px ui-monospace,Menlo,Consolas,monospace;color:var(--muted)}
+.adch span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.adcp{flex:none;font-size:12px;padding:5px 10px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--text)}
+.adcode pre.code{margin:0;border-radius:0;font-size:12px}
+.adtbl{border-radius:14px;overflow:hidden;border:1px solid var(--line);margin-bottom:12px}
+.adtr{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:10px;padding:9px 12px;font-size:13px;line-height:1.45;background:var(--surface)}
+.adtbl[style*="--cols:2"] .adtr{grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr)}
+.adtr+.adtr{border-top:1px solid var(--line)}.adtr.h{background:var(--surface2);font-weight:700;font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.adnext{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;position:relative;text-align:left;margin-top:10px;padding:12px 40px 12px 14px;border-radius:16px;background:var(--surface);border:1px solid var(--line)}
+.adnext small{color:var(--muted);font-size:12px}.adnext b{font-size:15.5px}.adnext .chev{position:absolute;right:14px;top:50%;margin-top:-5px}
+/* diseñador de iconos */
+.adit{padding:12px;border-radius:20px;background:var(--surface);border:1px solid var(--line);margin-bottom:14px}
+.aditp{display:flex;gap:12px;align-items:center}
+.aditl{width:42%;flex:none;text-align:center}.aditl .adico{width:100%;border-radius:8px;display:block}
+.aditl small,.adsh small,.adha small{display:block;font-size:11px;color:var(--muted);margin-top:4px;line-height:1.2}
+.aditr{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.adsh{padding:6px 4px;border-radius:12px;border:1.5px solid transparent;background:var(--surface2);text-align:center}
+.adsh.on{border-color:#3ddc84}.adsh .adico{width:62%;display:block;margin:0 auto}
+.adico{overflow:visible}
+.adhome{margin:12px 0;padding:14px 10px;border-radius:16px;background:linear-gradient(160deg,#1e3a5f,#5b2a6e 60%,#c2410c)}
+.adhg{display:grid;grid-template-columns:repeat(6,1fr);gap:4px}
+.adha{text-align:center}.adha small{color:#fff;opacity:.9}
+.adhi2{display:grid;place-items:center;width:78%;aspect-ratio:1;margin:0 auto;border-radius:50%;background:rgba(255,255,255,.88);font-size:19px}
+.adha .adico{width:78%;display:block;margin:0 auto}
+.adctl>b{display:block;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin:12px 0 6px}
+.adem{display:grid;grid-template-columns:repeat(8,1fr);gap:5px}
+.adem button{aspect-ratio:1;border-radius:10px;font-size:19px;background:var(--surface2);border:1.5px solid transparent;padding:0}
+.adem button.on{border-color:#3ddc84}
+.adtx{display:flex;align-items:center;gap:10px;margin-top:8px;font-size:13px;color:var(--muted)}
+.adtx input{width:70px;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);color:var(--text);font:700 16px system-ui;text-transform:uppercase}
+.adcol{display:flex;flex-wrap:wrap;gap:7px}
+.adcol button,.adcc{width:30px;height:30px;border-radius:50%;background:var(--c);border:2px solid var(--line);padding:0;position:relative}
+.adcol button.on{outline:2.5px solid #3ddc84;outline-offset:2px}
+.adcc{background:conic-gradient(#ef4444,#f59e0b,#facc15,#3ddc84,#3574f0,#7c3aed,#ec4899,#ef4444);overflow:hidden;cursor:pointer}
+.adcc input{opacity:0;position:absolute;inset:0;width:100%;height:100%;cursor:pointer}
+#adisz{width:100%;accent-color:#3ddc84}
+.adctl .chips{margin-top:10px}
+.adwarn{font-size:13px;color:#f59e0b;margin:8px 0 0}
+.adhex{font-size:12.5px;color:var(--muted);margin-top:10px}.adhex code{font-family:ui-monospace,Menlo,monospace;color:var(--text)}
+.addl{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}.addl .btn{font-size:13.5px;padding-left:8px;padding-right:8px}
+.adnote{font-size:12.5px;line-height:1.5;margin:10px 2px 0}
+.adfig.zm{cursor:zoom-in}.adzh{display:block;font-size:11.5px;opacity:.8;margin-top:2px}
+.modal.adz>div{max-width:none;padding:0 0 calc(14px + env(safe-area-inset-bottom))}.modal.adz .bar{padding:12px 14px 4px}
+.adzw{overflow-x:auto;padding:6px 12px 8px;-webkit-overflow-scrolling:touch}.adzw .asw{width:860px;max-width:none}
+.modal.adz p{text-align:center;font-size:12.5px;margin:4px 12px 0}
+/* ==/ANDROID-CSS== */
 </style>
 </head>
 <body>
@@ -7357,7 +7479,764 @@ tabsHTML=(f=>function(){const h=f();return h.replace(/(<button data-a="tab" data
 V.home=(f=>function(){const h=f.apply(this,arguments),w=Object.keys(sWeek()).length;
   const t=`<button class="tile t-salud wide" data-a="salud"><span class="tart slart">${salFig(SFREG.sentadilla)}</span><span class="tt"><b>Salud</b><small>Ejercicios por músculo, postura, rostro y alimentos que cuidan cada parte del cuerpo.</small></span><em class="tst">${w?`${w} músculos esta semana`:"Empezar ›"}</em></button>`;
   const i=h.indexOf('<button class="tile t-learn');return i>=0?h.slice(0,i)+t+h.slice(i):h})(V.home);
+/* ---- Dientes: técnica de cepillado (Bass modificada), hilo, lengua y cepillado guiado ---- */
+const TC={t:"#f8f3e7",ts:"#cdbf9c",r:"#eee0c2",p:"#f2c4c0",g:"#ec8f96",gs:"#c9666f",bo:"#f3d3c3",b:"#38bdf8",bd:"#1683bd",br:"#eef8fd",pl:"#e6c34a",lip:"#d97a7f",tg:"#e98a91",tgs:"#c9636c"};
+const tLbl=(x,y,t,a,c)=>`<text x="${x}" y="${y}" class="ttl${c==="dk"?" dk":""}" text-anchor="${a||"start"}"${c&&c!=="dk"?` fill="${c}"`:""}>${t}</text>`;
+const tPtr=(x1,y1,x2,y2)=>`<path d="M${x1} ${y1}L${x2} ${y2}" class="tptr"/><circle cx="${x2}" cy="${y2}" r="1.6" class="tdot"/>`;
+/* encía + hueso + muela en corte (centrada en cx) */
+function tMolarCut(cx){const l=cx-25,r=cx+25;
+  return`<path d="M0 140V97Q${l-40} 91 ${l-8} 84Q${l-2} 81 ${l} 77H${r}Q${r+2} 81 ${r+8} 84Q${r+40} 91 200 97V140Z" fill="${TC.g}" stroke="${TC.gs}" stroke-width="1"/>
+  <path d="M${l-60} 140V106Q${l-20} 101 ${l+1} 93H${r-1}Q${r+20} 101 ${r+60} 106V140Z" fill="${TC.bo}" opacity=".8"/>
+  <path d="M${l+2} 80L${l+7} 128Q${l+12} 135 ${l+18} 126L${cx} 101L${r-18} 126Q${r-12} 135 ${r-7} 128L${r-2} 80Z" fill="${TC.r}" stroke="${TC.ts}" stroke-width="1"/>
+  <path d="M${l} 80V48Q${l+1} 34 ${l+12} 36Q${l+18} 43 ${cx} 36Q${r-18} 43 ${r-12} 36Q${r-1} 34 ${r} 48V80Z" fill="${TC.t}" stroke="${TC.ts}" stroke-width="1.2"/>
+  <path d="M${cx-10} 60Q${cx} 53 ${cx+10} 60L${cx+8} 82L${cx+5} 112L${cx} 96L${cx-5} 112L${cx-8} 82Z" fill="${TC.p}" opacity=".55"/>`}
+/* cepillo visto de punta (corte): puntas de las cerdas en el origen, cabezal hacia -y */
+const tBrushEnd=`<g>${[-7.5,-5,-2.5,0,2.5,5,7.5].map(i=>`<line x1="${i}" y1="0" x2="${i}" y2="-15" stroke="${TC.br}" stroke-width="1.7" stroke-linecap="round"/>`).join("")}<rect x="-10.5" y="-24" width="21" height="9" rx="3.5" fill="${TC.b}" stroke="${TC.bd}"/></g>`;
+/* cepillo de lado: cabezal en el origen (cerdas hacia +y), mango hacia +x */
+const tBrushSide=(len)=>`<g><path d="M-2 -6H${len||90}a4 4 0 0 1 0 8H8Q2 2-2 2Z" fill="${TC.b}" stroke="${TC.bd}"/>${Array.from({length:9},(_,i)=>`<line x1="${-1+i*3.1}" y1="2" x2="${-1+i*3.1}" y2="13" stroke="${TC.br}" stroke-width="2" stroke-linecap="round"/>`).join("")}</g>`;
+function tUpperRow(y,n,x0,w){let s="";for(let i=0;i<n;i++){const x=x0+i*w;s+=`<path d="M${x+1.5} ${y}V${y+30}Q${x+w/2} ${y+38} ${x+w-1.5} ${y+30}V${y}Z" fill="${TC.t}" stroke="${TC.ts}"/>`}return s}
+function tLowerRow(y,n,x0,w){let s="";for(let i=0;i<n;i++){const x=x0+i*w;s+=`<path d="M${x+1.5} ${y}V${y-26}Q${x+w/2} ${y-33} ${x+w-1.5} ${y-26}V${y}Z" fill="${TC.t}" stroke="${TC.ts}"/>`}return s}
+const TSC={
+ cross:o=>{const inner=o&&o.inner;
+  return tMolarCut(110)+`<circle cx="84.5" cy="74" r="1.8" fill="${TC.pl}"/><circle cx="83.5" cy="69" r="1.4" fill="${TC.pl}"/><circle cx="135.5" cy="74" r="1.8" fill="${TC.pl}"/><circle cx="136.5" cy="69" r="1.4" fill="${TC.pl}"/>
+  <path d="M85 30V96" class="taxis"/>
+  <g ${inner?`transform="translate(220 0) scale(-1 1)"`:""}><path d="M85 52A26 26 0 0 0 66.6 59.6" class="tarc"/><g class="tvib"><g transform="translate(84 78) rotate(-45)">${tBrushEnd}</g></g></g>
+  ${inner?tLbl(170,52,"45°","middle","var(--sfh)")+tLbl(196,20,"Cara interior","end")+tLbl(4,20,"Mejilla"):tLbl(50,52,"45°","middle","var(--sfh)")+tLbl(4,20,"Cara exterior")+tLbl(196,20,"Lengua","end")}
+  ${inner?tPtr(176,112,136,78)+tLbl(196,120,"Línea de la encía","end","dk")+tLbl(196,133,"Encía","end","dk"):tPtr(26,112,84,78)+tLbl(4,120,"Línea de la encía","start","dk")+tLbl(4,133,"Encía","start","dk")}`},
+ front:()=>`<rect x="0" y="0" width="200" height="140" fill="none"/>
+  <path d="M10 22Q100 2 190 22V44Q100 34 10 44Z" fill="${TC.g}" stroke="${TC.gs}"/>${tUpperRow(36,8,28,18)}
+  <path d="M10 140V98Q100 108 190 98V140Z" fill="${TC.g}" stroke="${TC.gs}"/>${tLowerRow(106,8,28,18)}
+  <g class="tvib2"><g transform="translate(40 37) rotate(-5)">${tBrushSide(110)}</g></g>
+  <path d="M40 14h26M40 14l4-3M40 14l4 3M66 14l-4-3M66 14l-4 3" class="tarr"/>${tLbl(100,134,"Movimientos cortos, de 2 en 2 dientes","middle","dk")}`,
+ inner:()=>`<path d="M0 140V100Q50 94 84 84Q88 80 90 78H112Q114 80 118 84Q150 94 200 100V140Z" fill="${TC.g}" stroke="${TC.gs}"/>
+  <path d="M91 82L98 132Q101 136 104 132L111 82Z" fill="${TC.r}" stroke="${TC.ts}"/>
+  <path d="M101 26Q96 28 93 48L89 82H113L109 48Q106 28 101 26Z" fill="${TC.t}" stroke="${TC.ts}" stroke-width="1.2"/>
+  <path d="M0 44Q44 40 66 58Q78 72 72 96Q48 100 0 102Z" fill="${TC.lip}" opacity=".9"/>${tLbl(8,80,"Labio","start","dk")}
+  <path d="M200 76Q160 70 146 88Q140 100 150 110Q176 116 200 114Z" fill="${TC.tg}" stroke="${TC.tgs}"/>${tLbl(196,98,"Lengua","end","dk")}
+  <g class="tvert"><g transform="translate(122 74) rotate(-90) scale(1 -1)">${tBrushSide(95)}</g></g>
+  <path d="M152 26v26M152 26l-3 4M152 26l3 4M152 52l-3-4M152 52l3-4" class="tarr"/>${tLbl(4,14,"Cepillo vertical,")}${tLbl(4,24,"de arriba abajo")}${tLbl(100,134,"Cara interior de los dientes de adelante","middle","dk")}`,
+ chew:()=>`<path d="M0 140V86Q100 80 200 86V140Z" fill="${TC.g}" stroke="${TC.gs}"/>
+  ${[22,74,126].map(x=>`<path d="M${x} 88V62Q${x+2} 52 ${x+12} 54Q${x+18} 60 ${x+26} 54Q${x+36} 52 ${x+40} 62Q${x+52} 52 ${x+52} 62V88Z" fill="${TC.t}" stroke="${TC.ts}" stroke-width="1.2"/>`).join("")}
+  <g class="tvib3"><g transform="translate(40 38)">${tBrushSide(120)}</g></g>
+  <path d="M40 24h40M40 24l4-3M40 24l4 3M80 24l-4-3M80 24l-4 3" class="tarr"/>${tLbl(100,12,"Adelante y atrás sobre las muelas","middle")}`,
+ tongue:()=>`<path d="M100 16C146 16 156 60 150 100C145 128 120 138 100 138C80 138 55 128 50 100C44 60 54 16 100 16Z" fill="${TC.tg}" stroke="${TC.tgs}" stroke-width="1.2"/>
+  <path d="M100 26V120" stroke="${TC.tgs}" stroke-width="1.4" opacity=".6"/>${Array.from({length:26},(_,i)=>`<circle cx="${70+((i*37)%60)}" cy="${30+((i*53)%80)}" r="1.1" fill="#fff" opacity=".35"/>`).join("")}
+  <g class="tscrape"><path d="M76 40Q100 28 124 40" stroke="${TC.b}" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M100 34V8" stroke="${TC.b}" stroke-width="5" stroke-linecap="round"/></g>
+  <path d="M168 40v50M168 90l-4-5M168 90l4-5" class="tarr"/>${tLbl(196,12,"Fondo","end")}${tLbl(196,134,"Punta","end")}`,
+ floss:()=>`<path d="M0 140V96Q30 90 50 96Q74 100 100 78Q126 100 150 96Q170 90 200 96V140Z" fill="${TC.g}" stroke="${TC.gs}"/>
+  <path d="M52 100V44Q54 26 74 24Q94 26 97 44V100Z" fill="${TC.t}" stroke="${TC.ts}" stroke-width="1.2"/>
+  <path d="M103 100V44Q106 26 126 24Q146 26 148 44V100Z" fill="${TC.t}" stroke="${TC.ts}" stroke-width="1.2"/>
+  <g class="tfloss"><path d="M30 2L101 34C99 60 99 80 104 90C110 94 117 90 119 82L176 2" stroke="#7dd3fc" stroke-width="2.2" fill="none" stroke-linecap="round"/></g>
+  ${tLbl(196,130,"Abraza el diente en «C»","end","dk")}${tPtr(160,120,110,92)}${tLbl(4,130,"Encía","start","dk")}`,
+ inter:()=>`<path d="M0 140V100Q40 94 70 98Q90 102 100 92Q110 102 130 98Q160 94 200 100V140Z" fill="${TC.g}" stroke="${TC.gs}"/>
+  <path d="M36 102V52Q38 30 64 30Q92 32 95 52L97 86Q96 98 92 102Z" fill="${TC.t}" stroke="${TC.ts}" stroke-width="1.2"/>
+  <path d="M164 102V52Q162 30 136 30Q108 32 105 52L103 86Q104 98 108 102Z" fill="${TC.t}" stroke="${TC.ts}" stroke-width="1.2"/>
+  <g class="tinter"><path d="M100 88H196" stroke="${TC.b}" stroke-width="5" stroke-linecap="round"/><path d="M56 88H104" stroke="#94a3b8" stroke-width="1.2"/>${Array.from({length:12},(_,i)=>`<path d="M${66+i*3.4} 82V94" stroke="${TC.br}" stroke-width="1.6" stroke-linecap="round"/>`).join("")}</g>
+  ${tLbl(100,14,"Cepillo interdental: recto, a la altura de la encía","middle")}`,
+ paste:()=>`<g transform="translate(18 76) scale(1 -1)">${tBrushSide(70)}</g><path d="M23 61q-1-9 8-10q9 0 9 6q2 5-4 6H25Z" fill="#e8f7ff" stroke="#7dd3fc" stroke-width="1.2"/><path d="M27 55q5-3 9 0" stroke="#7dd3fc" fill="none" stroke-width=".8"/>
+  <g transform="translate(112 76) scale(1 -1)">${tBrushSide(70)}</g><ellipse cx="122" cy="62" rx="4" ry="1.6" fill="#e8f7ff" stroke="#7dd3fc"/>
+  ${tLbl(48,110,"Guisante (≈0,25 g)","middle")}${tLbl(48,122,"Desde 3 años y adultos","middle")}${tLbl(146,110,"Grano de arroz","middle")}${tLbl(146,122,"Menores de 3 años","middle")}`,
+ spit:()=>`<path d="M30 70H170Q166 118 100 122Q34 118 30 70Z" fill="color-mix(in srgb,var(--text) 10%,var(--surface2))" stroke="var(--sfg)" stroke-width="1.5"/>
+  <circle cx="100" cy="112" r="4" fill="var(--sfg)"/><g class="tdrop">${[[96,0,4],[103,9,3],[92,16,2.6]].map(([x,dy,r])=>`<circle cx="${x}" cy="${30+dy}" r="${r}" fill="#e8f7ff" stroke="#7dd3fc" stroke-width=".8"/>`).join("")}</g>
+  <g transform="translate(144 10)"><path d="M0 0H26L22 44H4Z" fill="rgba(125,211,252,.25)" stroke="#7dd3fc" stroke-width="1.5"/><path d="M-4 -4L30 48M30 -4L-4 48" stroke="#ef4444" stroke-width="3.2" stroke-linecap="round"/></g>
+  ${tLbl(100,136,"Escupe la espuma · no te enjuagues con agua","middle")}`};
+function tScene(id,o,cls){return`<svg class="tsc ${cls||""}" viewBox="0 0 200 140" role="img" aria-label="${esc((TSTEP.find(s=>s[0]===id)||[0,0,id])[2]||id)}">${TSC[id](o)}</svg>`}
+/* arcadas vistas desde arriba (tu derecha a la derecha) */
+const TARCH=(()=>{const T=[],W=[8,7,8.5,9,9.5,13,13,12];
+  for(const up of [1,0])for(const sd of [1,-1]){const q=(up?"u":"l")+(sd>0?"d":"i");for(let i=0;i<8;i++){const a=.16+i*.215,cx=100,y0=up?18:182,rx=50,ry=54;
+    const x=cx+sd*rx*Math.sin(a),y=up?y0+ry*(1-Math.cos(a)):y0-ry*(1-Math.cos(a)),tx=sd*rx*Math.cos(a),ty=(up?1:-1)*ry*Math.sin(a),ang=Math.atan2(ty,tx)*180/Math.PI;
+    T.push({q,x,y,ang,w:W[i],d:i<5?7:11,nx:-ty,ny:tx,up})}}return T})();
+function tArch(q,surf){const on=t=>t.q===q;let s="";
+  for(const t of TARCH){s+=`<rect x="${(t.x-t.w/2).toFixed(1)}" y="${(t.y-t.d/2).toFixed(1)}" width="${t.w}" height="${t.d}" rx="${Math.min(t.w,t.d)/2.6}" transform="rotate(${t.ang.toFixed(1)} ${t.x.toFixed(1)} ${t.y.toFixed(1)})" class="tat ${on(t)?"on":""}"/>`}
+  if(q&&surf!=="mast"){const pts=TARCH.filter(on).map(t=>{let nx=t.nx,ny=t.ny;const L=Math.hypot(nx,ny);nx/=L;ny/=L;
+      const cy=t.up?60:140,dot=(t.x-100)*nx+(t.y-cy)*ny,sg=(dot>0?1:-1)*(surf==="ext"?1:-1),k=t.d/2+4;return`${(t.x+nx*k*sg).toFixed(1)},${(t.y+ny*k*sg).toFixed(1)}`});
+    s+=`<polyline points="${pts.join(" ")}" class="tsurf"/>`}
+  return`<svg class="tarch" viewBox="0 0 200 200" role="img" aria-label="Mapa de los dientes">${s}
+   <text x="100" y="86" class="ttl" text-anchor="middle">Arriba</text><text x="100" y="122" class="ttl" text-anchor="middle">Abajo</text>
+   <text x="196" y="104" class="ttl" text-anchor="end">Derecha</text><text x="4" y="104" class="ttl">Izquierda</text></svg>`}
+/* técnica paso a paso: [escena, opciones, título, texto] */
+const TSTEP=[
+ ["paste",null,"Pasta con flúor, poca cantidad","Pon pasta con flúor del tamaño de un guisante (en menores de 3 años, solo una capa del tamaño de un grano de arroz). Más pasta no limpia más."],
+ ["cross",null,"Cerdas a 45° hacia la encía","Apoya el cepillo con las cerdas inclinadas unos 45° hacia la encía: la mitad sobre el diente y la mitad sobre el borde de la encía. Ahí, en la «línea de la encía», es donde más placa se acumula y donde empiezan la gingivitis y muchas caries."],
+ ["front",null,"Movimientos cortos y suaves","Haz movimientos cortos de vaivén (o pequeños círculos) sin fuerza, unas 10 veces en cada zona de 2–3 dientes. Al terminar cada zona, gira el cepillo hacia el borde del diente para barrer la placa. Presiona tan poco como al escribir con un lápiz."],
+ ["cross",{inner:1},"También por dentro","Repite lo mismo en la cara interior de todos los dientes (la que mira a la lengua y al paladar), con las cerdas otra vez a 45° hacia la encía. Es la zona que más se olvida."],
+ ["inner",null,"Dientes de adelante por dentro","Para la cara interior de los dientes de adelante, pon el cepillo en vertical y usa la punta con varios movimientos de arriba abajo."],
+ ["chew",null,"Caras de masticar","Cepilla las superficies con las que masticas con movimientos de adelante hacia atrás, arriba y abajo."],
+ ["tongue",null,"La lengua","Pasa el cepillo o un limpiador lingual desde el fondo hacia la punta, varias veces y sin apretar. Reduce las bacterias que causan mal aliento."],
+ ["spit",null,"Escupe, no te enjuagues","Escupe la espuma, pero no te enjuagues con agua ni con enjuague bucal justo después: así el flúor sigue protegiendo el esmalte durante más tiempo."]];
+const TFLOSS=[
+ ["floss","Hilo dental",["Corta unos 40 cm y enróllalo en los dedos medios; deja 3–5 cm tensos entre los pulgares e índices.","Deslízalo entre dos dientes con un suave movimiento de zigzag, sin golpear la encía.","Abraza un diente en forma de «C» y frota de arriba abajo, bajando un poco por debajo de la encía.","Repite con el diente vecino y usa un tramo limpio de hilo en cada espacio. No olvides la parte de atrás de la última muela."]],
+ ["inter","Cepillos interdentales",["Son más fáciles que el hilo y limpian mejor donde hay espacio entre los dientes. El dentista te puede decir tu tamaño: debe entrar justo, sin forzar.","Entra recto, a la altura de la encía, y haz 2–3 movimientos de dentro hacia afuera.","Si no entra, no lo fuerces: en ese espacio usa hilo dental."]]];
+/* tabla de pasta según edad (guía británica Delivering Better Oral Health, 2021) */
+const TPASTE=[["Menores de 3 años","Capa fina (grano de arroz)","1.000 ppm o más"],["3 a 6 años","Tamaño guisante","Más de 1.000 ppm"],["7 años y adultos","Tamaño guisante","1.350–1.500 ppm"]];
+const THAB=[
+ ["🌙","Dos veces al día, sobre todo antes de dormir",3,"Cepíllate 2 minutos, 2 veces al día. El de la noche es el más importante: mientras duermes produces mucha menos saliva, que es la que neutraliza los ácidos y repara el esmalte."],
+ ["🧪","Pasta con flúor",3,"El flúor es lo que más protege contra las caries: las revisiones Cochrane muestran que las pastas con 1.000 ppm o más reducen las caries de forma clara. Mira los «ppm» en el envase."],
+ ["🧵","Limpia entre los dientes una vez al día",2,"El cepillo no llega entre los dientes. Usar hilo o cepillos interdentales además del cepillado reduce la gingivitis (Cochrane 2019); los cepillos interdentales parecen los más eficaces donde caben."],
+ ["🔋","El cepillo eléctrico ayuda",2,"Los cepillos eléctricos de cabezal oscilante-rotatorio quitan algo más de placa que los manuales: un 11 % menos de placa y un 6 % menos de gingivitis al cabo de 1–3 meses, y más a largo plazo (Cochrane 2014). Un cepillo manual bien usado también funciona."],
+ ["🪥","Cerdas suaves y cambio cada 3 meses",1,"Usa cerdas suaves o medias. Cambia el cepillo (o el cabezal) cada 3 meses, o antes si las cerdas se abren: gastadas limpian peor."],
+ ["🍬","Cuántas veces comes azúcar importa más que cuánto",3,"Cada vez que comes o bebes algo con azúcar, las bacterias producen ácido durante unos 20–30 minutos. Picar dulces o tomar bebidas azucaradas a sorbos todo el día es lo peor; mejor el dulce con las comidas y agua entre horas."],
+ ["🥤","Cuidado con las bebidas ácidas",2,"Refrescos (también los «sin azúcar»), bebidas energéticas, jugos y vinagre desgastan el esmalte (erosión). Tómalos con las comidas, sin mantenerlos en la boca, y luego bebe agua. Si acabas de tomar algo ácido, cepíllate con suavidad; algunos dentistas aconsejan esperar unos 30 minutos, aunque la evidencia sobre esto no es concluyente."],
+ ["🍃","Chicle sin azúcar después de comer",2,"Masticar chicle sin azúcar (mejor con xilitol) unos 20 minutos después de comer aumenta la saliva, que neutraliza los ácidos. Ayuda, pero no sustituye al cepillado."],
+ ["🦷","Revisión y limpieza con el dentista",2,"El sarro (placa endurecida) no se quita con el cepillo: hace falta una limpieza profesional. Lo habitual es una revisión cada 6–12 meses; la guía NICE recomienda un intervalo de 3 a 24 meses según tu riesgo."],
+ ["🚭","No fumar",3,"El tabaco multiplica el riesgo de enfermedad de las encías (periodontitis) y pérdida de dientes, mancha el esmalte, causa mal aliento y aumenta el riesgo de cáncer oral."],
+ ["💧","Enjuague bucal: complemento, no sustituto",1,"Si usas enjuague con flúor, hazlo en otro momento del día (por ejemplo, después de comer), no justo después de cepillarte, para no arrastrar el flúor de la pasta."]];
+const TMYTH=[
+ ["«Cepillar fuerte limpia mejor»","Falso. La placa es blanda y sale con poca presión. Frotar fuerte con movimientos largos desgasta el esmalte cerca de la encía y hace que la encía se retraiga (y luego hay sensibilidad). Agarra el cepillo como un lápiz; algunos eléctricos avisan si aprietas demasiado."],
+ ["«Si me sangran las encías, mejor no cepillar ahí»","Al revés. El sangrado suele ser gingivitis causada por placa acumulada justo en esa zona. Sigue limpiando con suavidad (cepillo e hilo): suele mejorar en 1–2 semanas. Si no mejora, ve al dentista."],
+ ["«La pasta de carbón blanquea sin dañar»","No hay pruebas de que blanquee ni de que sea segura (revisión del British Dental Journal, 2019). Es abrasiva y muchas no llevan flúor. El blanqueamiento real se hace con peróxido, supervisado por un dentista."],
+ ["«Limón, vinagre o bicarbonato puro para blanquear»","Peligroso. El limón y el vinagre son ácidos y disuelven el esmalte, que no se regenera. Frotar bicarbonato puro a diario también puede desgastar. Las pastas «blanqueadoras» solo quitan manchas superficiales."],
+ ["«El enjuague bucal sustituye al cepillo o al hilo»","No. El enjuague no quita la placa pegada al diente; como mucho es un complemento."],
+ ["«El oil pulling (enjuagar con aceite) limpia los dientes»","La evidencia es muy débil y no reemplaza ni al cepillado con flúor ni a la limpieza entre los dientes."],
+ ["«Los dientes de leche no importan porque se caen»","Sí importan: las caries en los dientes de leche causan dolor e infecciones y pueden afectar a los dientes definitivos que vienen debajo."]];
+const TERR=["Cepillarse menos de 2 minutos (la mayoría de la gente se queda en menos de 1).","Olvidar la cara interior de los dientes y la línea de la encía.","Movimientos largos y horizontales con fuerza.","Empezar siempre por el mismo lado y llegar cansado al otro (sigue siempre el mismo recorrido).","Enjuagarse con agua justo después de cepillarse.","Guardar el cepillo húmedo y tapado: mejor que se seque al aire."];
+/* cepillado guiado: 4 zonas × 3 caras × 10 s + lengua */
+const TQ=[["ud","Arriba a la derecha"],["ui","Arriba a la izquierda"],["li","Abajo a la izquierda"],["ld","Abajo a la derecha"]];
+const TSF=[["ext","Cara exterior (hacia la mejilla)","cross",null,"Cerdas a 45° hacia la encía, movimientos cortos y suaves."],["int","Cara interior (hacia la lengua o el paladar)","cross",{inner:1},"Cerdas a 45° hacia la encía; en los dientes de adelante, cepillo vertical."],["mast","Cara de masticar","chew",null,"Adelante y atrás sobre las muelas."]];
+const TPLAN=[...TQ.flatMap(q=>TSF.map(f=>({q:q[0],qn:q[1],f:f[0],fn:f[1],sc:f[2],so:f[3],tip:f[4],sec:10}))),{q:"",qn:"Lengua",f:"tg",fn:"Del fondo hacia la punta",sc:"tongue",tip:"Varias pasadas suaves.",sec:10}];
+let TBP=null;
+const tbLog=()=>DB.saltb||(DB.saltb=[]);
+function tbStreak(){const L=new Set(tbLog());let n=0,d=new Date();if(!L.has(day(d)))d=new Date(Date.now()-864e5);while(L.has(day(d))){n++;d=new Date(d-864e5)}return n}
+const tbToday=()=>tbLog().filter(x=>x===day()).length;
+V.salt=()=>{const st=tbStreak(),td=tbToday();
+  return`<div class="slv">`+sHead("Dientes y boca","🦷")+`<div class="slinfo" style="--cc:#38bdf8"><p><b>La forma correcta de limpiar los dientes</b> según los dentistas: técnica de Bass modificada, pasta con flúor, limpiar entre los dientes y la lengua. Lo más importante es la <b>línea de la encía</b>, donde se acumula la placa.</p></div>
+  <div class="tbhero"><div class="tbhs"><b>${td>=2?"✓✓":td?"✓":"–"}</b><small>hoy</small></div><div class="tbhs"><b>${st}</b><small>${st===1?"día seguido":"días seguidos"}</small></div>
+   <button class="btn" style="--lv:#38bdf8" data-a="saltgo">▶ Cepillado guiado (2 min)</button></div>
+  <div class="sec">La técnica paso a paso</div>`+TSTEP.map(([sc,o,t,d],i)=>`<div class="tbstep col"><div class="tbsc">${tScene(sc,o)}</div><div class="tbst"><b><i>${i+1}</i>${t}</b><p>${d}</p></div></div>`).join("")+
+  `<div class="sec">Pasta: cuánta y con cuánto flúor</div><div class="tbtbl"><div class="tbr h"><span>Edad</span><span>Cantidad</span><span>Flúor</span></div>${TPASTE.map(r=>`<div class="tbr"><span>${r[0]}</span><span>${r[1]}</span><span>${r[2]}</span></div>`).join("")}</div>
+  <p class="muted slhint">Hasta los 7 años, un adulto debería ayudar o supervisar el cepillado. Fuente: guía británica <i>Delivering Better Oral Health</i> (2021).</p>
+  <div class="sec">Limpiar entre los dientes (1 vez al día)</div>`+TFLOSS.map(([sc,t,st])=>`<div class="tbstep col"><div class="tbsc">${tScene(sc)}</div><div class="tbst"><b>${t}</b><ol class="slsteps sm">${st.map(s=>`<li>${s}</li>`).join("")}</ol></div></div>`).join("")+
+  `<div class="slerr"><b>⚠️ Errores comunes</b><ul>${TERR.map(s=>`<li>${s}</li>`).join("")}</ul></div>
+  <div class="sec">Hábitos que protegen tus dientes</div>`+THAB.map(([ic,t,ev,d])=>`<details class="sldet"><summary><span class="slbi sm">${ic}</span><span><b>${t}</b><small>${sEvTag(ev)}</small></span></summary><p>${esc(d)}</p></details>`).join("")+
+  `<div class="sec">Mitos</div>`+TMYTH.map(([t,d])=>`<details class="sldet myth"><summary><span class="slbi sm">${/Peligroso/.test(d)?"⛔":"❌"}</span><span><b>${esc(t)}</b></span></summary><p>${esc(d)}</p></details>`).join("")+
+  `<p class="sldisc">ℹ️ Información educativa basada en guías de salud bucal y revisiones científicas. No reemplaza la revisión con tu dentista; si tienes dolor, sangrado que no mejora o sensibilidad, consulta.</p></div>`};
+V.saltp=()=>{const P=TBP;if(!P)return V.salt();
+  if(P.end)return`<div class="slv">`+sHead("Cepillado guiado","🦷")+`<div class="slend"><div class="big">😁</div><h2>¡Dientes limpios!</h2>
+   <div class="tbsc solo">${tScene("spit")}</div><p class="muted">Escupe la espuma y <b>no te enjuagues</b> con agua. ${tbStreak()===1?"Es tu primer día de la racha.":`Llevas <b>${tbStreak()}</b> días seguidos.`}</p>
+   <button class="btn full" style="--lv:#38bdf8" data-a="saltgo">Repetir</button><button class="btn ghost full" style="margin-top:8px" data-a="back">Volver</button></div></div>`;
+  const s=TPLAN[P.i];
+  return`<div class="slv slpl">`+sHead("Cepillado guiado","🦷")+`<div class="slprog"><i style="width:${P.i/TPLAN.length*100}%"></i></div>
+  <div class="tbpl"><div class="tbmap">${tArch(s.q,s.f)}</div><div class="tbsc">${tScene(s.sc,s.so)}</div></div>
+  <h3 class="slpn">${s.qn}</h3><div class="slside">${s.fn}</div><p class="muted slnext">${s.tip}</p>
+  <div class="slclock sm"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="bgc"/><circle id="slring" cx="60" cy="60" r="52" class="fgc" style="stroke-dasharray:326.7;stroke-dashoffset:${326.7*(1-P.left/s.sec)}"/></svg><b id="slsec">${P.left}</b></div>
+  <div class="slctl"><button class="btn ghost" data-a="saltprev" aria-label="Anterior">⏮</button><button class="btn" style="--lv:#38bdf8" data-a="saltpause" id="slpb">${P.pause?"▶ Seguir":"⏸ Pausa"}</button><button class="btn ghost" data-a="saltnext" aria-label="Siguiente">⏭</button></div></div>`};
+function tbStop(){if(TBP&&TBP.iv){clearInterval(TBP.iv);TBP.iv=0}try{TBP&&TBP.wl&&TBP.wl.release()}catch(e){}if(TBP)TBP.wl=null}
+function tbStep(d){const P=TBP;P.i=Math.max(0,P.i+d);
+  if(P.i>=TPLAN.length){P.end=1;tbStop();const L=tbLog();L.push(day());if(L.length>800)DB.saltb=L.slice(-800);save();SND.play("win");render(true);return}
+  P.left=TPLAN[P.i].sec;SND.play("ok");render(true)}
+function tbTick(){const P=TBP;if(!P||P.pause||P.end)return;P.left--;if(P.left<=0){tbStep(1);return}if(P.left<=2)SND.play("tick");
+  const s=$("#slsec"),r=$("#slring");if(s)s.textContent=P.left;if(r)r.style.strokeDashoffset=326.7*(1-P.left/TPLAN[P.i].sec)}
+NAVH.push(v=>{if(v.v!=="saltp")tbStop()});
+AFTER.saltp=()=>{const P=TBP;if(!P||P.end)return;if(!P.iv)P.iv=setInterval(tbTick,1000);
+  if(!P.wl&&navigator.wakeLock)navigator.wakeLock.request("screen").then(w=>{if(TBP)TBP.wl=w}).catch(()=>{})};
+Object.assign(PARENT,{salt:"sal",saltp:"salt"});
+Object.assign(A,{
+  salteeth(){go({v:"salt"})},
+  saltgo(){tbStop();TBP={i:0,left:TPLAN[0].sec,pause:0};SND.play("ok");if(curV().v==="saltp")render(true);else go({v:"saltp"})},
+  saltpause(){if(!TBP)return;TBP.pause=!TBP.pause;const b=$("#slpb");if(b)b.textContent=TBP.pause?"▶ Seguir":"⏸ Pausa"},
+  saltnext(){if(TBP&&!TBP.end)tbStep(1)},saltprev(){if(TBP&&!TBP.end)tbStep(-1)}});
+/* tarjeta en el inicio de Salud (después de Rostro) */
+V.sal=(f=>function(){const h=f.apply(this,arguments),k='<button class="slbig" data-a="salfood"';
+  const c=`<button class="slbig" data-a="salteeth" style="--cc:#38bdf8"><span class="slbi">🦷</span><span><b>Dientes y boca</b><small>La forma correcta de cepillarse (con dibujos animados), hilo dental, lengua, cepillado guiado de 2 minutos y mitos.</small></span><em class="chev"></em></button>`;
+  const i=h.indexOf(k);return i>=0?h.slice(0,i)+c+h.slice(i):h+c})(V.sal);
 /* ==/SALUD== */
+/* ==ANDROID== */
+/* ============ Android Studio: guía ilustrada ============ */
+/* ---- Dibujos de la interfaz (maquetas simplificadas del IDE, tema oscuro) ---- */
+const AK={bg:"#1e1f22",pn:"#2b2d30",ln:"#393b40",tx:"#dfe1e5",mu:"#868a91",kw:"#cf8e6d",st:"#6aab73",fn:"#56a8f5",nu:"#2aacb8",an:"#b3ae60",cm:"#7a7e85",ty:"#c77dbb",sel:"#2e436e",gr:"#5fb865",ac:"#3574f0",co:"#f59e0b",xm:"#d5b778"};
+const AKW=new Set("fun val var if else when for while in return class object data sealed interface import package private public override true false null is as this super by companion try catch throw".split(" "));
+const aE=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+/* colorea una línea de Kotlin/XML para la maqueta */
+function aTok(l){if(/^\s*\/\//.test(l))return`<tspan fill="${AK.cm}">${aE(l)}</tspan>`;
+  if(/^\s*</.test(l))return aE(l).replace(/(&lt;\/?)([\w.:-]+)/g,`$1<tspan fill="${AK.xm}">$2</tspan>`).replace(/([\w:]+)=(".*?")/g,`<tspan fill="#bababa">$1</tspan>=<tspan fill="${AK.st}">$2</tspan>`);
+  let o="",m,re=/(".*?")|(@\w+)|(\b\d+\b)|([A-Za-z_]\w*)(\s*\()?|([^"@A-Za-z_\d]+)/g;
+  while((m=re.exec(l))){if(m[1])o+=`<tspan fill="${AK.st}">${aE(m[1])}</tspan>`;else if(m[2])o+=`<tspan fill="${AK.an}">${m[2]}</tspan>`;else if(m[3])o+=`<tspan fill="${AK.nu}">${m[3]}</tspan>`;
+    else if(m[4]){const w=m[4];o+=AKW.has(w)?`<tspan fill="${AK.kw}">${w}</tspan>${aE(m[5]||"")}`:m[5]?`<tspan fill="${/^[A-Z]/.test(w)?AK.tx:AK.fn}">${w}</tspan>${aE(m[5])}`:/^[A-Z]/.test(w)?`<tspan fill="${AK.tx}">${w}</tspan>`:`<tspan fill="#bcbec4">${w}</tspan>`}
+    else o+=aE(m[6]||"")}return o}
+const aT=(x,y,t,o)=>`<text x="${x}" y="${y}" font-size="${(o&&o.s)||6}" fill="${(o&&o.c)||AK.tx}"${o&&o.a?` text-anchor="${o.a}"`:""}${o&&o.b?` font-weight="700"`:""}${o&&o.m?` class="amono"`:""}>${o&&o.raw?t:aE(t)}</text>`;
+const aR=(x,y,w,h,f,o)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${(o&&o.r)||0}" fill="${f||"none"}"${o&&o.s?` stroke="${o.s}" stroke-width="${o.sw||.8}"`:""}${o&&o.d?` stroke-dasharray="${o.d}"`:""}/>`;
+const aCo=(n,x,y)=>`<g class="aco"><circle cx="${x}" cy="${y}" r="5.4" fill="${AK.co}" stroke="#1e1f22" stroke-width="1"/><text x="${x}" y="${y+2.2}" font-size="6.4" font-weight="800" text-anchor="middle" fill="#1b1306">${n}</text></g>`;
+const aHi=(x,y,w,h)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="2.5" class="ahi"/>`;
+const aRun=(x,y)=>`<path d="M${x-2.6} ${y-3.4}L${x+3.2} ${y}L${x-2.6} ${y+3.4}Z" fill="${AK.gr}"/>`;
+const aBug=(x,y)=>`<g fill="none" stroke="${AK.gr}" stroke-width=".9"><ellipse cx="${x}" cy="${y+.6}" rx="2.2" ry="2.8"/><path d="M${x-3.6} ${y-1}h1.4M${x+2.2} ${y-1}h1.4M${x-3.6} ${y+1.6}h1.4M${x+2.2} ${y+1.6}h1.4M${x-1.2} ${y-2.6}l-1-1.2M${x+1.2} ${y-2.6}l1-1.2"/></g>`;
+const aFold=(x,y,c)=>`<path d="M${x} ${y-2.6}h2.4l1 1h3.6v4.4h-7z" fill="${c||"#87939a"}"/>`;
+const aFile=(x,y,c)=>`<path d="M${x} ${y-3}h3.6l1.6 1.6v4.6h-5.2z" fill="${c||"#6aa2e6"}"/>`;
+const aWin=(w,h,inner,title)=>`<svg class="asc" viewBox="0 0 ${w} ${h}" role="img" aria-label="${aE(title||"Android Studio")}">${aR(.5,.5,w-1,h-1,AK.bg,{r:6,s:AK.ln})}${inner}</svg>`;
+/* ventana principal del IDE */
+function aIde(o){o=o||{};const W=360,H=225,bt=o.bottom?150:213,ex=o.tree===false?12:96,ew=(o.prev?248:348)-ex;let s="";
+  s+=aR(.5,.5,W-1,16,AK.pn,{r:6})+aR(.5,10,W-1,7,AK.pn);
+  s+=`<path d="M6 6h6M6 8.5h6M6 11h6" stroke="${AK.tx}" stroke-width=".9"/>`+aR(17,4,12,9,"#3d8a5a",{r:2})+aT(23,10.4,"MA",{s:5,a:"middle",b:1})+aT(32,10.6,"MiPrimeraApp ▾",{s:6,b:1})+aT(80,10.6,"⎇ main ▾",{s:5.6,c:AK.mu});
+  s+=aR(196,3.5,74,10,AK.bg,{r:2.5,s:AK.ln})+`<rect x="200" y="5.5" width="3.6" height="6" rx=".8" fill="none" stroke="${AK.tx}" stroke-width=".7"/>`+aT(207,10.4,"Pixel 8 API 35 ▾",{s:5.6});
+  s+=aT(276,10.4,"app ▾",{s:5.6})+aRun(298,8.5)+aBug(310,8.5)+aT(320,10.8,"⚡",{s:6.4,c:AK.mu})+`<circle cx="336" cy="8" r="2.4" fill="none" stroke="${AK.mu}" stroke-width=".8"/><path d="M337.8 9.8l2 2" stroke="${AK.mu}" stroke-width=".8"/><circle cx="350" cy="8.5" r="2.6" fill="none" stroke="${AK.mu}" stroke-width="1.2" stroke-dasharray="1.4 1"/>`;
+  s+=aR(0,17,12,bt-17+(o.bottom?63:0),AK.pn)+[25,37,49,61].map((y,i)=>i===0?aFold(3,y,"#a6b0b8"):`<rect x="3.5" y="${y-3}" width="5" height="5" rx="1" fill="none" stroke="${AK.mu}" stroke-width=".7"/>`).join("");
+  s+=[176,188,200].map(y=>`<rect x="3.5" y="${y-3}" width="5" height="5" rx="1" fill="none" stroke="${AK.mu}" stroke-width=".7"/>`).join("");
+  s+=aR(348,17,12,196,AK.pn)+[25,37,49,61].map(y=>`<rect x="350.5" y="${y-3}" width="5" height="5" rx="1" fill="none" stroke="${AK.mu}" stroke-width=".7"/>`).join("");
+  if(o.tree!==false){s+=`<clipPath id="aclp"><rect x="12" y="17" width="83" height="${bt-17}"/></clipPath>`+aR(12,17,84,bt-17,AK.pn)+`<line x1="96" y1="17" x2="96" y2="${bt}" stroke="${AK.ln}"/>`+aT(16,24.5,"Android ▾",{s:5.8,b:1});
+    s+=`<g clip-path="url(#aclp)">`;(o.tree||AND_TREE).forEach(([d,ic,n,sel],i)=>{const y=33+i*7.6;if(y>bt-4)return;if(sel)s+=aR(12,y-5,84,7.2,AK.sel);s+=(ic==="d"?aFold(16+d*6,y):aFile(16+d*6,y,ic==="x"?"#e7a85a":ic==="g"?"#86b06a":ic==="i"?"#c38fd8":"#6aa2e6"))+aT(24+d*6,y+1.8,n,{s:5.4})});s+=`</g>`}
+  s+=aR(ex,17,ew,10,AK.pn)+aR(ex,17,(o.tab||"MainActivity.kt").length*3+14,10,AK.bg)+aFile(ex+4,22.5,"#a97bff")+aT(ex+11,24.4,o.tab||"MainActivity.kt",{s:5.4})+`<line x1="${ex}" y1="27" x2="${ex+ew}" y2="27" stroke="${AK.ln}"/>`;
+  const code=(o.code||AND_CODE.main).split("\n");code.forEach((l,i)=>{const y=35+i*7.4;if(y>bt-3)return;
+    if(o.cur===i+1)s+=aR(ex,y-5.2,ew,7,"#26282e");if(o.bp===i+1)s+=`<circle cx="${ex+4.4}" cy="${y-1.8}" r="2.4" fill="#db5c5c"/>`;
+    s+=aT(ex+(o.bp===i+1?9:4),y,String(i+1),{s:4.6,c:"#4b5059",m:1})+`<text x="${ex+16}" y="${y}" font-size="5.3" fill="#bcbec4" class="amono" xml:space="preserve">${aTok(l)}</text>`});
+  if(o.prev){s+=aR(248,17,100,bt-17,"#232427")+`<line x1="248" y1="17" x2="248" y2="${bt}" stroke="${AK.ln}"/>`+aT(252,24.4,"Preview",{s:5.4,c:AK.mu})+aT(344,24.4,"Code  Split  Design",{s:4.6,c:AK.mu,a:"end"})+o.prev}
+  if(o.bottom){s+=aR(12,bt,336,63,AK.pn)+`<line x1="12" y1="${bt}" x2="348" y2="${bt}" stroke="${AK.ln}"/>`+aT(16,bt+7.4,o.bottom.t||"Logcat",{s:5.8,b:1})+(o.bottom.f?aR(60,bt+2.6,130,7,AK.bg,{r:2,s:AK.ln})+aT(63,bt+7.6,o.bottom.f,{s:5,c:AK.mu,m:1}):"");
+    (o.bottom.l||[]).forEach(([t,c],i)=>{const y=bt+17+i*7;if(y<213)s+=aT(16,y,t,{s:5,c:c||"#bcbec4",m:1})})}
+  s+=aR(.5,213,W-1,11.5,AK.pn,{r:6})+aR(.5,213,W-1,5,AK.pn)+aT(16,220.6,o.status||"MiPrimeraApp > app > src > main > kotlin > MainActivity.kt",{s:5,c:AK.mu})+aT(344,220.6,o.pos||"12:5  LF  UTF-8",{s:5,c:AK.mu,a:"end"});
+  s+=(o.hi||[]).map(r=>aHi(...r)).join("")+(o.co||[]).map(c=>aCo(...c)).join("");
+  return aWin(W,H,s,o.title||"Ventana de Android Studio")}
+const AND_TREE=[[0,"d","app"],[1,"d","manifests"],[2,"x","AndroidManifest.xml"],[1,"d","kotlin+java"],[2,"d","com.tunombre.app"],[3,"k","MainActivity",1],[3,"d","ui.theme"],[1,"d","res"],[2,"d","drawable"],[2,"d","mipmap"],[2,"d","values"],[0,"d","Gradle Scripts"],[1,"g","build.gradle.kts (Project)"],[1,"g","build.gradle.kts (:app)"],[1,"g","libs.versions.toml"]];
+const AND_CODE={main:`package com.tunombre.miprimeraapp
+
+class MainActivity : ComponentActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContent {
+            MiPrimeraAppTheme {
+                Saludo("Android")
+            }
+        }
+    }
+}
+
+@Composable
+fun Saludo(nombre: String) {
+    Text("¡Hola, $nombre!")
+}`,
+count:`@Composable
+fun Contador() {
+    var veces by remember { mutableStateOf(0) }
+    Column(
+        modifier = Modifier.padding(24.dp),
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {
+        Text("Has pulsado $veces veces")
+        Button(onClick = { veces++ }) {
+            Text("Pulsar")
+        }
+    }
+}
+
+@Preview(showBackground = true)
+@Composable
+fun ContadorPreview() {
+    Contador()
+}`,
+dbg:`fun calcularMedia(notas: List<Int>): Double {
+    var suma = 0
+    for (n in notas) {
+        suma += n
+    }
+    val media = suma / notas.size
+    return media.toDouble()
+}`};
+/* teléfono (para vistas previas y emulador) */
+const aPhone=(x,y,w,h,inner,o)=>`<g transform="translate(${x} ${y})"><rect x="0" y="0" width="${w}" height="${h}" rx="${w*.14}" fill="#0d0e10" stroke="#5a5e66" stroke-width="1.2"/><rect x="${w*.06}" y="${w*.06}" width="${w*.88}" height="${h-w*.12}" rx="${w*.09}" fill="${(o&&o.bg)||"#fbf8ff"}"/><circle cx="${w/2}" cy="${w*.13}" r="${w*.025}" fill="#0d0e10"/>${inner}</g>`;
+const ASC={
+ flow:()=>{const B=[["💡","Idea","Qué quieres hacer"],["✍️","Código","Kotlin + Compose"],["⚙️","Gradle","compila y empaqueta"],["📦","APK / AAB","el archivo de la app"],["📱","Teléfono","o Google Play"]];
+  return`<svg class="asc light" viewBox="0 0 360 100" role="img" aria-label="Cómo se crea una app">${B.map(([e,t,d],i)=>{const x=6+i*72;return aR(x,22,60,58,"var(--asf)",{r:10,s:"var(--asl)"})+`<text x="${x+30}" y="44" font-size="15" text-anchor="middle">${e}</text>`+`<text x="${x+30}" y="60" font-size="7.4" font-weight="700" text-anchor="middle" fill="var(--text)">${t}</text><text x="${x+30}" y="70" font-size="5.6" text-anchor="middle" fill="var(--muted)">${d}</text>`+(i<4?`<path d="M${x+62} 51h7M${x+66} 48l3 3-3 3" stroke="var(--accent)" stroke-width="1.4" fill="none"/>`:"")}).join("")}<text x="180" y="12" font-size="7" text-anchor="middle" fill="var(--muted)">Todo esto ocurre dentro de Android Studio</text></svg>`},
+ welcome:()=>aWin(360,200,aR(0,0,92,200,AK.pn,{r:6})+aR(70,0,22,200,AK.pn)+aR(4,30,84,11,AK.sel,{r:3})+
+   [["Projects",37.6],["Customize",52],["Plugins",64],["Learn",76]].map(([t,y])=>aT(10,y,t,{s:6})).join("")+aR(6,8,14,14,"#3ddc84",{r:4})+aT(13,18.4,"A",{s:8,a:"middle",b:1,c:"#103a22"})+aT(24,14,"Android Studio",{s:6.2,b:1})+aT(24,21,"Versión reciente",{s:5,c:AK.mu})+
+   aT(226,64,"Welcome to Android Studio",{s:10,a:"middle",b:1})+aT(226,76,"Create a new project to start from scratch.",{s:5.8,a:"middle",c:AK.mu})+aT(226,84,"Open existing project from disk or version control.",{s:5.8,a:"middle",c:AK.mu})+
+   [["+","New Project",150],["📂","Open",226],["⎇","Clone Repository",302]].map(([i,t,x],k)=>aR(x-30,100,60,34,k?AK.pn:AK.ac,{r:6})+aT(x,116,i,{s:10,a:"middle"})+aT(x,128,t,{s:5.6,a:"middle"})).join("")+aHi(118,98,64,38)+aCo(1,118,98)+aT(226,170,"No hay proyectos recientes todavía",{s:5.4,a:"middle",c:AK.mu}),"Pantalla de bienvenida"),
+ wizard:()=>{const T=[["No Activity",0],["Empty Activity",1],["Basic Views Activity",0],["Bottom Navigation Views Activity",0],["Empty Views Activity",0],["Navigation Drawer Views Activity",0],["Responsive Views Activity",0],["Game Activity (C++)",0]];
+  return aWin(360,210,aT(10,14,"New Project",{s:7,b:1})+aR(0,20,82,166,AK.pn)+aT(6,30,"Templates",{s:5,c:AK.mu})+[["Phone and Tablet",1],["Wear OS"],["Television"],["Automotive"]].map(([t,s],i)=>(s?aR(2,35+i*11,78,10,AK.sel,{r:2}):"")+aT(7,42+i*11,t,{s:5.8})).join("")+
+   T.map(([t,s],i)=>{const c=i%4,r=i/4|0,x=90+c*66,y=26+r*76;return aR(x,y,60,70,s?"#28324a":AK.pn,{r:5,s:s?AK.ac:AK.ln,sw:s?1.4:.8})+aPhone(x+18,y+6,24,42,i===0?"":`<rect x="3" y="7" width="18" height="${i===1?3:5}" rx="1" fill="#d7d0e6"/>`+(i===1?aT(12,24,"Hello",{s:4,a:"middle",c:"#333"}):`<rect x="3" y="15" width="18" height="12" rx="1" fill="#ece6f5"/>`)+(i===3?`<rect x="2.5" y="34" width="19" height="4" fill="#d7d0e6"/>`:""),{bg:"#fff"})+aT(x+30,y+58,t.length>18?t.slice(0,t.lastIndexOf(" ",18)):t,{s:4.8,a:"middle"})+(t.length>18?aT(x+30,y+64,t.slice(t.lastIndexOf(" ",18)+1),{s:4.8,a:"middle"}):"")}).join("")+
+   aR(0,186,360,24,AK.pn)+[["Cancel",226],["Previous",262],["Next",300],["Finish",336]].map(([t,x])=>aR(x-16,191,32,12,t==="Next"?AK.ac:AK.bg,{r:3,s:AK.ln})+aT(x,199.4,t,{s:5.4,a:"middle"})).join("")+aCo(1,76,41)+aCo(2,152,26)+aCo(3,300,191),"Asistente: elegir plantilla")},
+ config:()=>{const F=[["Name","MiPrimeraApp"],["Package name","com.tunombre.miprimeraapp"],["Save location","C:\\Users\\tu\\AndroidStudioProjects\\MiPrimeraApp  📁"],["Minimum SDK","API 24 (\"Nougat\"; Android 7.0)  ▾"],["Build configuration language","Kotlin DSL (build.gradle.kts) [Recommended]  ▾"]];
+  return aWin(360,200,aT(10,14,"New Project · Empty Activity",{s:7,b:1})+aPhone(18,30,40,72,`<rect x="5" y="12" width="30" height="5" rx="1" fill="#d7d0e6"/>`+aT(20,40,"Hello",{s:5,a:"middle",c:"#333"}),{bg:"#fff"})+aT(38,114,"Empty Activity",{s:5.6,a:"middle"})+aT(38,122,"(Jetpack Compose)",{s:5,a:"middle",c:AK.mu})+
+   F.map(([l,v],i)=>{const y=34+i*24;return aT(84,y,l,{s:5.8,c:AK.mu})+aR(84,y+3,266,11,AK.pn,{r:2.5,s:AK.ln})+aT(88,y+10.4,v,{s:5.8})+aCo(i+1,352,y+8.5)}).join("")+
+   aT(84,160,"ⓘ Your app will run on most Android devices.",{s:5.4,c:AK.mu})+aR(0,176,360,24,AK.pn)+[["Cancel",226],["Previous",262],["Next",300],["Finish",336]].map(([t,x])=>aR(x-16,181,32,12,t==="Finish"?AK.ac:AK.bg,{r:3,s:AK.ln})+aT(x,189.4,t,{s:5.4,a:"middle",c:t==="Next"?AK.mu:AK.tx})).join(""),"Asistente: configurar el proyecto")},
+ ide:()=>aIde({prev:aPhone(270,40,56,100,`<rect x="3.4" y="3.4" width="49" height="8" fill="#ece6f5"/>`+aT(10,24,"¡Hola, Android!",{s:5.2,c:"#1d1b20"})),bottom:{t:"Logcat",f:"package:mine",l:[["10:21:04.311  I  MainActivity  App iniciada","#86b06a"],["10:21:04.402  D  MiPrimeraApp  Saludo mostrado","#6aa2e6"]]},
+   co:[[1,6,24],[2,296,22],[3,54,24],[4,140,40],[5,300,32],[6,48,157],[7,354,72],[8,60,219]],title:"Partes de la ventana de Android Studio"}),
+ tree:()=>{const L=[[0,"d","app",""],[1,"d","manifests",""],[2,"x","AndroidManifest.xml","Nombre, icono, permisos y pantallas de la app"],[1,"d","kotlin+java",""],[2,"d","com.tunombre.miprimeraapp","Tu paquete (tu «dirección» única)"],[3,"k","MainActivity.kt","La primera pantalla: aquí empieza tu código"],[3,"d","ui.theme","Colores, letras y tema (Color.kt, Theme.kt)"],[1,"d","res","Recursos (todo lo que no es código)"],[2,"d","drawable","Imágenes y vectores"],[2,"d","mipmap","El icono de la app en varios tamaños"],[2,"d","values","strings.xml (textos), colors.xml, themes.xml"],[0,"d","Gradle Scripts",""],[1,"g","build.gradle.kts (Project)","Ajustes de todo el proyecto"],[1,"g","build.gradle.kts (Module :app)","Versión, minSdk y librerías de tu app"],[1,"g","libs.versions.toml","Catálogo con las versiones de las librerías"],[1,"g","settings.gradle.kts","Qué módulos forman el proyecto"]];
+  return aWin(360,146,aR(0,0,140,146,AK.pn,{r:6})+aT(6,9,"Android ▾",{s:5.8,b:1})+L.map(([d,ic,n,e],i)=>{const y=18+i*8;return(ic==="d"?aFold(5+d*6,y):aFile(5+d*6,y,ic==="x"?"#e7a85a":ic==="g"?"#86b06a":"#a97bff"))+aT(13+d*6,y+1.8,n,{s:5.2})+(e?`<path d="M${Math.min(13+d*6+n.length*2.75,136)} ${y}H148" stroke="${AK.ln}" stroke-dasharray="1 1.4"/>`+aT(151,y+1.8,e,{s:5.2,c:AK.mu}):"")}).join(""),"Estructura de un proyecto")},
+ compose:()=>aIde({tree:false,code:AND_CODE.count,prev:aPhone(266,36,64,112,`<rect x="3.8" y="3.8" width="56.4" height="104.4" rx="5.7" fill="#fff"/>`+aT(32,46,"Has pulsado 3 veces",{s:5,a:"middle",c:"#1d1b20"})+aR(16,54,32,11,"#6750a4",{r:5.5})+aT(32,61.4,"Pulsar",{s:5,a:"middle",c:"#fff",b:1})),pos:"9:30",co:[[1,14,30],[2,130,46],[3,232,104],[4,300,36]],tab:"MainActivity.kt",title:"Compose: código y vista previa"}),
+ run:()=>aWin(360,170,aR(.5,.5,359,18,AK.pn,{r:6})+aR(70,4,96,11,AK.bg,{r:2.5,s:AK.ln})+aT(76,11.8,"📱 Pixel 8 API 35  ▾",{s:6})+aT(178,11.8,"app ▾",{s:6})+aRun(206,9.5)+aBug(222,9.5)+aT(236,12,"⚡",{s:7,c:AK.mu})+aR(250,4,20,11,"none",{r:2})+`<rect x="255" y="6.5" width="6" height="6" rx="1" fill="#db5c5c"/>`+
+   aHi(68,2,100,15)+aCo(1,68,3)+aHi(199,2,14,15)+aCo(2,206,23)+aHi(229,2,14,15)+aCo(3,236,23)+aCo(4,262,23)+
+   aT(10,42,"1  Elige dónde se ejecuta:",{s:6.2,b:1})+aT(10,51,"   un emulador o tu teléfono",{s:6,c:AK.mu})+aT(10,64,"2  ▶ Run: instala y abre la app",{s:6.2,b:1})+aT(10,73,"   (Shift+F10 · en Mac ⌃R)",{s:6,c:AK.mu})+aT(10,86,"3  ⚡ Apply Changes: aplica tus",{s:6.2,b:1})+aT(10,95,"   cambios sin reinstalar",{s:6,c:AK.mu})+aT(10,108,"4  ■ Stop: detiene la app",{s:6.2,b:1})+
+   aR(186,26,166,138,AK.pn,{r:5})+aT(192,35,"Running Devices",{s:5.6,c:AK.mu})+aPhone(242,42,58,116,`<rect x="3.5" y="3.5" width="51" height="9" fill="#ece6f5"/>`+aT(8,10,"MiPrimeraApp",{s:4.6,c:"#1d1b20",b:1})+aT(8,26,"¡Hola, Android!",{s:5.2,c:"#1d1b20"})),"Ejecutar la app"),
+ devopt:()=>{const scr=(x,t,rows,ex)=>aPhone(x,6,96,168,`<rect x="5.8" y="5.8" width="84.4" height="156.4" rx="8.6" fill="#f6f3f9"/>`+aT(12,26,t,{s:7.4,b:1,c:"#1d1b20"})+(t==="Opciones para"?aT(12,34,"desarrolladores",{s:7.4,b:1,c:"#1d1b20"}):"")+rows.map(([a,b,h],i)=>{const y=38+i*22;return(h?`<rect x="8" y="${y-2}" width="80" height="20" rx="5" fill="#e3dcf3"/>`:"")+aT(12,y+7,a,{s:5.8,c:"#1d1b20"})+(b?aT(12,y+14.5,b,{s:4.8,c:"#605d66"}):"")}).join("")+(ex||""),{bg:"#f6f3f9"});
+  return`<svg class="asc light" viewBox="0 0 360 180" role="img" aria-label="Activar las opciones de desarrollador">`+
+   scr(4,"Ajustes",[["Wi-Fi","Conectado"],["Pantalla",""],["Batería",""],["Sistema",""],["Acerca del teléfono","Modelo, versión de Android",1]])+aCo(1,10,10)+
+   scr(132,"Acerca del teléfono",[["Modelo","Pixel"],["Versión de Android","15"],["Número de compilación","AP4A.250105",1]],`<g class="atap"><circle cx="78" cy="90" r="8" fill="none" stroke="#6750a4" stroke-width="1.6"/><circle cx="78" cy="90" r="3.2" fill="#6750a4"/></g>`+aT(48,118,"Toca 7 veces",{s:6,a:"middle",b:1,c:"#6750a4"})+aR(10,136,76,16,"#313033",{r:8})+aT(48,146.4,"¡Ya eres desarrollador!",{s:5.2,a:"middle",c:"#f4eff4"}))+aCo(2,138,10)+
+   scr(260,"Opciones para",[["Depuración por USB","Para conectar con el PC",1],["Depuración inalámbrica","Android 11 o superior"]],`<rect x="70" y="40" width="14" height="8" rx="4" fill="#6750a4"/><circle cx="80" cy="44" r="3" fill="#fff"/>`)+aCo(3,266,10)+`</svg>`},
+ adaptive:()=>`<svg class="asc light" viewBox="0 0 360 170" role="img" aria-label="Capas de un icono adaptable">
+   <g transform="translate(10 18)"><rect x="0" y="0" width="130" height="130" fill="#3ddc84" opacity=".22" stroke="var(--asl)"/><rect x="21.7" y="21.7" width="86.7" height="86.7" fill="none" stroke="var(--text)" stroke-dasharray="3 2" opacity=".55"/><circle cx="65" cy="65" r="39.7" fill="none" stroke="#f59e0b" stroke-width="1.4"/>
+    <text x="65" y="71" font-size="34" text-anchor="middle">🚀</text>
+    <text x="65" y="-5" font-size="6.6" text-anchor="middle" fill="var(--text)" font-weight="700">108 × 108 dp (capa completa)</text>
+    <text x="65" y="17.5" font-size="6" text-anchor="middle" fill="var(--muted)">72 dp: lo que se ve</text><text x="65" y="122" font-size="6" text-anchor="middle" fill="#f59e0b" font-weight="700">66 dp: zona segura</text></g>
+   <g transform="translate(176 6)">${[[2,"Fondo","color o imagen",`<rect width="100" height="100" fill="#3ddc84" stroke="#2a9d5c" stroke-width="1.5"/>`],
+     [1,"Primer plano","tu logo, fondo transparente",`<rect width="100" height="100" fill="rgba(255,255,255,.05)" stroke="var(--asl)" stroke-width="1.5" stroke-dasharray="4 3"/><text x="50" y="66" font-size="44" text-anchor="middle">🚀</text>`],
+     [0,"Máscara","la forma la pone cada móvil",`<rect width="100" height="100" fill="none" stroke="var(--asl)" stroke-width="1" stroke-dasharray="2 3"/><circle cx="50" cy="50" r="33" fill="none" stroke="#f59e0b" stroke-width="3"/>`]]
+     .map(([k,t,d,g])=>`<g class="al al${k}" transform="translate(0 ${k*48})"><g transform="matrix(.5 -.25 .5 .25 0 25)">${g}</g><text x="108" y="22" font-size="6.6" fill="var(--text)" font-weight="700">${t}</text><text x="108" y="30" font-size="5.6" fill="var(--muted)">${d}</text></g>`).join("")}</g></svg>`,
+ asset:()=>{const shapes=[["Circle","c"],["Squircle","q"],["Rounded Square","r"],["Square","s"],["Full Bleed","f"],["Legacy Icon","l"]];
+  const ic=(k,x,y,z)=>{const cl=k==="c"?`<circle cx="${x+z/2}" cy="${y+z/2}" r="${z/2}" fill="#3ddc84"/>`:k==="q"?`<rect x="${x}" y="${y}" width="${z}" height="${z}" rx="${z*.32}" fill="#3ddc84"/>`:k==="r"?`<rect x="${x}" y="${y}" width="${z}" height="${z}" rx="${z*.18}" fill="#3ddc84"/>`:k==="l"?`<rect x="${x+z*.1}" y="${y+z*.1}" width="${z*.8}" height="${z*.8}" rx="${z*.12}" fill="#3ddc84"/>`:`<rect x="${x}" y="${y}" width="${z}" height="${z}" fill="#3ddc84"/>`;return cl+`<text x="${x+z/2}" y="${y+z*.66}" font-size="${z*.46}" text-anchor="middle">🚀</text>`};
+  return aWin(360,214,aT(10,14,"Asset Studio · Configure Image Asset",{s:7,b:1})+aT(10,30,"Icon type:",{s:5.8,c:AK.mu})+aR(62,24,140,10,AK.pn,{r:2.5,s:AK.ln})+aT(66,31,"Launcher Icons (Adaptive and Legacy) ▾",{s:5.6})+aCo(1,204,29)+
+   aT(10,46,"Name:",{s:5.8,c:AK.mu})+aR(62,40,140,10,AK.pn,{r:2.5,s:AK.ln})+aT(66,47,"ic_launcher",{s:5.6})+aCo(2,204,45)+
+   [["Foreground Layer",1],["Background Layer"],["Options"]].map(([t,s],i)=>aT(14+i*60,64,t,{s:5.6,b:s,c:s?AK.tx:AK.mu})+(s?`<line x1="12" y1="67" x2="66" y2="67" stroke="${AK.ac}" stroke-width="1.4"/>`:"")).join("")+aCo(3,186,61)+`<line x1="8" y1="68" x2="200" y2="68" stroke="${AK.ln}"/>`+
+   aT(10,80,"Asset type:",{s:5.8,c:AK.mu})+aT(62,80,"◉ Image   ○ Clip Art   ○ Text",{s:5.8})+aT(10,95,"Path:",{s:5.8,c:AK.mu})+aR(62,89,138,10,AK.pn,{r:2.5,s:AK.ln})+aT(66,96,"…\\mi_logo.svg  📁",{s:5.6})+aCo(4,204,94)+
+   aT(10,112,"Trim:",{s:5.8,c:AK.mu})+aT(62,112,"○ Yes   ◉ No",{s:5.8})+aT(10,128,"Resize:",{s:5.8,c:AK.mu})+`<line x1="62" y1="126" x2="170" y2="126" stroke="${AK.ln}" stroke-width="2"/><line x1="62" y1="126" x2="128" y2="126" stroke="${AK.ac}" stroke-width="2"/><circle cx="128" cy="126" r="3.4" fill="${AK.ac}"/>`+aT(178,128,"75 %",{s:5.8})+aCo(5,204,126)+
+   aR(212,22,142,160,AK.pn,{r:5})+aT(218,32,"Vista previa",{s:5.6,c:AK.mu})+aR(250,38,66,66,"none",{s:AK.mu,d:"2 2"})+ic("f",254,42,58)+`<circle cx="283" cy="71" r="18" fill="none" stroke="#f59e0b" stroke-dasharray="2 1.5"/>`+aCo(6,320,40)+
+   shapes.map(([n,k],i)=>{const x=220+(i%3)*44,y=114+(i/3|0)*34;return ic(k,x+8,y,20)+aT(x+18,y+27,n,{s:4.2,a:"middle",c:AK.mu})}).join("")+
+   aR(0,188,360,26,AK.pn)+[["Cancel",262],["Next",300],["Finish",336]].map(([t,x])=>aR(x-16,194,32,12,t==="Next"?AK.ac:AK.bg,{r:3,s:AK.ln})+aT(x,202.4,t,{s:5.4,a:"middle"})).join(""),"Image Asset Studio")},
+ mipmap:()=>{const D=[["mipmap-mdpi","48 × 48 px",12],["mipmap-hdpi","72 × 72 px",18],["mipmap-xhdpi","96 × 96 px",24],["mipmap-xxhdpi","144 × 144 px",36],["mipmap-xxxhdpi","192 × 192 px",48]];
+  return aWin(360,150,aT(8,12,"res/",{s:6,b:1})+aFold(10,24)+aT(18,26,"mipmap-anydpi-v26",{s:5.6})+aFile(22,34,"#e7a85a")+aT(30,36,"ic_launcher.xml  ← icono adaptable (Android 8+)",{s:5.4,c:AK.mu})+aFile(22,44,"#e7a85a")+aT(30,46,"ic_launcher_round.xml",{s:5.4,c:AK.mu})+
+   D.map(([n,p,z],i)=>{const y=60+i*17;return aFold(10,y)+aT(18,y+2,n,{s:5.6})+aT(90,y+2,p,{s:5.4,c:AK.mu})+aT(136,y+2,"ic_launcher.webp …",{s:5,c:"#4b5059"})}).join("")+
+   D.map(([n,p,z],i)=>{let x=196;for(let k=0;k<i;k++)x+=D[k][2]+6;return`<rect x="${x}" y="${120-z}" width="${z}" height="${z}" rx="${z*.5}" fill="#3ddc84"/><text x="${x+z/2}" y="${120-z*.32}" font-size="${z*.5}" text-anchor="middle">🚀</text>`+aT(x+z/2,130,n.replace("mipmap-",""),{s:4.6,a:"middle",c:AK.mu})}).join("")+aT(276,144,"Mismo icono, una versión por densidad de pantalla",{s:5,a:"middle",c:AK.mu}),"Archivos que genera el icono")},
+ logcat:()=>aWin(360,150,aR(.5,.5,359,14,AK.pn,{r:6})+aT(8,10,"Logcat",{s:6.4,b:1})+aR(46,3,150,9,AK.bg,{r:2,s:AK.ln})+aT(50,9.6,"package:mine level:debug",{s:5.4,c:AK.tx,m:1})+aCo(1,200,7.5)+
+   [["10:21:04.311  D  MiApp      contador = 0","#6aa2e6"],["10:21:05.120  I  MiApp      Usuario pulsó el botón","#86b06a"],["10:21:05.121  W  MiApp      La lista está vacía","#e0b252"],["10:21:05.130  E  AndroidRuntime  FATAL EXCEPTION: main","#f27b7b"],["      Process: com.tunombre.miprimeraapp, PID: 8231","#f27b7b"],["      java.lang.ArithmeticException: divide by zero","#f27b7b"],["          at com.tunombre.miprimeraapp.MainActivityKt.calcularMedia(MainActivity.kt:6)","#56a8f5"],["          at com.tunombre.miprimeraapp.MainActivityKt.Pantalla(MainActivity.kt:21)","#56a8f5"]]
+   .map(([t,c],i)=>aT(8,26+i*10,t,{s:5.3,c,m:1})).join("")+aHi(4,66,330,22)+aCo(2,338,72)+aCo(3,338,93)+`<line x1="8" y1="88" x2="246" y2="88" stroke="#56a8f5" stroke-width=".6"/>`,"Logcat"),
+ debug:()=>aIde({tree:false,code:AND_CODE.dbg,bp:6,cur:6,tab:"MainActivity.kt",bottom:{t:"Debug",l:[["▼ notas = ArrayList (size = 0)","#bcbec4"],["   suma = 0","#bcbec4"],["⚠ notas.size = 0 → dividir entre 0 provocará un error","#e0b252"]]},status:"Pausado en el punto de interrupción · línea 6",pos:"6:1",
+   co:[[1,8,66],[2,200,152],[3,150,166]],hi:[[140,150,70,10]],title:"Depurar con puntos de interrupción"}).replace("</svg>",[["▶",144],["⤼",156],["↓",168],["↑",180],["■",192]].map(([t,x])=>aT(x+6,157.4,t,{s:6.4,a:"middle",c:t==="■"?"#db5c5c":AK.gr})).join("")+"</svg>"),
+ signed:()=>aWin(360,200,aT(10,14,"Generate Signed App Bundle or APK",{s:7,b:1})+aT(10,32,"◉ Android App Bundle   ← para Google Play",{s:6})+aT(10,44,"○ APK   ← para instalar directamente",{s:6,c:AK.mu})+aCo(1,186,30)+`<line x1="8" y1="52" x2="352" y2="52" stroke="${AK.ln}"/>`+
+   [["Key store path","C:\\claves\\mi_clave.jks",1],["Key store password","••••••••••",0],["Key alias","subida",0],["Key password","••••••••••",0]].map(([l,v,b],i)=>{const y=68+i*20;return aT(10,y,l,{s:5.8,c:AK.mu})+aR(110,y-7,170,11,AK.pn,{r:2.5,s:AK.ln})+aT(114,y+.6,v,{s:5.8})+(b?aR(286,y-7,60,11,AK.bg,{r:2.5,s:AK.ln})+aT(316,y+.6,"Create new…",{s:5.4,a:"middle"}):"")}).join("")+aCo(2,352,62)+aCo(3,288,108)+
+   aT(10,152,"☑ Remember passwords",{s:5.8})+aT(10,166,"⚠ Guarda la clave (.jks) y sus contraseñas en un lugar seguro.",{s:5.6,c:"#e0b252"})+aR(0,176,360,24,AK.pn)+[["Cancel",262],["Next",300]].map(([t,x])=>aR(x-16,182,32,12,t==="Next"?AK.ac:AK.bg,{r:3,s:AK.ln})+aT(x,190.4,t,{s:5.4,a:"middle"})).join(""),"Firmar la app"),
+ webview:()=>aWin(360,160,aR(0,0,150,160,AK.pn,{r:6})+aT(6,10,"Android ▾",{s:5.8,b:1})+[[0,"d","app"],[1,"d","manifests"],[1,"d","kotlin+java"],[2,"k","MainActivity.kt"],[1,"d","assets",1],[2,"x","index.html  ← tu web aquí",1],[1,"d","res"]].map(([d,ic,n,s],i)=>{const y=22+i*9;return(s?aR(0,y-5.6,150,8.4,AK.sel):"")+(ic==="d"?aFold(6+d*6,y):aFile(6+d*6,y,ic==="x"?"#e7a85a":"#a97bff"))+aT(14+d*6,y+1.8,n,{s:5.4})}).join("")+aCo(1,140,62)+
+   aT(170,22,"La app muestra tu página web",{s:6,b:1})+aT(170,31,"dentro de un WebView a pantalla completa.",{s:5.6,c:AK.mu})+aPhone(262,38,58,116,`<rect x="3.5" y="3.5" width="51" height="109" rx="5" fill="#141a16"/>`+aT(9,18,"Brain Max",{s:6,b:1,c:"#e7ece2"})+[0,1,2,3].map(i=>`<rect x="8" y="${26+i*20}" width="42" height="16" rx="4" fill="${["#2f4a2a","#3a2f22","#22364a","#3a2236"][i]}"/>`).join(""),{bg:"#141a16"})+aCo(2,326,46),"Tu web como app")};
+function aScene(id){const f=ASC[id];return f?`<div class="asw">${f()}</div>`:""}
+/* ---- Capítulos de la guía ----
+   bloques: ["p",texto] ["h",subtítulo] ["img",escena,pie] ["leg",[[n,título,texto]]] ["steps",[...]] ["code",lenguaje,código,título]
+            ["tip",texto] ["warn",texto] ["tbl",[cabecera],[[fila]]] ["icon"] (diseñador de iconos)
+   En el texto: **negrita** y `código` */
+const ADC=[
+{id:"intro",ic:"🤖",c:"#3ddc84",t:"Qué es Android Studio",d:"Para qué sirve, qué necesitas y cómo instalarlo.",b:[
+ ["p","**Android Studio** es el programa oficial de Google para crear aplicaciones Android. Es un **IDE** (entorno de desarrollo integrado): en una sola ventana tienes el editor de código, el diseñador de pantallas, un emulador de teléfonos, las herramientas para encontrar errores y las que preparan la app para Google Play. Es **gratis** y funciona en Windows, macOS, Linux y ChromeOS."],
+ ["img","flow","El camino de una app: escribes el código, Gradle lo compila y obtienes un archivo que se instala en el teléfono."],
+ ["h","Qué necesitas"],
+ ["tbl",["","Mínimo","Recomendado"],[["Sistema","Windows 10/11, macOS, Linux o ChromeOS de 64 bits","El más actual que tengas"],["Memoria RAM","8 GB","16 GB o más (el emulador consume mucha)"],["Disco","Unos 8 GB libres","SSD con 16 GB o más libres"],["Procesador","Con virtualización (Intel VT-x o AMD-V)","Para que el emulador vaya fluido"]]],
+ ["h","Instalarlo paso a paso"],
+ ["steps",["Descárgalo solo desde la web oficial: **developer.android.com/studio**.","**Windows:** abre el archivo `.exe` y sigue el asistente. **Mac:** abre el `.dmg` y arrastra Android Studio a Aplicaciones. **Linux:** descomprime el `.tar.gz` y ejecuta `bin/studio.sh`.","La primera vez que lo abras aparecerá el **Setup Wizard**: elige la instalación **Standard**. Descargará el **Android SDK** (las herramientas para compilar), una imagen del emulador y otros componentes.","Acepta las licencias y espera: la descarga pesa varios GB.","Al terminar verás la pantalla de bienvenida («Welcome to Android Studio»). ¡Listo para tu primer proyecto!"]],
+ ["tip","Android Studio está en **inglés**. En esta guía verás los botones con su nombre original y lo que significan, para que los reconozcas en la pantalla."],
+ ["h","Palabras que vas a escuchar"],
+ ["tbl",["Palabra","Qué es"],[["SDK","Kit de desarrollo: las herramientas y librerías de Android para compilar tu app."],["API level","Número de cada versión de Android (por ejemplo, API 24 = Android 7.0; API 35 = Android 15)."],["Gradle","El sistema que compila tu código y lo empaqueta como app."],["APK / AAB","Los archivos de la app: el APK se instala directamente y el AAB es el que se sube a Google Play."],["Emulador","Un teléfono Android virtual que funciona dentro de tu computador."],["Activity","Una pantalla de la app. Toda app tiene al menos una (MainActivity)."],["Composable","Una función de Jetpack Compose que dibuja una parte de la interfaz."]]]]},
+{id:"proyecto",ic:"🆕",c:"#3574f0",t:"Crear tu primer proyecto",d:"El asistente de nuevo proyecto, opción por opción.",b:[
+ ["img","welcome","En la pantalla de bienvenida, pulsa New Project (1)."],
+ ["img","wizard","Elige Phone and Tablet (1), la plantilla Empty Activity (2) y pulsa Next (3)."],
+ ["p","Una **plantilla** es un proyecto que ya trae algo de código. **Empty Activity** crea una app con una pantalla hecha con **Jetpack Compose**, que es la forma moderna que recomienda Google. Las que dicen **Views** usan el sistema antiguo, con pantallas en XML."],
+ ["img","config","Configura el proyecto: cada número se explica abajo."],
+ ["leg",[[1,"Name","El nombre de la app, el que se verá debajo del icono. Lo puedes cambiar después."],[2,"Package name","El identificador único de tu app en el mundo, escrito «al revés», como un dominio: `com.tunombre.miprimeraapp`. Solo minúsculas, números, puntos y guiones bajos. Cuando publiques la app en Google Play ya **no se puede cambiar**."],[3,"Save location","La carpeta del computador donde se guardará el proyecto."],[4,"Minimum SDK","La versión de Android más antigua en la que funcionará tu app. Más baja = más teléfonos, pero menos funciones nuevas. **API 24 (Android 7.0)** es una buena opción: el asistente te dice qué porcentaje de teléfonos cubre."],[5,"Build configuration language","En qué lenguaje se escriben los archivos de Gradle. Deja **Kotlin DSL (build.gradle.kts)**, que es el recomendado."]]],
+ ["steps",["Pulsa **Finish**.","Espera a que termine la **sincronización de Gradle** (la barra de progreso abajo a la derecha). La primera vez puede tardar varios minutos porque descarga librerías: necesitas internet.","Cuando termine, abre `MainActivity.kt` y pulsa ▶ **Run** (más adelante te explicamos cómo elegir un emulador o tu teléfono)."]],
+ ["warn","Si aparece **«Gradle sync failed»**, revisa tu conexión a internet y vuelve a sincronizar con **File → Sync Project with Gradle Files**. El mensaje de error completo aparece en la ventana **Build**."]]},
+{id:"ventana",ic:"🪟",c:"#a855f7",t:"Conoce la ventana",d:"Para qué sirve cada parte de Android Studio.",b:[
+ ["img","ide","La ventana principal. Cada número se explica abajo."],
+ ["leg",[[1,"Menú principal (☰) y proyecto","El botón ☰ abre los menús File, Edit, View, Build, Tools… Al lado está el nombre del proyecto y la rama de Git."],[2,"Dispositivo y ▶ Run","Eliges en qué emulador o teléfono se ejecutará la app y la lanzas con ▶. El 🐞 es para depurar."],[3,"Ventana Project","El árbol con todos los archivos del proyecto. Arriba puedes cambiar la vista **Android** (ordenada por tipo) o **Project** (las carpetas reales del disco)."],[4,"Editor","Donde escribes el código. Cada archivo abierto es una pestaña."],[5,"Vista previa (Preview)","Muestra cómo se ve tu pantalla de Compose sin ejecutar la app. Con **Code / Split / Design** eliges ver solo el código, ambos o solo el diseño."],[6,"Paneles inferiores","**Logcat** (mensajes de la app), **Build** (resultado de compilar), **Terminal** y **Problems** (errores y avisos)."],[7,"Barra derecha","**Device Manager** (emuladores), **Running Devices** (la pantalla del emulador dentro del IDE), **Gradle** y **Gemini**, el asistente de IA."],[8,"Barra de estado","El progreso de Gradle, la ruta del archivo y la posición del cursor (línea:columna)."]]],
+ ["tip","Si tu ventana se ve distinta (con la barra de menús clásica arriba), estás viendo la interfaz antigua: tiene las mismas partes, solo cambia su aspecto."],
+ ["h","Trucos para moverte rápido"],
+ ["steps",["Pulsa **Shift dos veces** para buscar cualquier cosa: archivos, clases, ajustes o acciones.","**Alt+Enter** (⌥↩ en Mac) sobre un error rojo te ofrece soluciones automáticas, como añadir el `import` que falta.","Arrastra las pestañas o los paneles para organizar la ventana a tu gusto. **Window → Restore Default Layout** la deja como al principio.","**Gemini** (barra derecha) puede explicarte un error o un fragmento de código. Revisa siempre lo que sugiere antes de usarlo."]]]},
+{id:"estructura",ic:"📁",c:"#e7a85a",t:"Estructura del proyecto",d:"Qué hay en cada carpeta y para qué sirve Gradle.",b:[
+ ["img","tree","Las carpetas más importantes en la vista Android."],
+ ["h","AndroidManifest.xml: la ficha de la app"],
+ ["p","Le dice a Android cómo se llama la app, qué icono usa, qué permisos necesita y cuál es la pantalla que se abre primero."],
+ ["code","xml",`<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:theme="@style/Theme.MiPrimeraApp">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>`,"app/src/main/AndroidManifest.xml"],
+ ["p","El `intent-filter` con **MAIN** y **LAUNCHER** indica que `MainActivity` es la pantalla que se abre al tocar el icono."],
+ ["h","build.gradle.kts (Module :app): versión y librerías"],
+ ["code","kotlin",`android {
+    namespace = "com.tunombre.miprimeraapp"
+    compileSdk = 35
+
+    defaultConfig {
+        applicationId = "com.tunombre.miprimeraapp"
+        minSdk = 24          // Android más antiguo que soporta
+        targetSdk = 35       // versión para la que está pensada
+        versionCode = 1      // súbelo en cada versión que publiques
+        versionName = "1.0"  // la versión que ve el usuario
+    }
+}
+
+dependencies {
+    implementation(libs.androidx.core.ktx)
+    implementation(libs.androidx.activity.compose)
+    implementation(platform(libs.androidx.compose.bom))
+    implementation(libs.androidx.material3)
+}`,"app/build.gradle.kts"],
+ ["p","Las **dependencias** son librerías hechas por otros que usas en tu app. Sus versiones se guardan en `gradle/libs.versions.toml` (el catálogo de versiones). Los números de este ejemplo pueden ser distintos en tu proyecto: el asistente pone los actuales."],
+ ["tip","Cada vez que cambies un archivo de Gradle aparecerá arriba del editor el aviso **«Sync Now»**: púlsalo para que Android Studio aplique los cambios."]]},
+{id:"kotlin",ic:"🟣",c:"#a97bff",t:"El lenguaje: Kotlin",d:"Variables, funciones, listas, null safety y clases.",b:[
+ ["p","Las apps Android se escriben en **Kotlin** o en **Java**. Desde 2019 Google recomienda **Kotlin** («Kotlin first»): es más corto, más seguro frente a errores de valores nulos y es el lenguaje de Jetpack Compose. Puede usar código Java sin problemas. Además verás **XML** en el manifiesto y en los recursos, y Kotlin también en los archivos de Gradle (`.kts`)."],
+ ["h","Variables: val y var"],
+ ["code","kotlin",`val nombre = "Ana"     // val: no se puede cambiar
+var edad = 17           // var: sí se puede cambiar
+edad = 18
+
+val precio: Double = 9.99   // puedes indicar el tipo
+val activo: Boolean = true
+println("Hola, $nombre. Tienes $edad años")   // plantillas de texto`,"Variables"],
+ ["p","Usa **val** siempre que puedas y **var** solo si el valor tiene que cambiar. Kotlin adivina el tipo (Int, Double, String, Boolean…) aunque no lo escribas."],
+ ["h","Funciones"],
+ ["code","kotlin",`fun sumar(a: Int, b: Int): Int {
+    return a + b
+}
+
+fun doble(x: Int) = x * 2          // función en una línea
+
+fun saludar(nombre: String = "amigo") = "¡Hola, $nombre!"
+
+println(sumar(2, 3))   // 5
+println(saludar())     // ¡Hola, amigo!`,"Funciones"],
+ ["h","Condiciones: if y when"],
+ ["code","kotlin",`val nota = 6.2
+val resultado = if (nota >= 4.0) "Aprobado" else "Reprobado"
+
+val dia = 3
+val nombreDia = when (dia) {
+    1 -> "Lunes"
+    2 -> "Martes"
+    3 -> "Miércoles"
+    else -> "Otro día"
+}`,"if y when"],
+ ["p","En Kotlin, `if` y `when` **devuelven un valor**, así que puedes guardarlo directamente en una variable. `when` reemplaza al `switch` de Java."],
+ ["h","Listas y bucles"],
+ ["code","kotlin",`val numeros = listOf(3, 8, 1, 6)            // lista de solo lectura
+val tareas = mutableListOf("Estudiar")       // lista que puede cambiar
+tareas.add("Entrenar")
+
+for (n in numeros) println(n)
+for (i in 1..5) println(i)                   // de 1 a 5
+
+val grandes = numeros.filter { it > 2 }      // [3, 8, 6]
+val dobles = numeros.map { it * 2 }          // [6, 16, 2, 12]`,"Listas"],
+ ["h","Null safety: adiós a muchos cierres inesperados"],
+ ["code","kotlin",`var apodo: String? = null       // el ? permite que sea null
+println(apodo?.length)          // ?. : si es null, da null en vez de fallar
+val largo = apodo?.length ?: 0  // ?: : valor por defecto si es null
+
+// apodo!!.length  -> !! obliga a usarlo y se cierra la app si es null: evítalo`,"Valores nulos"],
+ ["h","Clases y data class"],
+ ["code","kotlin",`class Perro(val nombre: String) {
+    fun ladrar() = "$nombre dice: ¡Guau!"
+}
+
+data class Usuario(val nombre: String, val edad: Int)
+
+val p = Perro("Toby")
+println(p.ladrar())
+val u = Usuario("Ana", 17)
+println(u)          // Usuario(nombre=Ana, edad=17)`,"Clases"],
+ ["p","Una **data class** sirve para guardar datos: Kotlin crea automáticamente `toString`, `equals` y `copy`."],
+ ["h","Lambdas"],
+ ["code","kotlin",`val cuadrado = { x: Int -> x * x }
+println(cuadrado(4))   // 16
+
+// En Compose las verás todo el tiempo:
+Button(onClick = { println("¡Pulsado!") }) { Text("Pulsar") }`,"Lambdas"],
+ ["tip","Para probar Kotlin sin crear una app usa **File → New → Scratch File → Kotlin** en Android Studio, o la web **play.kotlinlang.org**."]]},
+{id:"compose",ic:"🎨",c:"#ec4899",t:"Pantallas con Jetpack Compose",d:"Componentes, Modifier, estado y vista previa.",b:[
+ ["p","Con **Jetpack Compose** la interfaz se escribe en Kotlin con funciones marcadas con `@Composable`. Describes **qué** se debe ver según los datos, y cuando los datos cambian Compose vuelve a dibujar solo lo necesario (a esto se le llama **recomposición**)."],
+ ["img","compose","Una pantalla con un contador: código a la izquierda y vista previa a la derecha."],
+ ["leg",[[1,"@Composable","Marca una función que dibuja interfaz. Su nombre empieza con mayúscula."],[2,"Estado","`remember { mutableStateOf(0) }` guarda un valor que, al cambiar, vuelve a dibujar la pantalla."],[3,"Componentes","`Column` pone elementos uno debajo de otro; `Text` muestra texto y `Button` es un botón."],[4,"@Preview","Muestra la vista previa en el panel derecho sin ejecutar la app."]]],
+ ["h","Los componentes más usados"],
+ ["tbl",["Componente","Para qué sirve"],[["Text","Mostrar texto."],["Button","Un botón; lo que hace va en onClick."],["TextField / OutlinedTextField","Una caja para escribir."],["Image / Icon","Mostrar una imagen o un icono."],["Column / Row / Box","Organizar: en columna, en fila o uno encima de otro."],["LazyColumn","Listas largas que se cargan mientras haces scroll."],["Scaffold","La estructura de una pantalla: barra superior, contenido, botón flotante…"],["Card","Una tarjeta con sombra y bordes redondeados."],["Spacer","Un espacio vacío."]]],
+ ["h","Modifier: tamaño, márgenes y más"],
+ ["code","kotlin",`Text(
+    text = "Hola",
+    modifier = Modifier
+        .fillMaxWidth()            // todo el ancho
+        .padding(16.dp)            // margen interior
+        .background(Color.Yellow)
+        .clickable { /* al tocar */ }
+)`,"Modifier"],
+ ["p","Los modificadores se aplican **en orden**: no es lo mismo `padding` y después `background` que al revés. Las medidas se escriben en `dp` (tamaños) y `sp` (letras), unidades que se adaptan a cada pantalla."],
+ ["h","Mostrar tu pantalla al abrir la app"],
+ ["code","kotlin",`class MainActivity : ComponentActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
+        setContent {
+            MiPrimeraAppTheme {        // colores y letras de tu app
+                Contador()
+            }
+        }
+    }
+}`,"MainActivity.kt"],
+ ["tip","Compose usa **Material 3**: colores, tipografía y componentes con el estilo actual de Android. El tema está en `ui/theme/Theme.kt` y en Android 12 o superior puede tomar los colores del fondo de pantalla del usuario (**dynamic color**)."],
+ ["warn","Si una variable de estado no usa `remember`, se reinicia cada vez que la pantalla se redibuja y parece que «no funciona»."]]},
+{id:"ejecutar",ic:"▶️",c:"#5fb865",t:"Ejecutar en el emulador o en tu móvil",d:"Device Manager, depuración USB y por Wi-Fi.",b:[
+ ["img","run","La barra superior para ejecutar la app y la pantalla del emulador."],
+ ["h","Crear un emulador"],
+ ["steps",["Abre **Device Manager** en la barra derecha (o **Tools → Device Manager**).","Pulsa **+** → **Create Virtual Device**.","Elige un teléfono (por ejemplo, un Pixel) y una **imagen del sistema** (la versión de Android). Si tiene un icono de descarga, púlsalo para bajarla.","Pulsa **Finish**. El emulador aparecerá en el selector de dispositivos.","Elígelo y pulsa ▶ **Run**. La primera vez tarda en arrancar; después es más rápido."]],
+ ["warn","Si el emulador no arranca o va muy lento, activa la **virtualización** (Intel VT-x o AMD-V) en la BIOS del computador y cierra otros programas pesados. En equipos con poca RAM es mejor usar tu teléfono real."],
+ ["h","Usar tu propio teléfono por USB"],
+ ["img","devopt","Activa las opciones de desarrollador y la depuración USB."],
+ ["steps",["En el teléfono: **Ajustes → Acerca del teléfono** y toca **7 veces** «Número de compilación» hasta que diga que ya eres desarrollador. En algunas marcas cambia el lugar: en Xiaomi es «Versión de MIUI/HyperOS» y en Samsung está en «Información de software».","Entra en **Opciones para desarrolladores** (suele estar en Ajustes → Sistema) y activa **Depuración por USB**.","Conecta el teléfono con un cable de datos.","En el teléfono aparecerá «¿Permitir la depuración por USB?»: marca «Permitir siempre desde este equipo» y acepta.","Tu teléfono aparecerá en el selector de Android Studio. Pulsa ▶ **Run** y la app se instalará."]],
+ ["h","Sin cable, por Wi-Fi (Android 11 o superior)"],
+ ["steps",["El teléfono y el computador deben estar en la misma red Wi-Fi.","En el teléfono activa **Depuración inalámbrica** en las opciones de desarrollador.","En Android Studio abre el selector de dispositivos → **Pair Devices Using Wi-Fi**.","En el teléfono toca «Vincular dispositivo con código QR» y escanea el código que muestra Android Studio."]],
+ ["tip","Con ⚡ **Apply Changes** (o Live Edit en Compose) ves muchos cambios al instante, sin reinstalar la app."]]},
+{id:"icono",ic:"🎯",c:"#f59e0b",t:"Crear el icono de la app",d:"Iconos adaptables, Image Asset Studio y diseñador.",b:[
+ ["p","Desde Android 8 (API 26), Android usa **iconos adaptables**: cada icono tiene dos capas de **108 × 108 dp**, un **fondo** y un **primer plano**. Cada teléfono los recorta con su propia forma (círculo, cuadrado redondeado, gota…) y puede animarlos un poco. Solo se ve el centro de **72 × 72 dp**, y lo seguro es dejar tu logo dentro del **círculo central de 66 dp**."],
+ ["img","adaptive","Izquierda: las medidas. Derecha: las capas que forman el icono."],
+ ["h","Diseña tu icono aquí"],
+ ["icon"],
+ ["h","Ponerlo en tu app con Image Asset Studio"],
+ ["img","asset","Image Asset Studio. Cada número se explica abajo."],
+ ["steps",["En la ventana Project, haz clic derecho en la carpeta **res** → **New → Image Asset**.","① **Icon type:** elige **Launcher Icons (Adaptive and Legacy)**.","② **Name:** deja `ic_launcher` para reemplazar el icono que trae el proyecto.","③ **Foreground Layer:** tu logo. En **Asset type** elige **Image** para usar tu archivo (mejor SVG o un PNG de 512 px o más con fondo transparente), **Clip Art** para usar un icono de Material o **Text** para usar letras.","④ **Path:** busca tu archivo; si lo hiciste con el diseñador de arriba, elige la capa frontal que descargaste.","⑤ **Resize y Trim:** ajusta el tamaño hasta que el logo quede dentro del círculo guía (la zona segura).","Pasa a **Background Layer** y elige un **Color** (escribe el mismo código del diseñador) o una imagen.","⑥ Revisa la vista previa con todas las formas. Pulsa **Next**, revisa la lista de archivos (los que se sobrescriben aparecen marcados) y pulsa **Finish**.","Ejecuta la app: el nuevo icono aparecerá en el teléfono. Si no cambia, desinstala la app y vuelve a instalarla."]],
+ ["img","mipmap","Lo que genera Image Asset Studio en res/."],
+ ["code","xml",`<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/ic_launcher_background" />
+    <foreground android:drawable="@mipmap/ic_launcher_foreground" />
+    <monochrome android:drawable="@mipmap/ic_launcher_foreground" />
+</adaptive-icon>`,"res/mipmap-anydpi-v26/ic_launcher.xml"],
+ ["p","La capa **monochrome** permite los **iconos temáticos** de Android 13 o superior, que se tiñen con los colores del sistema. Si tu versión de Image Asset Studio no la añade, escríbela a mano como en el ejemplo (lo ideal es un dibujo de un solo color)."],
+ ["h","Icono para Google Play"],
+ ["p","La ficha de Google Play pide otro icono: **PNG de 512 × 512 px**, de 32 bits y como máximo **1 MB**. Súbelo **cuadrado y sin redondear**: Google Play le aplica las esquinas y la sombra. El diseñador de arriba te lo descarga listo."],
+ ["h","Consejos de diseño"],
+ ["steps",["Un solo símbolo, simple y reconocible incluso en tamaño pequeño.","Evita textos largos: con 1 o 2 letras basta.","Buen contraste entre el símbolo y el fondo. Pruébalo con fondos de pantalla claros y oscuros.","No uses logos ni personajes de otras marcas: Google Play puede rechazar la app."]],
+ ["tip","El **nombre** que aparece debajo del icono se cambia en `res/values/strings.xml`, en `<string name=\"app_name\">`."]]},
+{id:"recursos",ic:"🧩",c:"#06b6d4",t:"Textos, colores e imágenes",d:"strings.xml, traducciones, temas y Vector Asset.",b:[
+ ["p","Los **recursos** son todo lo que no es código: textos, colores, imágenes, iconos y temas. Se guardan en `res/` y se usan desde el código con la clase `R`."],
+ ["h","Textos y traducciones"],
+ ["code","xml",`<resources>
+    <string name="app_name">Mi Primera App</string>
+    <string name="saludo">¡Hola, %1$s!</string>
+</resources>`,"res/values/strings.xml"],
+ ["code","kotlin",`Text(stringResource(R.string.saludo, "Ana"))   // ¡Hola, Ana!`,"Usarlo en Compose"],
+ ["p","Para traducir la app, haz clic derecho en `strings.xml` → **Open Translations Editor** y añade un idioma: se creará, por ejemplo, `values-en/strings.xml`. Android elige solo el idioma del teléfono."],
+ ["h","Imágenes e iconos"],
+ ["steps",["Para iconos usa **File → New → Vector Asset**: puedes elegir iconos de Material o importar un SVG. Los vectores se ven nítidos en cualquier tamaño.","Las fotos (PNG, JPG o WEBP) se copian en `res/drawable`. Su nombre solo puede tener minúsculas, números y guiones bajos: `mi_foto.jpg`.","El panel **Resource Manager** (barra izquierda) muestra todos tus recursos con vista previa."]],
+ ["code","kotlin",`Image(
+    painter = painterResource(R.drawable.mi_foto),
+    contentDescription = "Foto de perfil"   // para lectores de pantalla
+)`,"Mostrar una imagen"],
+ ["h","Colores y tema"],
+ ["p","En Compose, los colores y la tipografía están en `ui/theme/Color.kt`, `Theme.kt` y `Type.kt`. Usa `MaterialTheme.colorScheme.primary` en vez de escribir colores fijos: así tu app se adapta sola al **modo oscuro**."],
+ ["tip","Escribe siempre una `contentDescription` en imágenes importantes: así las personas ciegas pueden usar tu app con TalkBack."]]},
+{id:"errores",ic:"🐞",c:"#ef4444",t:"Encontrar y arreglar errores",d:"Logcat, puntos de interrupción y errores típicos.",b:[
+ ["h","Logcat: los mensajes de tu app"],
+ ["code","kotlin",`import android.util.Log
+
+Log.d("MiApp", "contador = $contador")   // d = debug
+Log.e("MiApp", "Algo salió mal")         // e = error`,"Escribir en el Logcat"],
+ ["img","logcat","Logcat con un cierre inesperado (crash)."],
+ ["leg",[[1,"Filtro","`package:mine` muestra solo tu app; `tag:MiApp` solo tus mensajes; `level:error` solo los errores."],[2,"El error","Busca **FATAL EXCEPTION**: debajo está el tipo de error (aquí, una división entre cero) y, si existe, la línea **Caused by**."],[3,"Dónde ocurrió","Las líneas azules son enlaces: haz clic para saltar a la línea exacta de tu código (`MainActivity.kt:6`)."]]],
+ ["h","Depurar paso a paso"],
+ ["img","debug","Un punto de interrupción detiene la app y muestra los valores de las variables."],
+ ["steps",["① Haz clic en el margen, junto al número de línea, para poner un **punto de interrupción** (punto rojo).","Ejecuta con 🐞 **Debug** en vez de ▶ Run.","Cuando la app llegue a esa línea se detendrá y verás ③ el valor de cada variable.","② Avanza con **Step Over** (F8, línea por línea), **Step Into** (F7, entra en la función) o **Resume** (F9, continúa hasta el siguiente punto)."]],
+ ["h","Errores típicos y cómo arreglarlos"],
+ ["tbl",["Mensaje","Qué hacer"],[["Unresolved reference","Falta un import o el nombre está mal escrito. Ponte encima y pulsa Alt+Enter."],["Gradle sync failed","Revisa internet, lee el error en la ventana Build y usa File → Sync Project with Gradle Files."],["La app se cierra al abrirla","Busca FATAL EXCEPTION en Logcat y lee la línea Caused by."],["NullPointerException","Usaste algo que era null. Usa tipos con ? y los operadores ?. y ?:."],["INSTALL_FAILED_UPDATE_INCOMPATIBLE","Ya hay instalada una versión firmada con otra clave: desinstálala del teléfono."],["El emulador no arranca","Activa la virtualización en la BIOS o usa tu teléfono por USB."]]],
+ ["tip","Si no entiendes un error, copia la primera línea del mensaje y búscala, o pídele a Gemini que te la explique."]]},
+{id:"publicar",ic:"🚀",c:"#8b5cf6",t:"Generar el APK y publicar",d:"APK de prueba, firma, AAB y Google Play.",b:[
+ ["h","APK de prueba (para pasárselo a un amigo)"],
+ ["steps",["Menú **Build → Build App Bundle(s) / APK(s) → Build APK(s)**. En versiones recientes se llama **Build → Generate App Bundles or APKs → Generate APKs**.","Al terminar, pulsa **locate** en el aviso. El archivo está en `app/build/outputs/apk/debug/app-debug.apk`.","Para instalarlo, el teléfono te pedirá permitir **instalar apps de origen desconocido**."]],
+ ["warn","Un APK **debug** es solo para pruebas: no se puede subir a Google Play."],
+ ["h","Versión final firmada"],
+ ["img","signed","El asistente para firmar la app."],
+ ["steps",["**Build → Generate Signed App Bundle or APK**.","① Elige **Android App Bundle** (AAB) para Google Play, o APK si la vas a compartir directamente.","② La primera vez pulsa **Create new…** para crear tu **almacén de claves** (archivo `.jks`): una contraseña, un alias y tus datos.","③ Rellena las contraseñas y el alias, pulsa Next, elige **release** y **Create**.","El archivo queda en `app/release/`."]],
+ ["warn","Guarda el archivo `.jks` y sus contraseñas en un lugar seguro (y una copia aparte). Las actualizaciones tienen que firmarse con la misma clave. En Google Play, con **Play App Signing**, Google guarda la clave final y la de subida se puede restablecer, pero perderla complica mucho las cosas."],
+ ["h","Publicar en Google Play"],
+ ["steps",["Crea una cuenta en **Google Play Console** (pago único de 25 USD).","Las cuentas personales nuevas deben hacer primero una **prueba cerrada** con al menos **12 testers durante 14 días seguidos** antes de publicar para todos.","Crea la app en Play Console y completa la ficha: descripción, capturas, icono de 512 px, clasificación de contenido y política de privacidad.","Sube el archivo **.aab**. Cada nueva versión necesita un `versionCode` mayor que el anterior.","Google Play exige que la app apunte (`targetSdk`) a una versión reciente de Android: revisa los requisitos actuales en Play Console antes de publicar."]],
+ ["tip","Los requisitos de Google Play cambian con el tiempo (por ejemplo, Google anunció que desde 2026 las apps instaladas en teléfonos certificados tendrán que venir de desarrolladores verificados, empezando por algunos países). Consulta siempre **developer.android.com** y Play Console."]]},
+{id:"web",ic:"🌐",c:"#14b8a6",t:"Tu web como app (como Brain Max)",d:"Convertir una página HTML en app con WebView.",b:[
+ ["p","Si ya tienes una app hecha en HTML, CSS y JavaScript (como **Brain Max**), puedes convertirla en una app Android con un **WebView**: un componente que muestra una página web a pantalla completa, sin la barra del navegador."],
+ ["img","webview","El archivo index.html va en la carpeta assets."],
+ ["steps",["Crea un proyecto nuevo con **Empty Activity**.","Haz clic derecho en **app → New → Folder → Assets Folder** y pulsa Finish.","Copia tu `index.html` (y sus imágenes o scripts, si los tiene aparte) en `app/src/main/assets/`.","Reemplaza el contenido de `MainActivity.kt` por el código de abajo.","Crea el icono con Image Asset Studio y ejecuta la app con ▶."]],
+ ["code","kotlin",`import android.os.Bundle
+import android.webkit.WebView
+import android.webkit.WebViewClient
+import androidx.activity.ComponentActivity
+import androidx.activity.addCallback
+
+class MainActivity : ComponentActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        val web = WebView(this).apply {
+            settings.javaScriptEnabled = true   // para que funcione el JavaScript
+            settings.domStorageEnabled = true   // para localStorage (guardar el progreso)
+            webViewClient = WebViewClient()     // abre los enlaces dentro de la app
+            loadUrl("file:///android_asset/index.html")
+        }
+        setContentView(web)
+        // el botón Atrás del teléfono vuelve atrás dentro de la web
+        onBackPressedDispatcher.addCallback(this) {
+            if (web.canGoBack()) web.goBack() else finish()
+        }
+    }
+}`,"MainActivity.kt"],
+ ["p","Si tu página carga algo de internet, añade el permiso en `AndroidManifest.xml`, antes de `<application>`:"],
+ ["code","xml",`<uses-permission android:name="android.permission.INTERNET" />`,"AndroidManifest.xml"],
+ ["tip","Si algo no carga desde `file://` (por ejemplo, algunos scripts o fuentes), usa **WebViewAssetLoader** de AndroidX: sirve los archivos de assets con una dirección `https://` segura. Otra opción para publicar una web en Google Play es una **Trusted Web Activity** (la herramienta Bubblewrap)."],
+ ["warn","Para que la app funcione bien con el botón Atrás de Android, la página debe usar el historial del navegador (o puedes cerrar la app directamente con `finish()`)."]]},
+{id:"atajos",ic:"⌨️",c:"#64748b",t:"Atajos de teclado",d:"Los atajos que más tiempo te ahorran.",b:[
+ ["tbl",["Acción","Windows / Linux","Mac"],[["Buscar en todo","Shift dos veces","⇧ dos veces"],["Buscar una acción","Ctrl+Shift+A","⌘⇧A"],["Arreglo rápido / importar","Alt+Enter","⌥↩"],["Autocompletar","Ctrl+Espacio","⌃Espacio"],["Ejecutar la app","Shift+F10","⌃R"],["Depurar","Shift+F9","⌃D"],["Formatear el código","Ctrl+Alt+L","⌘⌥L"],["Optimizar imports","Ctrl+Alt+O","⌃⌥O"],["Comentar una línea","Ctrl+/","⌘/"],["Duplicar una línea","Ctrl+D","⌘D"],["Ir a la definición","Ctrl+B o Ctrl+clic","⌘B o ⌘clic"],["Renombrar en todo el proyecto","Shift+F6","⇧F6"],["Archivos recientes","Ctrl+E","⌘E"],["Hacer commit (Git)","Ctrl+K","⌘K"]]],
+ ["tip","Puedes ver y cambiar todos los atajos en **Settings → Keymap**. Si vienes de otro editor (por ejemplo VS Code), ahí puedes elegir un mapa de teclas parecido."],
+ ["h","Guardar tu proyecto en Git"],
+ ["steps",["**VCS → Enable Version Control Integration** (o el menú Git) para empezar a guardar versiones.","**Git → GitHub → Share Project on GitHub** lo sube a tu cuenta de GitHub.","Cada vez que termines algo que funcione, haz **commit** (Ctrl+K) con un mensaje que explique qué cambiaste."]]]}];
+/* ---- Preguntas: [capítulo, pregunta, correcta, [incorrectas], explicación, código opcional] ---- */
+const ADQ=[
+ ["intro","¿Qué es Android Studio?","El IDE oficial de Google para crear apps Android",["Una tienda de aplicaciones","Un lenguaje de programación","Un emulador de videojuegos"],"Es un entorno de desarrollo integrado (IDE): editor, diseñador, emulador y herramientas de publicación en un solo programa."],
+ ["intro","¿Qué hace Gradle?","Compila el código y lo empaqueta como app",["Diseña los iconos","Traduce la app a otros idiomas","Sube la app a Google Play automáticamente"],"Gradle es el sistema de compilación: junta tu código, los recursos y las librerías y genera el APK o el AAB."],
+ ["intro","¿Qué diferencia hay entre un APK y un AAB?","El APK se instala directamente; el AAB es el formato que se sube a Google Play",["Son exactamente lo mismo","El AAB es solo para iPhone","El APK solo funciona en el emulador"],"Google Play genera desde el AAB los APK optimizados para cada teléfono."],
+ ["intro","¿Qué indica el «API level»?","La versión de Android (por ejemplo, API 24 = Android 7.0)",["La velocidad del teléfono","El tamaño de la app","El número de pantallas de la app"],"Cada versión de Android tiene un número de API. Se usa para decidir en qué versiones funcionará tu app."],
+ ["proyecto","¿Qué plantilla crea una pantalla con Jetpack Compose?","Empty Activity",["Empty Views Activity","No Activity","Game Activity (C++)"],"Las plantillas que dicen «Views» usan el sistema antiguo con XML. Empty Activity usa Compose."],
+ ["proyecto","¿Qué tiene de especial el «Package name»?","Es el identificador único de la app y no se puede cambiar después de publicarla",["Es el nombre que se ve bajo el icono","Se puede cambiar cuando quieras en Google Play","Debe estar escrito en mayúsculas"],"Es como el «DNI» de tu app en Google Play, por ejemplo com.tunombre.miapp."],
+ ["proyecto","Si eliges un Minimum SDK más bajo…","La app funcionará en más teléfonos, pero con menos funciones nuevas disponibles",["La app pesará menos","La app irá más rápido","La app solo funcionará en tablets"],"Es un equilibrio: API 24 (Android 7.0) cubre la gran mayoría de los teléfonos actuales."],
+ ["proyecto","Aparece «Gradle sync failed». ¿Qué haces primero?","Revisar internet, leer el error en Build y volver a sincronizar",["Reinstalar Windows","Borrar la carpeta res","Cambiar el nombre de la app"],"La primera sincronización descarga librerías. File → Sync Project with Gradle Files vuelve a intentarlo."],
+ ["ventana","¿Dónde ves los mensajes y errores de tu app mientras funciona?","En Logcat",["En el Resource Manager","En la vista previa","En el AndroidManifest.xml"],"Logcat muestra en tiempo real los mensajes del sistema y de tu app, incluidos los cierres inesperados."],
+ ["ventana","¿Qué hace pulsar Shift dos veces?","Busca cualquier cosa: archivos, clases, ajustes o acciones",["Ejecuta la app","Guarda el proyecto","Cierra todas las pestañas"],"Se llama «Search Everywhere»: es la forma más rápida de encontrar algo."],
+ ["ventana","Ves un error rojo por un import que falta. ¿Qué atajo lo arregla?","Alt+Enter",["Ctrl+Z","F5","Ctrl+Alt+Supr"],"Alt+Enter (⌥↩ en Mac) muestra arreglos rápidos, como añadir el import."],
+ ["ventana","¿Para qué sirve el Device Manager?","Para crear y gestionar emuladores",["Para cambiar el icono","Para escribir código Kotlin","Para traducir textos"],"Desde ahí creas teléfonos virtuales con distintas versiones de Android."],
+ ["estructura","¿Qué archivo indica el nombre, el icono, los permisos y la pantalla inicial de la app?","AndroidManifest.xml",["build.gradle.kts","strings.xml","libs.versions.toml"],"El manifiesto es la «ficha» de la app que lee Android al instalarla."],
+ ["estructura","¿En qué carpeta van los iconos de la app?","res/mipmap",["res/values","manifests","assets"],"Image Asset Studio guarda ahí el icono en varios tamaños (mdpi, hdpi, xhdpi…)."],
+ ["estructura","¿Qué hay que hacer al subir una nueva versión a Google Play?","Aumentar el versionCode",["Cambiar el applicationId","Bajar el minSdk","Borrar el manifiesto"],"Cada versión subida necesita un versionCode mayor que la anterior. El versionName es el texto que ve el usuario."],
+ ["estructura","Cambiaste un archivo de Gradle. ¿Qué pulsas para aplicarlo?","Sync Now",["Run","Apply Changes","Commit"],"Sincronizar hace que Android Studio lea la nueva configuración y descargue lo que falte."],
+ ["kotlin","¿Qué lenguaje recomienda Google para crear apps Android?","Kotlin",["Python","C#","PHP"],"Desde 2019 Android es «Kotlin first». Java también funciona, pero Compose y la documentación moderna usan Kotlin."],
+ ["kotlin","¿Qué pasa con este código?","Da error: x es val y no se puede cambiar",["Imprime 6","Imprime 5","x pasa a valer 1"],"val crea un valor que no se puede reasignar. Para poder cambiarlo hay que usar var.",`val x = 5
+x = 6`],
+ ["kotlin","¿Qué imprime este código?","Hola, Ana",["Hola, $nombre","Hola, nombre","Error"],"Las plantillas de texto con $ insertan el valor de la variable dentro del String.",`val nombre = "Ana"
+println("Hola, $nombre")`],
+ ["kotlin","¿Qué valor tiene largo?","0",["null","Error: la app se cierra","4"],"apodo?.length da null porque apodo es null, y el operador ?: usa el valor por defecto 0.",`val apodo: String? = null
+val largo = apodo?.length ?: 0`],
+ ["kotlin","¿Qué devuelve este código?","[6, 8]",["[3, 4]","[2, 4, 6, 8]","[1, 2]"],"filter se queda con los mayores que 2 (3 y 4) y map los multiplica por 2.",`listOf(1, 2, 3, 4).filter { it > 2 }.map { it * 2 }`],
+ ["kotlin","¿Qué crea automáticamente una data class?","toString, equals y copy",["Una pantalla nueva","Una base de datos","Un icono"],"Las data class están pensadas para guardar datos y vienen con esos métodos listos."],
+ ["compose","¿Qué anotación marca una función que dibuja interfaz en Compose?","@Composable",["@Override","@Preview","@Main"],"@Preview sirve para ver la vista previa; @Composable es la que permite dibujar interfaz."],
+ ["compose","¿Para qué sirve remember { mutableStateOf(0) }?","Guarda un estado que, al cambiar, vuelve a dibujar la pantalla",["Guarda el valor para siempre en el teléfono","Crea una base de datos","Hace la app más rápida"],"Sin remember el valor se reiniciaría en cada recomposición."],
+ ["compose","¿Qué componente pone los elementos uno debajo de otro?","Column",["Row","Box","Spacer"],"Row los pone en fila (horizontal) y Box uno encima de otro."],
+ ["compose","¿Qué componente usarías para una lista larga que se carga al hacer scroll?","LazyColumn",["Column","Text","Card"],"LazyColumn solo dibuja los elementos visibles, así no se pone lenta con listas largas."],
+ ["compose","¿Importa el orden de los modificadores (padding, background…)?","Sí, se aplican en orden",["No, nunca","Solo en tablets","Solo en modo oscuro"],"padding y luego background pinta el fondo sin el margen; al revés, el margen queda pintado."],
+ ["ejecutar","¿Cómo se activan las opciones de desarrollador en un teléfono Android?","Tocando 7 veces el «Número de compilación»",["Reiniciando el teléfono 3 veces","Instalando Android Studio en el teléfono","Desde Google Play"],"Está en Ajustes → Acerca del teléfono (el lugar cambia según la marca)."],
+ ["ejecutar","¿Qué opción hay que activar para instalar apps desde Android Studio por cable?","Depuración por USB",["Modo avión","Ahorro de batería","Transferencia de fotos"],"Después el teléfono te pedirá permitir la depuración desde ese computador."],
+ ["ejecutar","El emulador no arranca o va muy lento. ¿Qué suele ayudar?","Activar la virtualización (VT-x o AMD-V) en la BIOS",["Bajar el brillo de la pantalla","Cambiar el nombre del proyecto","Desinstalar Kotlin"],"El emulador necesita la virtualización del procesador. Otra opción es usar tu teléfono real."],
+ ["ejecutar","¿Desde qué versión de Android se puede depurar por Wi-Fi sin cable?","Android 11",["Android 4","Android 7","Solo en tablets"],"Se usa la opción Depuración inalámbrica y se vincula con un código QR."],
+ ["icono","¿Qué tamaño tienen las capas de un icono adaptable?","108 × 108 dp",["48 × 48 dp","512 × 512 dp","72 × 72 dp"],"Las capas miden 108 dp, pero solo se ven los 72 dp centrales; el logo debe quedar en el círculo de 66 dp."],
+ ["icono","¿De qué capas se compone un icono adaptable?","Fondo y primer plano (y opcionalmente monocromática)",["Solo una imagen PNG","Texto e imagen","Sombra y brillo"],"Cada teléfono recorta esas capas con su forma: círculo, gota, cuadrado redondeado…"],
+ ["icono","¿Cómo se abre Image Asset Studio?","Clic derecho en res → New → Image Asset",["Build → Generate APK","Tools → Device Manager","File → Settings → Keymap"],"Ahí eliges Launcher Icons (Adaptive and Legacy) y configuras las capas."],
+ ["icono","¿Qué icono pide la ficha de Google Play?","PNG de 512 × 512 px, sin redondear",["JPG de 48 × 48 px","SVG redondo","GIF animado de 1024 px"],"Google Play aplica por su cuenta las esquinas redondeadas y la sombra."],
+ ["icono","¿Para qué sirve la capa monochrome?","Para los iconos temáticos de Android 13 o superior",["Para el modo avión","Para la versión de Android 4","Para imprimir el icono"],"El sistema tiñe esa capa con los colores del tema del usuario."],
+ ["recursos","¿Dónde se guardan los textos de la app para poder traducirlos?","res/values/strings.xml",["MainActivity.kt","AndroidManifest.xml","build.gradle.kts"],"Con el Translations Editor se crean versiones como values-en/strings.xml."],
+ ["recursos","¿Qué herramienta crea iconos vectoriales desde Material o un SVG?","Vector Asset",["Logcat","Device Manager","Profiler"],"File → New → Vector Asset. Los vectores se ven nítidos en cualquier tamaño."],
+ ["recursos","¿Qué nombre es válido para una imagen en res/drawable?","mi_foto.png",["Mi Foto.png","mi-foto.png","1foto.png"],"Solo minúsculas, números y guiones bajos, y debe empezar con una letra."],
+ ["recursos","¿Por qué escribir contentDescription en las imágenes?","Para que los lectores de pantalla las describan a personas ciegas",["Para que pesen menos","Para que se vean en color","Es obligatorio para compilar"],"Es parte de la accesibilidad: TalkBack lee esa descripción."],
+ ["errores","La app se cierra al abrirla. ¿Qué buscas en Logcat?","FATAL EXCEPTION y la línea Caused by",["La palabra Hello","El nombre del icono","La versión de Gradle"],"Ahí aparece el tipo de error y la línea exacta de tu código donde ocurrió."],
+ ["errores","¿Para qué sirve un punto de interrupción (breakpoint)?","Para detener la app en una línea y ver el valor de las variables",["Para borrar una línea","Para cerrar la app","Para comentar el código"],"Ejecuta con 🐞 Debug y avanza paso a paso con Step Over o Step Into."],
+ ["errores","¿Qué filtro de Logcat muestra solo los mensajes de tu app?","package:mine",["app:all","show:me","level:everything"],"Puedes combinarlo con tag: o level:, por ejemplo package:mine level:error."],
+ ["errores","¿Qué error dará este código si la lista está vacía?","División entre cero (ArithmeticException)",["Ninguno, devuelve 0","Unresolved reference","Gradle sync failed"],"notas.size es 0 y una división entera entre 0 lanza una excepción. Hay que comprobar antes si la lista está vacía.",`val media = suma / notas.size`],
+ ["publicar","¿Qué formato se sube a Google Play?","AAB (Android App Bundle)",["APK debug","ZIP","EXE"],"Google Play exige el formato AAB para las apps nuevas."],
+ ["publicar","¿Qué pasa si pierdes el archivo .jks y sus contraseñas?","Tendrás problemas para firmar las actualizaciones",["Nada, se crea otro igual","La app se borra del teléfono","Se cambia el icono"],"Las actualizaciones deben firmarse con la misma clave. Con Play App Signing la clave de subida se puede restablecer, pero cuesta."],
+ ["publicar","¿Qué deben hacer las cuentas personales nuevas antes de publicar en producción?","Una prueba cerrada con al menos 12 testers durante 14 días",["Nada","Pagar 100 USD al mes","Tener 1.000 descargas"],"Es un requisito de Google Play para cuentas personales creadas recientemente."],
+ ["publicar","¿Se puede subir un APK debug a Google Play?","No, hay que firmar una versión release",["Sí, siempre","Solo los lunes","Solo si pesa poco"],"Los APK debug son solo para pruebas."],
+ ["web","¿Qué componente muestra una página web dentro de una app Android?","WebView",["TextView","ImageView","Logcat"],"Muestra HTML, CSS y JavaScript a pantalla completa, sin la barra del navegador."],
+ ["web","¿En qué carpeta va el index.html para cargarlo con file:///android_asset/?","app/src/main/assets",["res/values","res/mipmap","manifests"],"Se crea con New → Folder → Assets Folder."],
+ ["web","¿Qué ajuste del WebView hace falta para que funcione localStorage?","domStorageEnabled = true",["javaScriptEnabled = false","loadsImagesAutomatically = false","textZoom = 200"],"Sin él la web no puede guardar el progreso. También hace falta javaScriptEnabled = true."],
+ ["atajos","¿Qué atajo formatea el código en Windows?","Ctrl+Alt+L",["Ctrl+P","Alt+F4","Ctrl+Shift+Esc"],"En Mac es ⌘⌥L. Ordena la indentación y los espacios."],
+ ["atajos","¿Qué atajo renombra una variable en todo el proyecto?","Shift+F6",["F2","Ctrl+R","Ctrl+H"],"Cambia el nombre en todos los lugares donde se usa, sin romper el código."]];
+/* ---- Vistas de la guía ---- */
+SYKW.kotlin="fun val var if else when for while in return class object data sealed interface import package private public override true false null is as this super by companion try catch throw it";
+const adFmt=s=>esc(s).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/`([^`]+)`/g,"<code>$1</code>");
+const adById=id=>ADC.find(c=>c.id===id);
+const adSeen=()=>DB.adseen||(DB.adseen={});
+function adBlock(b){const[k,x,y,z]=b;
+  if(k==="p")return`<p class="adp">${adFmt(x)}</p>`;
+  if(k==="h")return`<div class="sec">${esc(x)}</div>`;
+  if(k==="img"){const z=!["flow","adaptive","devopt"].includes(x);return`<figure class="adfig ${z?"zm":""}" ${z?`data-a="adzoom" data-id="${x}" role="button" aria-label="Ampliar imagen"`:""}>${aScene(x)}${y?`<figcaption>${adFmt(y)}${z?` <span class="adzh">🔍 Toca para ampliar</span>`:""}</figcaption>`:""}</figure>`}
+  if(k==="leg")return`<div class="adleg">${x.map(([n,t,d])=>`<div class="adlg"><i>${n}</i><div><b>${esc(t)}</b><p>${adFmt(d)}</p></div></div>`).join("")}</div>`;
+  if(k==="steps")return`<ol class="slsteps sm adst">${x.map(s=>`<li>${adFmt(s)}</li>`).join("")}</ol>`;
+  if(k==="code")return`<div class="adcode">${z?`<div class="adch"><span>${esc(z)}</span><button class="adcp" data-a="adcopy">Copiar</button></div>`:""}<pre class="code">${hl(y,x==="xml"?"html":"kotlin")}</pre></div>`;
+  if(k==="tip")return`<div class="sltip"><b>💡 Consejo</b><p>${adFmt(x)}</p></div>`;
+  if(k==="warn")return`<div class="slerr"><b>⚠️ Atención</b><p>${adFmt(x)}</p></div>`;
+  if(k==="tbl")return`<div class="adtbl" style="--cols:${x.length}">${x.some(Boolean)?`<div class="adtr h">${x.map(c=>`<span>${esc(c)}</span>`).join("")}</div>`:""}${y.map(r=>`<div class="adtr">${r.map((c,i)=>`<span>${i?adFmt(c):`<b>${adFmt(c)}</b>`}</span>`).join("")}</div>`).join("")}</div>`;
+  if(k==="icon")return adIconTool();
+  return""}
+V.andr=()=>{const sn=adSeen(),n=ADC.filter(c=>sn[c.id]).length,q=DB.adq||{};
+  return`<div class="adv">`+head(`${I("android","🤖")} Android Studio`)+
+  `<div class="adhero"><div class="adhi">${aScene("ide")}</div><p>Aprende a crear apps Android desde cero: instalar Android Studio, usar su ventana, programar en <b>Kotlin</b>, diseñar pantallas con <b>Jetpack Compose</b>, probar en tu teléfono, <b>crear el icono</b> y publicar en Google Play.</p>
+   <div class="adbar"><i style="width:${n/ADC.length*100}%"></i></div><small>${n} de ${ADC.length} capítulos leídos</small></div>
+  <button class="cybig" data-a="adqs"><span class="cybi">❓</span><span><b>Preguntas</b><small>${ADQ.length} preguntas con explicación, por capítulo o mezcladas.</small></span><em class="chev"></em></button>
+  <button class="cybig" data-a="adch" data-id="icono"><span class="cybi">🎯</span><span><b>Diseñador de iconos</b><small>Crea el icono de tu app, mira cómo queda con cada forma y descárgalo para Android Studio y Google Play.</small></span><em class="chev"></em></button>
+  <div class="sec">Capítulos</div>`+ADC.map((c,i)=>`<button class="adrow" data-a="adch" data-id="${c.id}"><span class="adn" style="--cc:${c.c}">${c.ic}</span><span class="slrt"><b>${i+1}. ${esc(c.t)}</b><small>${esc(c.d)}${q[c.id]!=null?` · Preguntas: ${q[c.id]}%`:""}</small></span>${sn[c.id]?`<em class="sldone">✓</em>`:`<em class="chev"></em>`}</button>`).join("")+`</div>`};
+V.andc=v=>{const c=adById(v.id);if(!c)return V.andr();const sn=adSeen();if(!sn[c.id]){sn[c.id]=1;save()}
+  const i=ADC.indexOf(c),nx=ADC[i+1],nq=ADQ.filter(q=>q[0]===c.id).length;
+  return`<div class="adv">`+head(`${c.ic} ${esc(c.t)}`)+`<div class="tag" style="--lv:${c.c}">Capítulo ${i+1} de ${ADC.length}</div>`+c.b.map(adBlock).join("")+
+  (nq?`<button class="btn full" style="--lv:${c.c};margin-top:14px" data-a="adqcat" data-c="${c.id}">❓ Practicar ${nq} preguntas de este capítulo</button>`:"")+
+  (nx?`<button class="adnext" data-a="adch" data-id="${nx.id}"><small>Siguiente capítulo</small><b>${nx.ic} ${esc(nx.t)}</b><em class="chev"></em></button>`:`<button class="btn ghost full" style="margin-top:10px" data-a="adqcat" data-c="mix">🔀 Repasar con preguntas de toda la guía</button>`)+`</div>`};
+V.andq=()=>{const d=DB.adq||{};
+  return`<div class="adv">`+head(`❓ Preguntas de Android Studio`)+`<p class="muted">Cada ronda trae hasta 10 preguntas con su explicación.</p>
+  <button class="btn full" data-a="adqcat" data-c="mix">🔀 Mezcla de toda la guía · 10 preguntas</button><div class="sec">Por capítulo</div>`+
+  ADC.filter(c=>ADQ.some(q=>q[0]===c.id)).map(c=>{const n=ADQ.filter(q=>q[0]===c.id).length,p=d[c.id];
+    return`<button class="adrow" data-a="adqcat" data-c="${c.id}"><span class="adn" style="--cc:${c.c}">${c.ic}</span><span class="slrt"><b>${esc(c.t)}</b><small>${n} preguntas${p!=null?` · Mejor resultado: ${p}%`:""}</small></span>${p!=null?`<em class="synp ${p===100?"ok":""}">${p===100?"✓":p+"%"}</em>`:`<em class="chev"></em>`}</button>`}).join("")+`</div>`};
+/* ---- Diseñador de iconos adaptables ---- */
+const ADIE=["🚀","🧠","⭐","🎮","📚","💪","🎵","🐱","⚡","🌱","🔥","♟️","🦷","🏀","📷","💬"];
+const ADIC=["#3ddc84","#3574f0","#7c3aed","#ec4899","#ef4444","#f59e0b","#facc15","#14b8a6","#0f172a","#ffffff"];
+const ADIS=[["c","Círculo"],["q","Squircle"],["r","Redondeado"],["g","Gota"]];
+const adIco=()=>DB.adico||(DB.adico={e:"🚀",t:"",fg:"#ffffff",bg:"#3ddc84",gr:1,sh:"c",sz:100,gd:1});
+const adShape=(k)=>k==="c"?`<circle cx="54" cy="54" r="36"/>`:k==="q"?`<path d="M54 18C80 18 90 28 90 54S80 90 54 90 18 80 18 54 28 18 54 18Z"/>`:k==="r"?`<rect x="18" y="18" width="72" height="72" rx="15"/>`:`<path d="M54 18H72Q90 18 90 36V54Q90 90 54 90Q18 90 18 54Q18 18 54 18Z"/>`;
+let ADUID=0;
+function adIcoSvg(o,sh,opt){const id="adi"+(++ADUID),full=opt&&opt.full,gd=opt&&opt.guides;
+  const sym=o.t?`<text x="54" y="${54+o.sz*.13}" font-size="${o.sz*.36}" font-weight="800" text-anchor="middle" fill="${o.fg}" font-family="system-ui,sans-serif">${esc(o.t)}</text>`:`<text x="54" y="${54+o.sz*.135}" font-size="${o.sz*.38}" text-anchor="middle">${o.e}</text>`;
+  const bg=`<defs><linearGradient id="${id}g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${o.bg}"/><stop offset="1" stop-color="${o.gr?adShade(o.bg,-.28):o.bg}"/></linearGradient>${full?"":`<clipPath id="${id}c">${adShape(sh)}</clipPath>`}</defs>`;
+  const body=`<rect width="108" height="108" fill="url(#${id}g)"/>${sym}`;
+  const guides=gd?`<rect x="18" y="18" width="72" height="72" fill="none" stroke="#fff" stroke-opacity=".7" stroke-dasharray="2 2" stroke-width=".7"/><circle cx="54" cy="54" r="33" fill="none" stroke="#f59e0b" stroke-width="1"/>`:"";
+  return`<svg class="adico" viewBox="${full?"0 0 108 108":"18 18 72 72"}" role="img" aria-label="Icono">${bg}${full?body+guides:`<g clip-path="url(#${id}c)">${body}</g>`}</svg>`}
+function adShade(h,f){const n=parseInt(h.slice(1),16);let r=n>>16,g=n>>8&255,b=n&255;const t=f<0?0:255,p=Math.abs(f);r=Math.round((t-r)*p+r);g=Math.round((t-g)*p+g);b=Math.round((t-b)*p+b);return"#"+((1<<24)|(r<<16)|(g<<8)|b).toString(16).slice(1)}
+function adIconTool(){const o=adIco();
+  return`<div class="adit" id="adit"><div class="aditp"><div class="aditl">${adIcoSvg(o,o.sh,{full:1,guides:o.gd})}<small>Capa completa (108 dp)${o.gd?" · guías":""}</small></div>
+   <div class="aditr">${ADIS.map(([k,n])=>`<button class="adsh ${o.sh===k?"on":""}" data-a="adish" data-s="${k}">${adIcoSvg(o,k)}<small>${n}</small></button>`).join("")}</div></div>
+  <div class="adhome"><div class="adhg">${["📞","💬","📷",null,"🎵","🗺️"].map(e=>e?`<span class="adha"><span class="adhi2">${e}</span><small>App</small></span>`:`<span class="adha me">${adIcoSvg(o,o.sh)}<small>Mi app</small></span>`).join("")}</div></div>
+  <div class="adctl"><b>Símbolo</b><div class="adem">${ADIE.map(e=>`<button class="${!o.t&&o.e===e?"on":""}" data-a="adie" data-e="${e}">${e}</button>`).join("")}</div>
+   <label class="adtx"><span>o escribe 1–2 letras</span><input id="aditx" maxlength="2" value="${esc(o.t)}" placeholder="BM" autocomplete="off"></label>
+   <b>Color de fondo</b><div class="adcol">${ADIC.map(c=>`<button style="--c:${c}" class="${o.bg===c?"on":""}" data-a="adibg" data-c="${c}" aria-label="Color ${c}"></button>`).join("")}<label class="adcc" style="--c:${o.bg}"><input type="color" id="adibgc" value="${o.bg}" aria-label="Otro color"></label></div>
+   ${o.t?`<b>Color de las letras</b><div class="adcol">${["#ffffff","#0f172a","#facc15","#3ddc84"].map(c=>`<button style="--c:${c}" class="${o.fg===c?"on":""}" data-a="adifg" data-c="${c}"></button>`).join("")}</div>`:""}
+   <b>Tamaño del símbolo</b><input type="range" id="adisz" min="60" max="150" value="${o.sz}" aria-label="Tamaño del símbolo">
+   <div class="chips"><button class="chip ${o.gr?"on":""}" data-a="adigr">Degradado</button><button class="chip ${o.gd?"on":""}" data-a="adigd">Ver zona segura</button></div>
+   ${o.sz>118?`<p class="adwarn">⚠️ El símbolo se sale de la zona segura (círculo naranja): algunos teléfonos lo cortarán.</p>`:""}
+   <div class="adhex">Fondo: <code>${o.bg}</code>${o.gr?` → <code>${adShade(o.bg,-.28)}</code>`:""}</div></div>
+  <div class="addl"><button class="btn" style="--lv:#3ddc84" data-a="adidl" data-k="play">⬇ Icono Google Play (512 px)</button><button class="btn ghost" data-a="adidl" data-k="fg">⬇ Capa frontal (432 px)</button></div>
+  <p class="muted adnote">La <b>capa frontal</b> es un PNG transparente con solo tu símbolo: úsala en Image Asset Studio (Foreground Layer → Image) y pon el color de fondo en Background Layer.</p></div>`}
+function adIcoPng(k){const o=adIco(),N=k==="play"?512:432,c=document.createElement("canvas");c.width=c.height=N;const x=c.getContext("2d"),s=N/108;
+  if(k==="play"){const g=x.createLinearGradient(0,0,N,N);g.addColorStop(0,o.bg);g.addColorStop(1,o.gr?adShade(o.bg,-.28):o.bg);x.fillStyle=g;x.fillRect(0,0,N,N)}
+  x.textAlign="center";x.textBaseline="alphabetic";
+  const sc=k==="play"?108/72:1;/* en Google Play se ve la capa entera: escalamos como la zona visible */
+  if(o.t){x.fillStyle=o.fg;x.font=`800 ${o.sz*.36*s*sc}px system-ui,sans-serif`;x.fillText(o.t,N/2,N/2+o.sz*.13*s*sc)}
+  else{x.font=`${o.sz*.38*s*sc}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`;x.fillText(o.e,N/2,N/2+o.sz*.135*s*sc)}
+  return c.toDataURL("image/png")}
+function adIcoRefresh(){const el=$("#adit");if(el)el.outerHTML=adIconTool();adIcoBind()}
+function adIcoBind(){const t=$("#aditx"),z=$("#adisz"),c=$("#adibgc");
+  if(t)t.oninput=()=>{const o=adIco();o.t=t.value.trim().toUpperCase().slice(0,2);save();const p=t.selectionStart;adIcoRefresh();const n=$("#aditx");if(n){n.focus();try{n.setSelectionRange(p,p)}catch(e){}}};
+  if(z)z.onchange=z.oninput=()=>{adIco().sz=+z.value;save();clearTimeout(adIcoBind.tm);adIcoBind.tm=setTimeout(()=>{adIcoRefresh();const n=$("#adisz");n&&n.focus()},60)};
+  if(c)c.onchange=()=>{adIco().bg=c.value;save();adIcoRefresh()}}
+AFTER.andc=()=>adIcoBind();
+Object.assign(PARENT,{andr:"hubLang",andc:"andr",andq:"andr"});
+Object.assign(A,{
+  andr(){go({v:"andr"})},adch(d){SND.play("tap");go({v:"andc",id:d.id})},adqs(){go({v:"andq"})},
+  adqcat(d){start({adq:d.c})},
+  adzoom(d){$("#modal").innerHTML=`<div class="modal adz" data-a="closem"><div><div class="bar"><h2>🔍 Ampliado</h2><button class="ib" data-a="closem" aria-label="Cerrar">✕</button></div><div class="adzw">${aScene(d.id)}</div><p class="muted">Desliza hacia los lados para recorrer la imagen.</p></div></div>`},
+  adcopy(d,el){const pre=el&&el.closest(".adcode").querySelector("pre"),t=pre?[...pre.querySelectorAll(".ln")].map(l=>" ".repeat(Math.max(0,parseInt(l.style.paddingLeft)-2))+l.textContent).join("\n"):"";
+    (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast("Código copiado"),()=>toast("No se pudo copiar"))},
+  adie(d){const o=adIco();o.e=d.e;o.t="";save();adIcoRefresh()},adibg(d){adIco().bg=d.c;save();adIcoRefresh()},adifg(d){adIco().fg=d.c;save();adIcoRefresh()},
+  adish(d){adIco().sh=d.s;save();adIcoRefresh()},adigr(){const o=adIco();o.gr=o.gr?0:1;save();adIcoRefresh()},adigd(){const o=adIco();o.gd=o.gd?0:1;save();adIcoRefresh()},
+  adidl(d){const a=document.createElement("a");a.href=adIcoPng(d.k);a.download=d.k==="play"?"icono_google_play_512.png":"ic_launcher_foreground_432.png";document.body.appendChild(a);a.click();a.remove();toast("Descargando el PNG…")}});
+/* ---- Preguntas con el motor de la app ---- */
+MODS.andr={n:"Android Studio",ic:"🤖",bg:"#3ddc8433",d:"",subs:[]};
+function adBuild(c){const k=c.adq;let pool;
+  if(k==="mix"){const by=shuf(ADC.map(ch=>shuf(ADQ.filter(q=>q[0]===ch.id))).filter(g=>g.length));pool=[];for(let r=0;pool.length<10;r++){let any=0;by.forEach(g=>{if(g[r]&&pool.length<10){pool.push(g[r]);any=1}});if(!any)break}}
+  else pool=shuf(ADQ.filter(q=>q[0]===k)).slice(0,10);
+  return shuf(pool).map(([ch,q,a,w,e,code])=>{const C=adById(ch);return{m:"andr",s:ch,l:0,k:"mc",tg:`Android Studio · ${C.t}`,q,c:code||"",hl:code?"kotlin":"",o:[a,...w],a,e}})}
+build=(f=>function(c){return c&&c.adq?adBuild(c):f.apply(this,arguments)})(build);
+{const f=AFTER.res;AFTER.res=v=>{f&&f(v);const c=S&&S.cfg;
+  if(c&&c.adq&&c.adq!=="mix"&&!S.adSaved){S.adSaved=1;const n=S.res.length,k=S.res.filter(r=>r.ok).length;
+    DB.adq=DB.adq||{};DB.adq[c.adq]=Math.max(DB.adq[c.adq]||0,Math.round(k/n*100));save()}}}
+{const p=PARENT.play,r=PARENT.res;PARENT.play=v=>S&&S.cfg&&S.cfg.adq?"andq":typeof p==="function"?p(v):p;PARENT.res=v=>S&&S.cfg&&S.cfg.adq?"andq":typeof r==="function"?r(v):r}
+/* ---- Menú: Android Studio disponible en Tecnología y en Variados IDE ---- */
+HICO.andr="android";
+A.hgo=(f=>function(d){if(d.m==="andr")return go({v:"andr"});return f.apply(this,arguments)})(A.hgo);
+{const sec=HUB.hubLang.sec.find(s=>/Tecnolog/.test(s[0]));if(sec){const row=["andr","","android","🤖","Android Studio","Crea apps Android: Kotlin, Jetpack Compose, ejecutar en tu móvil, diseñar el icono y publicar. Con dibujos y preguntas."];
+  const i=sec[1].findIndex(r=>r[0]==="cyb");sec[1].splice(i>=0?i+1:0,0,row);
+  const ide=sec[1].find(r=>r[2]==="ide");if(ide){ide[0]="idel";ide[5]="Android Studio ya disponible. NetBeans y más, próximamente."}}}
+HICO.idel="ide";A.hgo=(f=>function(d){if(d.m==="idel")return go({v:"soonl",s:"ide"});return f.apply(this,arguments)})(A.hgo);
+V.soonl=(f=>function(v){const h=f.apply(this,arguments);if(v.s&&v.s!=="ide")return h;
+  return h.replace(/<button class="hrow" data-a="soon">(<span class="hic">(?:(?!<\/span>).)*?<\/span><span class="ht"><b>Android Studio<\/b>.*?)<em class="tst soon">Próximamente<\/em>/s,'<button class="hrow" data-a="andr">$1')})(V.soonl);
+/* ==/ANDROID== */
 render();
 </script>
 </body>
