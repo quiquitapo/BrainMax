@@ -1235,6 +1235,46 @@ html.pro .t-salud{--tint:rgba(229,138,75,.17)}
 .adzw{overflow-x:auto;padding:6px 12px 8px;-webkit-overflow-scrolling:touch}.adzw .asw{width:860px;max-width:none}
 .modal.adz p{text-align:center;font-size:12.5px;margin:4px 12px 0}
 /* ==/ANDROID-CSS== */
+/* ==ELEC-CSS== */
+/* ============ Electrónica ============ */
+.eblink{animation:eblk 1.6s steps(1) infinite}.eblink2{animation:eblk 1.2s steps(1) infinite .3s}.eblink3{animation:eblk3 1s steps(1) infinite}
+@keyframes eblk{0%{opacity:.75}50%{opacity:0}}@keyframes eblk3{0%{opacity:1}50%{opacity:.15}}
+.edim{animation:edim 3s ease-in-out infinite}@keyframes edim{0%,100%{opacity:.05}50%{opacity:.85}}
+.eknob{animation:eknob 3s ease-in-out infinite;transform-origin:176px 59px;transform-box:view-box}@keyframes eknob{0%,100%{transform:rotate(-130deg)}50%{transform:rotate(130deg)}}
+.eservo{animation:eservo 3s ease-in-out infinite;transform-origin:290px 66px;transform-box:view-box}@keyframes eservo{0%,15%{transform:rotate(-80deg)}45%,60%{transform:rotate(0)}90%,100%{transform:rotate(80deg)}}
+.ewave path{animation:ewave 1.4s ease-out infinite;opacity:0}@keyframes ewave{0%{opacity:0}20%{opacity:1}100%{opacity:0}}
+.ebbhi{animation:ebb 2s ease-in-out infinite}@keyframes ebb{0%,100%{opacity:1}50%{opacity:.35}}
+.epress{animation:epress 1.2s ease-in-out infinite;transform-origin:162px 52px;transform-box:view-box}@keyframes epress{0%,100%{transform:scale(1)}50%{transform:scale(.92)}}
+[data-anim="off"] .asc *{animation:none!important}
+.egbig{display:flex;flex-direction:column;width:100%;text-align:left;margin-bottom:12px;border-radius:20px;overflow:hidden;background:var(--surface);border:1px solid var(--line);padding:0}
+.egbig:active{transform:scale(.985)}
+.egbt{display:block;background:var(--surface2);border-bottom:3px solid var(--cc)}.egbt .asw{border-radius:0}
+.egbx{display:block;padding:12px 14px 14px}.egbx b{display:block;font-size:18px;margin-bottom:4px}.egbx small{display:block;color:var(--muted);font-size:13.5px;line-height:1.45}
+.egbx em{display:inline-block;font-style:normal;font-size:12px;font-weight:700;margin-top:8px;padding:4px 10px;border-radius:99px;background:color-mix(in srgb,var(--cc) 20%,var(--surface2))}
+.egt{padding:12px;border-radius:18px;background:var(--surface);border:1px solid var(--line);margin-bottom:14px}
+.egrow{margin-bottom:10px}.egrow>b{display:block;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px}
+.egrow .chips{gap:6px}.egrow .chip{font-size:13px;padding:7px 11px}
+.egdot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:0;box-shadow:0 0 0 1px rgba(0,0,0,.25)}
+.egres{text-align:center;padding:12px;border-radius:14px;background:var(--surface2);margin:4px 0 8px}
+.egres.bad{text-align:left}.egres p{margin:8px 0 0;font-size:13.5px;line-height:1.5;text-align:left}
+.egf{font-size:13.5px;color:var(--muted);margin-bottom:6px}.egf b{color:var(--text);font-size:15px}
+.ersv{display:block;width:60%;max-width:220px;margin:6px auto}.ersv.big{width:75%}
+.egrv{font-size:17px;margin-top:2px}.egres small{display:block;color:var(--muted);font-size:12.5px;margin-top:3px}
+.egwarn{font-size:13px;color:#f59e0b;line-height:1.45;margin:6px 2px}
+.egnote{font-size:12.5px;line-height:1.5;margin:8px 2px 0}
+#egbr{width:100%;accent-color:var(--accent);margin:4px 0 10px}
+.egcom{gap:6px;margin-bottom:10px}.egcom .chip{font-size:12.5px;padding:6px 10px}
+.egcode{display:grid;grid-template-columns:repeat(3,1fr);gap:5px 8px;font-size:12px}
+.egcode span,.egleg span{display:flex;align-items:center;gap:6px}.egcode i,.egleg i{width:14px;height:10px;border-radius:2px;flex:none;box-shadow:0 0 0 1px rgba(0,0,0,.2)}
+.egpw{display:flex;flex-direction:column;gap:10px}
+.egpsv{width:100%;max-width:310px;margin:0 auto;display:block}
+.egpn{cursor:pointer}.egpn:hover circle{stroke:var(--text)}
+.egpi{position:sticky;top:6px;z-index:2;display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center;padding:10px 12px;border-radius:14px;background:var(--surface2);box-shadow:0 6px 16px rgba(0,0,0,.25)}.egpi>p,.egpi>code{grid-column:1/-1}
+.egpn1{grid-row:span 2;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:16px;background:var(--pc);color:#111}
+.egpi b{display:block;font-size:15px}.egpi small{display:block;color:var(--muted);font-size:12px;margin:2px 0 0}.egpi p{margin:8px 0 6px;font-size:13px;line-height:1.45}
+.egpi code{display:inline-block;font:12px ui-monospace,Menlo,Consolas,monospace;padding:3px 6px;border-radius:6px;background:var(--surface)}
+.egleg{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:11.5px;margin-top:10px}
+/* ==/ELEC-CSS== */
 </style>
 </head>
 <body>
@@ -8237,6 +8277,679 @@ HICO.idel="ide";A.hgo=(f=>function(d){if(d.m==="idel")return go({v:"soonl",s:"id
 V.soonl=(f=>function(v){const h=f.apply(this,arguments);if(v.s&&v.s!=="ide")return h;
   return h.replace(/<button class="hrow" data-a="soon">(<span class="hic">(?:(?!<\/span>).)*?<\/span><span class="ht"><b>Android Studio<\/b>.*?)<em class="tst soon">Próximamente<\/em>/s,'<button class="hrow" data-a="andr">$1')})(V.soonl);
 /* ==/ANDROID== */
+/* ==ELEC== */
+/* ============ Electrónica: Arduino y Raspberry Pi ============ */
+/* ---- Dibujos (placas y circuitos simplificados) ---- */
+const EK={cpp:new Set("void int float double bool boolean char long unsigned const if else for while do return true false byte static switch case break".split(" ")),
+  py:new Set("from import def if else elif for while in return True False None and or not as with try except class print".split(" ")),
+  hw:new Set("HIGH LOW INPUT OUTPUT INPUT_PULLUP LED_BUILTIN".split(" "))};
+function eTok(l,kw){const py=kw===EK.py;if(py?/^\s*#/.test(l):/^\s*(\/\/|#include|#define)/.test(l))return`<tspan fill="${/^\s*#(include|define)/.test(l)&&!py?AK.kw:AK.cm}">${aE(l)}</tspan>`;
+  let o="",m,re=/(".*?"|'.*?')|(\b\d+(?:\.\d+)?\b)|([A-Za-z_]\w*)(\s*\()?|(\/\/.*$|#.*$)|([^"'A-Za-z_\d\/#]+|\/|#)/g;
+  while((m=re.exec(l))){if(m[1])o+=`<tspan fill="${AK.st}">${aE(m[1])}</tspan>`;else if(m[2])o+=`<tspan fill="${AK.nu}">${m[2]}</tspan>`;
+    else if(m[3]){const w=m[3];o+=(kw.has(w)?`<tspan fill="${AK.kw}">${w}</tspan>`:EK.hw.has(w)?`<tspan fill="${AK.ty}">${w}</tspan>`:m[4]?`<tspan fill="${AK.fn}">${w}</tspan>`:/^[A-Z]/.test(w)?`<tspan fill="${AK.tx}">${w}</tspan>`:`<tspan fill="#bcbec4">${w}</tspan>`)+aE(m[4]||"")}
+    else if(m[5])o+=`<tspan fill="${AK.cm}">${aE(m[5])}</tspan>`;else o+=aE(m[6]||"")}return o}
+const eSvg=(w,h,inner,lab,dark)=>`<svg class="asc ${dark?"":"light"}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${aE(lab||"")}">${inner}</svg>`;
+const eL=(x,y,t,o)=>`<text x="${x}" y="${y}" font-size="${(o&&o.s)||6.4}" fill="${(o&&o.c)||"var(--text)"}"${o&&o.a?` text-anchor="${o.a}"`:""}${o&&o.b?` font-weight="700"`:""}${o&&o.r?` transform="rotate(${o.r} ${x} ${y})"`:""}>${aE(t)}</text>`;
+const eW=(d,c,w)=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w||2.4}" stroke-linecap="round" stroke-linejoin="round"/>`;
+/* resistencia horizontal centrada en (x,y) con bandas */
+const eRes=(x,y,bands)=>`<g><path d="M${x-22} ${y}H${x-11}M${x+11} ${y}H${x+22}" stroke="#a7a9ac" stroke-width="1.4"/><rect x="${x-12}" y="${y-4.2}" width="24" height="8.4" rx="3.6" fill="#e9d6ae" stroke="#b79f73" stroke-width=".7"/>${(bands||["#d33","#d33","#7a4a24","#c9a227"]).map((c,i)=>`<rect x="${x-8+i*4.4+(i===3?2.4:0)}" y="${y-4.2}" width="2" height="8.4" fill="${c}"/>`).join("")}</g>`;
+/* LED vertical: cúpula arriba, patas abajo (ánodo = pata larga a la izquierda) */
+const eLed=(x,y,c,cls)=>`<g><path d="M${x-2.4} ${y+6}V${y+24}M${x+2.4} ${y+6}V${y+19}" stroke="#a7a9ac" stroke-width="1.4"/><path d="M${x-6} ${y+6}V${y-3}A6 6 0 0 1 ${x+6} ${y-3}V${y+6}Z" fill="${c}" opacity=".9"/><rect x="${x-7}" y="${y+5}" width="14" height="2.4" rx="1" fill="${c}"/><circle cx="${x}" cy="${y-1}" r="9" fill="${c}" class="${cls||""}" opacity="0"/></g>`;
+/* cabecera de pines de un Arduino (bloque simplificado) */
+const eArd=(x,y,pins)=>`<g><rect x="${x}" y="${y}" width="74" height="${16+pins.length*14}" rx="5" fill="#0a7d86" stroke="#06585e"/><text x="${x+37}" y="${y+11}" font-size="6.6" text-anchor="middle" fill="#e6fbfc" font-weight="700">Arduino UNO</text>${pins.map((p,i)=>`<rect x="${x+60}" y="${y+16+i*14}" width="10" height="9" rx="1" fill="#1b1b1b"/><circle cx="${x+65}" cy="${y+20.5+i*14}" r="1.8" fill="#888"/><text x="${x+56}" y="${y+23+i*14}" font-size="6.2" text-anchor="end" fill="#e6fbfc" font-weight="700">${p}</text>`).join("")}</g>`;
+const ePin=(x,y,i)=>[x+65,y+20.5+i*14];
+const ESC={
+ ohm:()=>eSvg(360,130,`<g transform="translate(70 10)"><path d="M60 6L118 106H2Z" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/><path d="M20 72H100M60 72V106" stroke="var(--accent)" stroke-width="1.6"/>
+   <text x="60" y="56" font-size="26" font-weight="800" text-anchor="middle" fill="var(--text)">V</text><text x="35" y="98" font-size="20" font-weight="800" text-anchor="middle" fill="#38bdf8">I</text><text x="85" y="98" font-size="20" font-weight="800" text-anchor="middle" fill="#f59e0b">R</text></g>
+   ${eL(206,34,"V = I × R",{s:14,b:1})}${eL(206,54,"Voltaje (voltios, V): el «empuje»",{s:7})}${eL(206,68,"Corriente (amperios, A): cuánta",{s:7,c:"#38bdf8"})}${eL(206,78,"electricidad pasa",{s:7,c:"#38bdf8"})}${eL(206,92,"Resistencia (ohmios, Ω): cuánto",{s:7,c:"#f59e0b"})}${eL(206,102,"frena el paso",{s:7,c:"#f59e0b"})}${eL(206,120,"Tapa la letra que buscas: I = V ÷ R",{s:6.4,c:"var(--muted)"})}`,"Ley de Ohm"),
+ ledpol:()=>eSvg(360,140,`<g transform="translate(96 22) scale(2.4)">${eLed(10,10,"#ef4444")}</g>
+   ${eW("M114 88H88",'var(--muted)',1)}${eL(84,86,"Pata larga",{a:"end",s:6.6,b:1})}${eL(84,95,"ánodo (+)",{a:"end",s:6.4,c:"#ef4444"})}
+   ${eW("M132 76H150",'var(--muted)',1)}${eL(153,74,"Pata corta",{s:6.6,b:1})}${eL(153,83,"cátodo (−)",{s:6.4,c:"#38bdf8"})}${eL(153,92,"(borde plano)",{s:6,c:"var(--muted)"})}
+   <g transform="translate(248 40)">${eW("M0 30H30M60 30H90","var(--text)",1.6)}<path d="M30 14L30 46L58 30Z" fill="none" stroke="var(--text)" stroke-width="1.6"/><path d="M58 14V46" stroke="var(--text)" stroke-width="1.8"/><path d="M44 8l8-8M50 12l8-8M52 0h-4M52 0v4M58 4h-4M58 4v4" stroke="#f59e0b" stroke-width="1.2" fill="none"/>
+   ${eL(0,22,"+",{s:10,b:1,c:"#ef4444"})}${eL(84,22,"−",{s:10,b:1,c:"#38bdf8"})}${eL(45,66,"Símbolo en un esquema",{s:6.4,a:"middle",c:"var(--muted)"})}${eL(45,76,"(la corriente va en la flecha)",{s:6,a:"middle",c:"var(--muted)"})}</g>`,"Polaridad del LED"),
+ bb:()=>{let s=`<rect x="14" y="10" width="332" height="128" rx="6" fill="#f4f1ea" stroke="#d6d0c2"/>`;
+  const col=i=>34+i*10.4;
+  for(const [y,c] of [[18,"#ef4444"],[24,"#38bdf8"],[124,"#ef4444"],[130,"#38bdf8"]])s+=`<path d="M26 ${y-3.4}H334" stroke="${c}" stroke-width=".8" opacity=".8"/>`+Array.from({length:28},(_,i)=>`<rect x="${col(i)-1.6}" y="${y-1.6}" width="3.2" height="3.2" fill="#3b3b3b"/>`).join("");
+  s+=`<rect x="14" y="76" width="332" height="5" fill="#e6e1d6"/>`;
+  for(let r=0;r<10;r++){const y=r<5?40+r*7.4:86+(r-5)*7.4;s+=Array.from({length:30},(_,i)=>`<rect x="${col(i)-1.6}" y="${y-1.6}" width="3.2" height="3.2" fill="#3b3b3b"/>`).join("")}
+  s+=`<rect x="${col(5)-4}" y="35" width="8" height="35" rx="3" class="ebbhi" fill="none" stroke="#16a34a" stroke-width="2"/><rect x="26" y="13" width="300" height="9" rx="3" class="ebbhi" fill="none" stroke="#ef4444" stroke-width="2"/>`;
+  s+=eW(`M${col(5)} 30V30`,"#16a34a",1);
+  return eSvg(360,186,s+eL(col(5)+8,152,"",{})+`<path d="M${col(5)} 72L${col(5)+40} 152" stroke="#16a34a" stroke-width="1"/><path d="M200 22L220 152" stroke="#ef4444" stroke-width="1"/><path d="M180 78L180 152" stroke="var(--muted)" stroke-width="1" stroke-dasharray="2 2"/>`+
+   eL(14,162,"Cada columna de 5 agujeros",{s:6.6,b:1,c:"#16a34a"})+eL(14,171,"está conectada por dentro",{s:6.4,c:"#16a34a"})+eL(130,162,"El canal central separa",{s:6.6,b:1})+eL(130,171,"las dos mitades",{s:6.4})+eL(240,162,"Rieles + y −: toda la",{s:6.6,b:1,c:"#ef4444"})+eL(240,171,"fila está conectada",{s:6.4,c:"#ef4444"}),"Protoboard")},
+ board:()=>{const pins=(x,y,n,lab,up)=>{let s=`<rect x="${x-3}" y="${y-4}" width="${n*8.6+1}" height="9" rx="1" fill="#1b1b1b"/>`;for(let i=0;i<n;i++)s+=`<rect x="${x+i*8.6-1.4}" y="${y-1.4}" width="2.8" height="2.8" fill="#666"/>`+(lab[i]?`<text x="${x+i*8.6+1.6}" y="${up?y-7:y+9}" font-size="4.4" fill="#e6fbfc" transform="rotate(-90 ${x+i*8.6+1.6} ${up?y-7:y+9})" text-anchor="${up?"start":"end"}">${lab[i]}</text>`:"");return s};
+  return eSvg(360,232,`<rect x="40" y="24" width="282" height="190" rx="9" fill="#0a7d86" stroke="#06585e" stroke-width="1.5"/>
+   <rect x="24" y="44" width="48" height="40" rx="2" fill="#c9ccd1" stroke="#8d9096"/><rect x="30" y="52" width="26" height="24" fill="#9ea1a7"/>
+   <rect x="26" y="150" width="46" height="38" rx="3" fill="#232323"/><circle cx="44" cy="169" r="7" fill="#111" stroke="#555"/>
+   <rect x="80" y="30" width="14" height="14" rx="2" fill="#c9ccd1"/><circle cx="87" cy="37" r="4.2" fill="#c0392b"/>
+   <rect x="92" y="96" width="22" height="22" fill="#1b1b1b"/><rect x="104" y="128" width="16" height="7" rx="3" fill="#c9ccd1"/>
+   ${pins(140,36,10,["SCL","SDA","AREF","GND","13","12","~11","~10","~9","8"],0)}${pins(240,36,8,["7","~6","~5","4","~3","2","TX 1","RX 0"],0)}
+   ${pins(148,204,8,["","IOREF","RESET","3.3V","5V","GND","GND","VIN"],1)}${pins(240,204,6,["A0","A1","A2","A3","A4","A5"],1)}
+   <rect x="170" y="120" width="132" height="28" rx="2" fill="#1b1b1b"/>${Array.from({length:14},(_,i)=>`<rect x="${175+i*9}" y="116" width="3" height="4" fill="#bbb"/><rect x="${175+i*9}" y="148" width="3" height="4" fill="#bbb"/>`).join("")}<text x="236" y="137" font-size="7.4" text-anchor="middle" fill="#ddd">ATmega328P</text>
+   <rect x="128" y="64" width="6" height="4" fill="#facc15"/><text x="137" y="68" font-size="4.6" fill="#e6fbfc">L</text><rect x="128" y="74" width="6" height="4" fill="#fbbf24" opacity=".7"/><text x="137" y="78" font-size="4.6" fill="#e6fbfc">TX</text><rect x="128" y="84" width="6" height="4" fill="#fbbf24" opacity=".7"/><text x="137" y="88" font-size="4.6" fill="#e6fbfc">RX</text>
+   <rect x="296" y="78" width="6" height="4" fill="#4ade80"/><text x="296" y="74" font-size="4.6" fill="#e6fbfc">ON</text><text x="250" y="96" font-size="15" font-weight="800" fill="#e6fbfc" opacity=".9">UNO</text>
+   ${aCo(1,22,40)}${aCo(2,22,148)}${aCo(3,186,20)}${aCo(4,212,52)}${aCo(5,262,226)}${aCo(6,190,226)}${aCo(7,236,164)}${aCo(8,87,22)}${aCo(9,122,58)}`,"Placa Arduino UNO",1)},
+ ide:()=>{const code=`void setup() {
+  pinMode(LED_BUILTIN, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(LED_BUILTIN, HIGH);  // enciende
+  delay(1000);                      // espera 1 s
+  digitalWrite(LED_BUILTIN, LOW);   // apaga
+  delay(1000);
+}`.split("\n");
+  return aWin(360,200,aR(.5,.5,359,22,"#17a1a5",{r:6})+aR(.5,14,359,9,"#17a1a5")+[["✓",14],["→",34],["⏵",54]].map(([t,x],i)=>`<circle cx="${x}" cy="11.5" r="7" fill="${i===1?"#e6fbfc":"#0f6e71"}"/>`+aT(x,14.4,t,{s:8,a:"middle",b:1,c:i===1?"#0f6e71":"#e6fbfc"})).join("")+
+   aR(72,5,104,13,"#e6fbfc",{r:3})+aT(78,13.6,"🔌 Arduino Uno · COM3  ▾",{s:6,c:"#0f3b3c"})+`<circle cx="330" cy="11.5" r="6.4" fill="#0f6e71"/><circle cx="347" cy="11.5" r="6.4" fill="#0f6e71"/>`+aT(330,14,"〰",{s:6,a:"middle",c:"#e6fbfc"})+aT(347,14.4,"🔍",{s:6,a:"middle"})+
+   aR(0,23,18,160,"#2b2d30")+["📁","▦","📚","🐞","🔎"].map((e,i)=>aT(9,38+i*16,e,{s:7,a:"middle"})).join("")+aR(18,23,342,10,AK.pn)+aR(18,23,58,10,AK.bg)+aT(24,30.4,"Blink.ino",{s:5.6})+
+   code.map((l,i)=>aT(24,44+i*8,String(i+1),{s:4.6,c:"#4b5059",m:1})+`<text x="36" y="${44+i*8}" font-size="5.6" fill="#bcbec4" class="amono" xml:space="preserve">${eTok(l,EK.cpp)}</text>`).join("")+
+   aR(18,128,342,55,AK.pn)+aT(24,137,"Output   Serial Monitor",{s:5.6,c:AK.mu})+aT(24,149,"El sketch usa 924 bytes (2%) del espacio de almacenamiento de programa.",{s:5.2,c:"#bcbec4",m:1})+aT(24,158,"Las variables globales usan 9 bytes (0%) de la memoria dinámica.",{s:5.2,c:"#bcbec4",m:1})+aT(24,170,"✓ Done uploading.",{s:5.6,c:AK.gr,b:1})+
+   aR(.5,183,359,16.5,"#17a1a5",{r:6})+aR(.5,183,359,6,"#17a1a5")+aT(352,194,"Ln 6, Col 30   Arduino Uno en COM3",{s:5.2,a:"end",c:"#e6fbfc"})+
+   aCo(1,21,5)+aCo(2,41,5)+aCo(3,180,8)+aCo(4,347,26)+aCo(5,15,64)+aCo(6,120,137),"Arduino IDE")},
+ blink:()=>{const A=eArd(16,30,["13","GND"]),[x1,y1]=ePin(16,30,0),[x2,y2]=ePin(16,30,1);
+  return eSvg(360,130,A+`<rect x="130" y="20" width="200" height="98" rx="6" fill="#f4f1ea" stroke="#d6d0c2"/>`+eW(`M${x1} ${y1}H150V58H164`,"#f59e0b")+eW(`M${x2} ${y2}H120V104H262V70`,"#333")+
+   `<g transform="translate(186 58)">${eRes(0,0)}</g>`+eW("M208 58H226V86","#a7a9ac",1.4)+`<g transform="translate(236 54)">${eLed(0,0,"#ef4444","eblink")}</g>`+eW("M233.6 78V86H226","#a7a9ac",1.4)+eW("M238.4 73V70H262","#a7a9ac",1.4)+
+   eL(186,46,"220 Ω",{a:"middle",s:6.6,b:1,c:"#4b4b4b"})+eL(254,38,"LED",{a:"middle",s:6.6,b:1,c:"#4b4b4b"})+eL(150,112,"Pin 13 → resistencia → LED (pata larga) → GND",{s:6,c:"#4b4b4b"}),"Circuito Blink")},
+ btn:()=>{const A=eArd(16,24,["2","13","GND"]),[x1,y1]=ePin(16,24,0),[x2,y2]=ePin(16,24,1),[x3,y3]=ePin(16,24,2);
+  return eSvg(360,140,A+`<rect x="130" y="14" width="210" height="110" rx="6" fill="#f4f1ea" stroke="#d6d0c2"/>`+
+   eW(`M${x1} ${y1}H160V40`,"#22c55e")+`<g class="epress"><rect x="150" y="40" width="24" height="24" rx="2" fill="#3b3b3b"/><circle cx="162" cy="52" r="7" fill="#1f2937" stroke="#555"/></g>`+eW("M162 64V112","#333")+eW(`M${x3} ${y3}H120V112H300V92`,"#333")+
+   eW(`M${x2} ${y2}H140V100H220V78`,"#f59e0b")+`<g transform="translate(240 78)">${eRes(0,0)}</g>`+eW("M262 78H274V96H283.6V90","#a7a9ac",1.4)+`<g transform="translate(286 66)">${eLed(0,0,"#22c55e","eblink2")}</g>`+eW("M288.4 85V92H300","#a7a9ac",1.4)+
+   eL(200,30,"Botón entre el pin 2 y GND",{s:6.4,b:1,c:"#3b3b3b"})+eL(200,40,"INPUT_PULLUP: sin resistencia extra",{s:6,c:"#4b4b4b"}),"Botón y LED")},
+ pot:()=>{const A=eArd(16,20,["5V","A0","GND","~9"]),P=[0,1,2,3].map(i=>ePin(16,20,i));
+  return eSvg(360,150,A+`<rect x="130" y="12" width="210" height="126" rx="6" fill="#f4f1ea" stroke="#d6d0c2"/>`+
+   `<g transform="translate(176 54)"><rect x="-20" y="-6" width="40" height="22" rx="3" fill="#2563eb"/><circle cx="0" cy="5" r="9" fill="#e5e7eb" stroke="#9ca3af"/><g class="eknob"><path d="M0 5V-3" stroke="#374151" stroke-width="2.4" stroke-linecap="round"/></g>${[-12,0,12].map(d=>`<path d="M${d} 16V30" stroke="#a7a9ac" stroke-width="1.6"/>`).join("")}</g>`+
+   eW(`M${P[0][0]} ${P[0][1]}H140V100H164V84`,"#ef4444")+eW(`M${P[1][0]} ${P[1][1]}H150V110H176V84`,"#a855f7")+eW(`M${P[2][0]} ${P[2][1]}H120V128H188V84`,"#333")+
+   eW(`M${P[3][0]} ${P[3][1]}H110V20H240V46`,"#f59e0b")+`<g transform="translate(262 46)">${eRes(0,0)}</g>`+eW("M284 46H292V66H303.6V60","#a7a9ac",1.4)+`<g transform="translate(306 36)">${eLed(0,0,"#facc15","edim")}</g>`+eW("M308.4 55V128H188","#a7a9ac",1.4)+
+   eL(176,40,"Potenciómetro",{a:"middle",s:6.4,b:1,c:"#3b3b3b"})+eL(254,30,"LED en pin ~9 (PWM)",{s:6,c:"#4b4b4b"}),"Potenciómetro y LED")},
+ servo:()=>{const A=eArd(16,26,["5V","GND","~9"]),P=[0,1,2].map(i=>ePin(16,26,i));
+  return eSvg(360,130,A+eW(`M${P[0][0]} ${P[0][1]}H180V66H220`,"#ef4444")+eW(`M${P[1][0]} ${P[1][1]}H170V72H220`,"#7a4a24")+eW(`M${P[2][0]} ${P[2][1]}H160V60H220`,"#f59e0b")+
+   `<rect x="220" y="44" width="92" height="44" rx="4" fill="#2563eb"/><rect x="210" y="58" width="12" height="16" fill="#1e40af"/><rect x="312" y="58" width="12" height="16" fill="#1e40af"/><circle cx="290" cy="66" r="9" fill="#e5e7eb"/>`+
+   `<g class="eservo"><path d="M290 66L290 22" stroke="#f8fafc" stroke-width="7" stroke-linecap="round"/><circle cx="290" cy="66" r="4" fill="#9ca3af"/></g>`+eL(266,104,"Servo SG90",{a:"middle",s:6.6,b:1})+
+   eL(160,96,"Naranja = señal (pin ~9)",{s:6,c:"#f59e0b"})+eL(160,106,"Rojo = 5V",{s:6,c:"#ef4444"})+eL(160,116,"Marrón = GND",{s:6,c:"#a16207"}),"Servo")},
+ ultra:()=>{const A=eArd(16,18,["5V","9","10","GND"]),P=[0,1,2,3].map(i=>ePin(16,18,i));
+  return eSvg(360,140,A+[["#ef4444",0],["#22c55e",1],["#a855f7",2],["#333",3]].map(([c,i])=>eW(`M${P[i][0]} ${P[i][1]}H${130+i*6}V100H${178+i*10}V90`,c)).join("")+
+   `<rect x="164" y="52" width="70" height="38" rx="3" fill="#1d4ed8"/><circle cx="182" cy="66" r="11" fill="#d1d5db" stroke="#9ca3af"/><circle cx="216" cy="66" r="11" fill="#d1d5db" stroke="#9ca3af"/><circle cx="182" cy="66" r="6" fill="#4b5563"/><circle cx="216" cy="66" r="6" fill="#4b5563"/>`+
+   ["VCC","Trig","Echo","GND"].map((t,i)=>eL(178+i*10,96,t,{s:4.2,a:"middle",c:"#e0e7ff"})).join("")+
+   `<g class="ewave">${[0,1,2].map(i=>`<path d="M${246+i*14} ${48-i*4}Q${256+i*14} 70 ${246+i*14} ${92+i*4}" fill="none" stroke="var(--accent)" stroke-width="1.6" style="animation-delay:${i*.3}s"/>`).join("")}</g><rect x="318" y="34" width="12" height="70" rx="2" fill="var(--muted)"/>`+
+   eL(200,124,"distancia = tiempo × 0,0343 ÷ 2",{a:"middle",s:6.6,b:1})+eL(200,40,"HC-SR04",{a:"middle",s:6.6,b:1}),"Sensor ultrasónico")},
+ serial:()=>aWin(360,120,aR(.5,.5,359,14,AK.pn,{r:6})+aT(8,10,"Serial Monitor ×",{s:6,b:1})+aR(8,20,250,11,AK.bg,{r:2,s:AK.ln})+aT(12,27.6,"Mensaje (Enter para enviar a 'Arduino Uno' en COM3)",{s:5,c:AK.mu})+aR(264,20,40,11,AK.bg,{r:2,s:AK.ln})+aT(268,27.6,"Newline ▾",{s:5})+aR(308,20,46,11,AK.bg,{r:2,s:AK.ln})+aT(312,27.6,"9600 baud ▾",{s:5})+
+   ["Distancia: 42 cm","Distancia: 38 cm","Distancia: 31 cm","Distancia: 24 cm","¡Objeto cerca!"].map((t,i)=>aT(10,46+i*10,t,{s:5.8,c:i===4?"#f2b56b":"#bcbec4",m:1})).join("")+aCo(1,330,16)+
+   aR(190,38,160,76,AK.bg,{r:3,s:AK.ln})+aT(196,47,"Serial Plotter",{s:5,c:AK.mu})+`<polyline points="${Array.from({length:30},(_,i)=>`${196+i*5},${100-28*Math.abs(Math.sin(i/4))-i*.6}`).join(" ")}" fill="none" stroke="#56a8f5" stroke-width="1.2"/>`,"Monitor serie"),
+ /* ---- Raspberry Pi ---- */
+ rpi:()=>{let g="";for(let i=0;i<20;i++)for(let r=0;r<2;r++)g+=`<rect x="${64+i*9}" y="${30+r*8}" width="5" height="5" fill="#c9a227"/>`;
+  return eSvg(360,232,`<rect x="40" y="22" width="282" height="186" rx="10" fill="#1f7a3d" stroke="#145a2c" stroke-width="1.5"/>${[[48,30],[314,30],[48,200],[314,200]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="4.6" fill="#f4f1ea" stroke="#c9a227"/>`).join("")}
+   <rect x="60" y="26" width="188" height="20" rx="1" fill="#14532d"/>${g}
+   <rect x="116" y="84" width="58" height="58" rx="3" fill="#c0c4c9" stroke="#8d9096"/><text x="145" y="117" font-size="6" text-anchor="middle" fill="#333">CPU</text><rect x="190" y="92" width="34" height="42" rx="2" fill="#1b1b1b"/><text x="207" y="116" font-size="5" text-anchor="middle" fill="#bbb">RAM</text>
+   <rect x="262" y="40" width="72" height="44" rx="2" fill="#c9ccd1" stroke="#8d9096"/><rect x="270" y="50" width="54" height="26" fill="#9ea1a7"/><text x="298" y="66" font-size="5.4" text-anchor="middle" fill="#333">Ethernet</text>
+   <rect x="268" y="96" width="66" height="40" rx="2" fill="#c9ccd1" stroke="#8d9096"/><rect x="276" y="104" width="50" height="9" fill="#2563eb"/><rect x="276" y="119" width="50" height="9" fill="#2563eb"/>
+   <rect x="268" y="148" width="66" height="40" rx="2" fill="#c9ccd1" stroke="#8d9096"/><rect x="276" y="156" width="50" height="9" fill="#1b1b1b"/><rect x="276" y="171" width="50" height="9" fill="#1b1b1b"/>
+   <rect x="66" y="198" width="20" height="14" rx="3" fill="#c9ccd1" stroke="#8d9096"/><rect x="102" y="200" width="18" height="12" rx="2" fill="#c9ccd1" stroke="#8d9096"/><rect x="132" y="200" width="18" height="12" rx="2" fill="#c9ccd1" stroke="#8d9096"/>
+   <rect x="168" y="184" width="40" height="9" fill="#f4f1ea"/><rect x="216" y="184" width="40" height="9" fill="#f4f1ea"/>
+   <rect x="30" y="100" width="14" height="40" rx="2" fill="#9ca3af" opacity=".9"/><rect x="44" y="160" width="9" height="9" rx="2" fill="#1b1b1b"/><circle cx="48.5" cy="164.5" r="2.4" fill="#555"/>
+   <text x="90" y="160" font-size="8" font-weight="800" fill="#e8f5ec" opacity=".85">Raspberry Pi 5</text>
+   ${aCo(1,154,18)}${aCo(2,176,82)}${aCo(3,298,34)}${aCo(4,342,116)}${aCo(5,76,224)}${aCo(6,126,224)}${aCo(7,212,178)}${aCo(8,24,120)}${aCo(9,48,152)}`,"Raspberry Pi 5 (esquema)",1)},
+ imager:()=>{const F=[["Raspberry Pi Device","RASPBERRY PI 5",70],["Operating System","RASPBERRY PI OS (64-BIT)",180],["Storage","SD 32 GB",290]];
+  return eSvg(360,200,`<rect x=".5" y=".5" width="359" height="199" rx="6" fill="#c51a4a"/><circle cx="30" cy="40" r="14" fill="#fff" opacity=".95"/><text x="30" y="45" font-size="14" text-anchor="middle">🍓</text><text x="180" y="30" font-size="10" font-weight="800" text-anchor="middle" fill="#fff">Raspberry Pi Imager</text>
+   ${F.map(([l,v,x],i)=>`<text x="${x}" y="70" font-size="6.4" text-anchor="middle" fill="#fff" font-weight="700">${l}</text><rect x="${x-50}" y="76" width="100" height="18" rx="3" fill="#fff"/><text x="${x}" y="88" font-size="5.8" text-anchor="middle" fill="#c51a4a" font-weight="700">${v}</text>${aCo(i+1,x+50,76)}`).join("")}
+   <rect x="250" y="108" width="80" height="16" rx="3" fill="#fff" opacity=".9"/><text x="290" y="119" font-size="6" text-anchor="middle" fill="#c51a4a" font-weight="700">NEXT</text>
+   <g transform="translate(60 128)"><rect width="240" height="66" rx="5" fill="#fff" stroke="#e5e7eb"/><text x="10" y="13" font-size="6.6" font-weight="700" fill="#111">OS customisation</text><text x="10" y="24" font-size="5" fill="#6b7280">GENERAL   SERVICES   OPTIONS</text>
+   ${[["Hostname","raspberrypi.local"],["Username / password","usuario  ••••••"],["Wireless LAN","MiWifi  ••••••   País: CL"]].map(([a,b],i)=>`<text x="10" y="${36+i*10}" font-size="5.2" fill="#374151">☑ ${a}</text><text x="110" y="${36+i*10}" font-size="5.2" fill="#111">${b}</text>`).join("")}</g>${aCo(4,300,130)}${aCo(5,330,116)}`,"Raspberry Pi Imager")},
+ term:()=>aWin(360,150,aR(.5,.5,359,13,"#3c3c3c",{r:6})+aT(180,9.4,"usuario@raspberrypi: ~",{s:5.8,a:"middle",c:"#ddd"})+
+   [["usuario@raspberrypi:~ $ ","sudo apt update && sudo apt full-upgrade -y"],["","Leyendo lista de paquetes... Hecho"],["usuario@raspberrypi:~ $ ","mkdir proyectos && cd proyectos"],["usuario@raspberrypi:~/proyectos $ ","nano hola.py"],["usuario@raspberrypi:~/proyectos $ ","python3 hola.py"],["","¡Hola desde mi Raspberry Pi!"],["usuario@raspberrypi:~/proyectos $ ","pinout"],["","(muestra el mapa de pines GPIO)"],["usuario@raspberrypi:~/proyectos $ ","█"]]
+   .map(([p,c],i)=>`<text x="8" y="${26+i*13}" font-size="6" class="amono" xml:space="preserve"><tspan fill="#5fb865" font-weight="700">${aE(p)}</tspan><tspan fill="${p?"#e5e5e5":"#a0a0a0"}">${aE(c)}</tspan></text>`).join(""),"Terminal"),
+ thonny:()=>{const code=`from gpiozero import LED
+from time import sleep
+
+led = LED(17)       # GPIO17 (pin físico 11)
+
+while True:
+    led.on()
+    sleep(1)
+    led.off()
+    sleep(1)`.split("\n");
+  return eSvg(360,190,`<rect x=".5" y=".5" width="359" height="189" rx="6" fill="#f3f4f6" stroke="#d1d5db"/><rect x=".5" y=".5" width="359" height="24" rx="6" fill="#e5e7eb"/>
+   ${["📄","📂","💾"].map((e,i)=>`<text x="${12+i*16}" y="16" font-size="8" text-anchor="middle">${e}</text>`).join("")}<circle cx="70" cy="12.5" r="7" fill="#22c55e"/><path d="M67.5 9L74 12.5L67.5 16Z" fill="#fff"/><circle cx="88" cy="12.5" r="7" fill="#9ca3af"/><text x="88" y="15" font-size="7" text-anchor="middle" fill="#fff">🐞</text><circle cx="106" cy="12.5" r="7" fill="#ef4444"/><rect x="103" y="9.5" width="6" height="6" fill="#fff"/>
+   <rect x="6" y="28" width="60" height="10" fill="#fff"/><text x="10" y="35.4" font-size="5.6" fill="#111">parpadeo.py</text><rect x="6" y="38" width="348" height="98" fill="#fff" stroke="#e5e7eb"/>
+   ${code.map((l,i)=>`<text x="10" y="${48+i*8.6}" font-size="4.8" fill="#9ca3af" class="amono">${i+1}</text><text x="22" y="${48+i*8.6}" font-size="5.8" class="amono" xml:space="preserve" fill="#111">${(([c,...k])=>aE(c).replace(/\b(from|import|while|True)\b/g,'<tspan fill="#7c3aed" font-weight="700">$1</tspan>')+(k.length?'<tspan fill="#6b7280">#'+aE(k.join("#"))+'</tspan>':""))(l.split("#"))}</text>`).join("")}
+   <text x="8" y="146" font-size="5.6" fill="#374151" font-weight="700">Shell</text><rect x="6" y="150" width="348" height="34" fill="#fff" stroke="#e5e7eb"/><text x="10" y="161" font-size="5.6" class="amono" fill="#111">&gt;&gt;&gt; %Run parpadeo.py</text><text x="10" y="172" font-size="5.6" class="amono" fill="#16a34a">El LED parpadea… (pulsa Stop para parar)</text>
+   ${aCo(1,70,26)}${aCo(2,106,26)}${aCo(3,200,46)}${aCo(4,200,152)}`,"Thonny")},
+ rpled:()=>{let s=`<rect x="14" y="20" width="96" height="100" rx="6" fill="#1f7a3d"/><text x="62" y="32" font-size="6.4" text-anchor="middle" fill="#e8f5ec" font-weight="700">Raspberry Pi</text><rect x="38" y="38" width="48" height="78" fill="#14532d"/>`;
+  const lab={1:"3V3",2:"5V",9:"GND",11:"GPIO17",6:"GND"};
+  for(let p=1;p<=16;p++){const c=(p-1)%2,r=(p-1)>>1,x=50+c*24,y=44+r*9;s+=`<rect x="${x-3}" y="${y-3}" width="6" height="6" fill="${p===11?"#f59e0b":p===9?"#555":"#c9a227"}"/>`;if(lab[p])s+=`<text x="${c?x+6:x-6}" y="${y+2}" font-size="4.6" fill="#e8f5ec" text-anchor="${c?"start":"end"}">${lab[p]} (${p})</text>`}
+  s+=`<rect x="150" y="24" width="190" height="96" rx="6" fill="#f4f1ea" stroke="#d6d0c2"/>`+eW("M50 89H120V40H190V60","#f59e0b")+`<g transform="translate(212 60)">${eRes(0,0,["#f97316","#f97316","#7a4a24","#c9a227"])}</g>`+eW("M234 60H250V80H257.6V74","#a7a9ac",1.4)+`<g transform="translate(260 50)">${eLed(0,0,"#ef4444","eblink")}</g>`+eW("M262.4 69V106H130V80H50","#333")+
+   eL(212,48,"330 Ω",{a:"middle",s:6.4,b:1,c:"#4b4b4b"})+eL(245,116,"GPIO17 (pin 11) → resistencia → LED → GND (pin 9)",{a:"middle",s:5.8,c:"#4b4b4b"});
+  return eSvg(360,130,s,"LED en la Raspberry Pi")},
+ pico:()=>eSvg(360,130,`<g transform="translate(30 20)"><rect width="150" height="58" rx="4" fill="#1f7a3d"/><rect x="-8" y="21" width="14" height="16" rx="2" fill="#c9ccd1"/>${Array.from({length:20},(_,i)=>`<circle cx="${8+i*7.2}" cy="4" r="2" fill="#c9a227"/><circle cx="${8+i*7.2}" cy="54" r="2" fill="#c9a227"/>`).join("")}<rect x="64" y="18" width="24" height="24" fill="#1b1b1b"/><text x="76" y="32" font-size="4.4" text-anchor="middle" fill="#bbb">RP2040</text><rect x="26" y="34" width="9" height="7" rx="1.5" fill="#f4f1ea"/><text x="30.5" y="48" font-size="4" text-anchor="middle" fill="#e8f5ec">BOOTSEL</text><rect x="20" y="16" width="5" height="3" fill="#22c55e" class="eblink3"/><text x="104" y="34" font-size="7" font-weight="800" fill="#e8f5ec">Pico</text></g>${aCo(1,22,40)}${aCo(2,60,74)}
+   ${eL(200,30,"1  Mantén pulsado BOOTSEL",{s:6.6,b:1})}${eL(200,40,"   y conecta el USB",{s:6.4,c:"var(--muted)"})}${eL(200,56,"2  Aparece como un pendrive",{s:6.6,b:1})}${eL(200,66,"   (RPI-RP2): copia el",{s:6.4,c:"var(--muted)"})}${eL(200,76,"   firmware de MicroPython",{s:6.4,c:"var(--muted)"})}${eL(200,92,"3  Programa en Thonny eligiendo",{s:6.6,b:1})}${eL(200,102,"   «MicroPython (Raspberry Pi Pico)»",{s:6.4,c:"var(--muted)"})}`,"Raspberry Pi Pico")};
+Object.assign(ASC,Object.fromEntries(Object.entries(ESC).map(([k,f])=>["e_"+k,f])));
+/* ---- Guía de Arduino ----  (mismos bloques que la guía de Android; ["tool",id] = herramienta interactiva) */
+const EG_ARD={id:"ard",t:"Arduino",ic:"♾️",c:"#0a9396",hero:"e_blink",
+ intro:"Aprende a programar placas que encienden luces, leen sensores y mueven motores. Desde cero: electrónica básica, la placa, el lenguaje, montajes paso a paso y proyectos.",
+ ch:[
+{id:"que",ic:"♾️",c:"#0a9396",t:"Qué es Arduino",d:"Microcontroladores, placas y qué necesitas para empezar.",b:[
+ ["p","**Arduino** es una plataforma de electrónica libre: unas **placas** con un **microcontrolador** (un pequeño computador en un solo chip) y un programa, el **Arduino IDE**, para programarlas desde tu computador. Le escribes un programa (llamado **sketch**), lo subes por USB y la placa lo ejecuta sola, una y otra vez, mientras tenga corriente."],
+ ["p","Con Arduino puedes **leer el mundo** (botones, luz, temperatura, distancia, humedad…) y **actuar** sobre él (encender LEDs, mover motores y servos, hacer sonar un zumbador, mostrar textos en una pantalla)."],
+ ["h","Las placas más comunes"],
+ ["tbl",["Placa","Para qué"],[["Arduino UNO (R3 o R4)","La clásica para aprender. Casi todos los tutoriales y kits la usan."],["Arduino Nano","Igual que la UNO pero pequeña: entra en una protoboard."],["Arduino Mega","Muchos más pines y memoria, para proyectos grandes."],["ESP32 / ESP8266","Placas compatibles con Wi-Fi (y Bluetooth en la ESP32), se programan con el mismo IDE."]]],
+ ["h","Qué necesitas para empezar"],
+ ["steps",["Una placa **Arduino UNO** (original o compatible) y su **cable USB**.","Una **protoboard** y cables macho-macho (jumpers).","LEDs, resistencias de **220 Ω** y **10 kΩ**, pulsadores y un potenciómetro.","Más adelante: un servo, un sensor ultrasónico HC-SR04 y un zumbador. Un **kit de inicio** trae todo esto junto y sale más barato."]],
+ ["tip","Las placas «compatibles» (clones) funcionan igual y son más baratas. Algunas usan el chip USB **CH340**: si el computador no la reconoce, instala su driver."],
+ ["h","Arduino o Raspberry Pi"],
+ ["tbl",["","Arduino","Raspberry Pi"],[["Qué es","Microcontrolador","Computador completo con Linux"],["Arranca","Al instante, un solo programa","Como un PC, con sistema operativo"],["Ideal para","Sensores, motores, tiempo real","Servidores, cámaras, internet, Python"],["Voltaje de los pines","5 V (UNO R3 y R4)","3,3 V"]]]]},
+{id:"placa",ic:"🟦",c:"#0e7490",t:"Conoce la placa UNO",d:"Pines digitales, analógicos, PWM y alimentación.",b:[
+ ["img","e_board","Las partes de una Arduino UNO. Cada número se explica abajo."],
+ ["leg",[[1,"Conector USB","Para subir programas y alimentar la placa desde el computador (la R4 usa USB-C)."],[2,"Conector de alimentación","Para alimentarla sin computador, con un adaptador de 7 a 12 V."],[3,"Pines digitales (0–13)","Solo entienden dos estados: **HIGH** (5 V) y **LOW** (0 V). Sirven como entrada (botones) o salida (LEDs). Evita el 0 y el 1: los usa la comunicación USB."],[4,"Pines PWM (~)","Los que tienen **~** (3, 5, 6, 9, 10 y 11) pueden simular valores intermedios: regular el brillo de un LED o la velocidad de un motor."],[5,"Entradas analógicas (A0–A5)","Leen voltajes entre 0 y 5 V y los convierten en un número de **0 a 1023**. Para potenciómetros y sensores de luz o temperatura."],[6,"Pines de alimentación","**5V** y **3.3V** dan energía a tus componentes; **GND** es la tierra (el «−»). **VIN** recibe la alimentación externa."],[7,"Microcontrolador","El «cerebro»: en la UNO R3 es el ATmega328P (la R4 usa otro chip, de Renesas)."],[8,"Botón RESET","Reinicia el programa desde el principio."],[9,"LED «L»","Un LED conectado al pin 13 (LED_BUILTIN): perfecto para tu primer programa."]]],
+ ["warn","Cada pin entrega poca corriente: en la UNO R3, unos **20 mA** como máximo recomendado (la R4 aguanta menos, unos 8 mA). Un LED con su resistencia va bien, pero **motores, tiras de LED o relés nunca se conectan directo a un pin**: usa un transistor, un módulo driver o una fuente aparte."]]},
+{id:"basica",ic:"⚡",c:"#f59e0b",t:"Electrónica básica",d:"Voltaje, corriente, ley de Ohm, LEDs, resistencias y protoboard.",b:[
+ ["p","Para no quemar nada necesitas tres ideas. Piensa en la electricidad como agua en una tubería:"],
+ ["tbl",["Magnitud","Unidad","Es como…"],[["Voltaje (V)","voltios (V)","La presión que empuja el agua."],["Corriente (I)","amperios (A) o miliamperios (mA)","Cuánta agua pasa por segundo."],["Resistencia (R)","ohmios (Ω)","Lo estrecha que es la tubería: frena el paso."]]],
+ ["img","e_ohm","La ley de Ohm relaciona las tres."],
+ ["h","El LED tiene polaridad"],
+ ["img","e_ledpol","La pata larga va hacia el positivo."],
+ ["p","Un LED solo enciende en un sentido. Y **siempre necesita una resistencia** en serie: sin ella pasa demasiada corriente y se quema el LED (o el pin)."],
+ ["h","Calcula la resistencia de tu LED"],
+ ["tool","ohm"],
+ ["h","Código de colores de las resistencias"],
+ ["tool","bands"],
+ ["h","La protoboard"],
+ ["img","e_bb","Así están conectados los agujeros por dentro."],
+ ["p","La **protoboard** permite armar circuitos sin soldar. Los componentes que pongas en la misma columna de 5 agujeros quedan conectados. Por eso un componente nunca debe tener sus dos patas en la misma columna (quedaría en cortocircuito)."],
+ ["h","Reglas de seguridad"],
+ ["steps",["Monta o cambia el circuito **con la placa desconectada**.","Nunca conectes **5V directo a GND**: es un cortocircuito y puede dañar la placa o el puerto USB.","Revisa la polaridad de LEDs, condensadores electrolíticos y módulos antes de conectar.","Si algo se calienta o huele a quemado, desconecta el USB de inmediato.","Con 5 V no hay peligro para ti, pero **nunca trabajes con la corriente de los enchufes (220 V)**: eso es peligroso de verdad."]],
+ ["tip","Un **multímetro** barato te ayuda muchísimo: mide voltajes, resistencias y comprueba si un cable conduce (modo continuidad, el que pita)."]]},
+{id:"ide",ic:"💻",c:"#17a1a5",t:"Arduino IDE y tu primer programa",d:"Instalar, elegir la placa y subir Blink.",b:[
+ ["steps",["Descarga el **Arduino IDE 2** gratis desde **arduino.cc/en/software** (Windows, Mac o Linux) e instálalo.","Conecta la placa por USB. Debe encenderse el LED **ON**.","En la parte de arriba, en el selector de placa, elige **Arduino Uno** y el **puerto** donde está (COM3, COM4… en Windows; /dev/cu.usbmodem… en Mac).","Abre el ejemplo **File → Examples → 01.Basics → Blink** o escribe el código de abajo.","Pulsa ✓ **Verify** para comprobar que no hay errores y → **Upload** para subirlo. El LED «L» empezará a parpadear."]],
+ ["img","e_ide","El Arduino IDE 2. Cada número se explica abajo."],
+ ["leg",[[1,"Verify","Compila el programa y busca errores, sin subirlo."],[2,"Upload","Compila y sube el programa a la placa."],[3,"Placa y puerto","Qué placa usas y en qué puerto USB está conectada."],[4,"Monitor serie","Muestra los mensajes que envía tu placa (y el Serial Plotter dibuja gráficas)."],[5,"Gestor de librerías","Instala código hecho por otros para usar sensores, pantallas o servos."],[6,"Salida","El resultado: errores en rojo, o «Done uploading» si todo salió bien."]]],
+ ["code","cpp",`// Blink: hace parpadear el LED de la placa
+void setup() {
+  pinMode(LED_BUILTIN, OUTPUT);     // se ejecuta una sola vez
+}
+
+void loop() {                        // se repite para siempre
+  digitalWrite(LED_BUILTIN, HIGH);   // enciende (5 V)
+  delay(1000);                       // espera 1000 ms = 1 segundo
+  digitalWrite(LED_BUILTIN, LOW);    // apaga (0 V)
+  delay(1000);
+}`,"Blink.ino"],
+ ["p","Todo sketch tiene dos funciones: **setup()** se ejecuta **una vez** al encender (para configurar) y **loop()** se repite **sin parar**."],
+ ["h","Ahora con un LED externo"],
+ ["img","e_blink","Conecta el LED con su resistencia al pin 13 y a GND."],
+ ["warn","¿No aparece el puerto? Prueba otro cable USB (algunos solo cargan y no transmiten datos), otro puerto del computador, o instala el driver **CH340** si tu placa es compatible."]]},
+{id:"lenguaje",ic:"🔤",c:"#8b5cf6",t:"El lenguaje de Arduino (C++)",d:"Variables, condiciones, bucles, funciones y las funciones de Arduino.",b:[
+ ["p","Arduino se programa en **C++** con funciones extra que facilitan usar los pines. Cada instrucción termina en **punto y coma** `;` y los bloques van entre llaves `{ }`. Distingue mayúsculas y minúsculas: `digitalWrite` no es lo mismo que `digitalwrite`."],
+ ["h","Variables y tipos"],
+ ["code","cpp",`int contador = 0;            // números enteros
+float temperatura = 21.5;    // números con decimales
+bool encendido = false;      // true o false
+char letra = 'A';            // un carácter
+String nombre = "Ana";       // texto
+unsigned long tiempo = 0;    // enteros grandes y positivos (para millis)
+const int PIN_LED = 13;      // constante: no cambia nunca`,"Tipos de datos"],
+ ["h","Condiciones y bucles"],
+ ["code","cpp",`if (temperatura > 30) {
+  digitalWrite(PIN_LED, HIGH);
+} else if (temperatura > 25) {
+  // algo intermedio
+} else {
+  digitalWrite(PIN_LED, LOW);
+}
+
+for (int i = 0; i < 5; i++) {   // se repite 5 veces: i = 0, 1, 2, 3, 4
+  Serial.println(i);
+}
+
+while (digitalRead(2) == LOW) {  // mientras el botón esté pulsado
+  delay(10);
+}`,"if, for y while"],
+ ["h","Funciones propias"],
+ ["code","cpp",`void parpadear(int pin, int veces) {
+  for (int i = 0; i < veces; i++) {
+    digitalWrite(pin, HIGH);
+    delay(200);
+    digitalWrite(pin, LOW);
+    delay(200);
+  }
+}
+
+int sumar(int a, int b) {
+  return a + b;
+}`,"Funciones"],
+ ["h","Las funciones de Arduino que más vas a usar"],
+ ["tbl",["Función","Qué hace"],[["pinMode(pin, modo)","Configura un pin como OUTPUT, INPUT o INPUT_PULLUP."],["digitalWrite(pin, HIGH/LOW)","Pone un pin a 5 V o a 0 V."],["digitalRead(pin)","Lee si un pin está en HIGH o LOW."],["analogRead(A0)","Lee un voltaje de 0 a 5 V como un número de 0 a 1023."],["analogWrite(pin, 0–255)","Salida PWM en los pines con ~ (brillo, velocidad)."],["delay(ms)","Espera esos milisegundos (y detiene todo lo demás)."],["millis()","Milisegundos desde que se encendió la placa."],["map(x, a, b, c, d)","Convierte un número de un rango a otro."],["Serial.begin / println","Envía mensajes al Monitor serie."]]],
+ ["warn","Errores típicos al compilar: olvidar un `;`, una llave `}` sin cerrar o escribir mal una mayúscula. El IDE marca la línea del error: lee el primer mensaje rojo, que suele ser el que importa."]]},
+{id:"boton",ic:"🔘",c:"#22c55e",t:"Botón y LED",d:"Entradas digitales con INPUT_PULLUP.",b:[
+ ["img","e_btn","Un pulsador entre el pin 2 y GND, y un LED en el pin 13."],
+ ["code","cpp",`const int BOTON = 2;
+const int LED = 13;
+
+void setup() {
+  pinMode(BOTON, INPUT_PULLUP);   // resistencia interna activada
+  pinMode(LED, OUTPUT);
+}
+
+void loop() {
+  if (digitalRead(BOTON) == LOW) {   // LOW = pulsado
+    digitalWrite(LED, HIGH);
+  } else {
+    digitalWrite(LED, LOW);
+  }
+}`,"boton.ino"],
+ ["p","Con **INPUT_PULLUP** el pin queda en **HIGH** cuando el botón está suelto, gracias a una resistencia interna. Al pulsar, el botón lo une a GND y se lee **LOW**. Por eso aquí «pulsado» es LOW: parece al revés, pero es lo normal."],
+ ["warn","Si dejas un pin de entrada «al aire» (sin pull-up ni pull-down), leerá valores al azar. Usa siempre INPUT_PULLUP o una resistencia de 10 kΩ."],
+ ["h","Encender y apagar con cada pulsación"],
+ ["code","cpp",`bool encendido = false;
+bool antes = HIGH;
+
+void loop() {
+  bool ahora = digitalRead(BOTON);
+  if (antes == HIGH && ahora == LOW) {   // justo se pulsó
+    encendido = !encendido;              // cambia de estado
+    digitalWrite(LED, encendido);
+    delay(50);                           // evita rebotes del botón
+  }
+  antes = ahora;
+}`,"Interruptor con memoria"],
+ ["tip","Los botones «rebotan»: al pulsar, el contacto se abre y cierra varias veces en pocos milisegundos. Una pequeña espera (unos 50 ms) o la librería **Bounce2** lo solucionan."]]},
+{id:"analog",ic:"🎚️",c:"#eab308",t:"Analógico y PWM",d:"Potenciómetro, analogRead, map y analogWrite.",b:[
+ ["img","e_pot","El potenciómetro controla el brillo del LED."],
+ ["code","cpp",`const int POT = A0;
+const int LED = 9;   // pin con ~ (PWM)
+
+void setup() {
+  pinMode(LED, OUTPUT);
+}
+
+void loop() {
+  int valor = analogRead(POT);              // 0 a 1023
+  int brillo = map(valor, 0, 1023, 0, 255); // lo pasamos a 0–255
+  analogWrite(LED, brillo);
+}`,"brillo.ino"],
+ ["p","**analogRead** convierte el voltaje (0–5 V) en un número de **0 a 1023**. **analogWrite** usa **PWM**: enciende y apaga el pin muy rápido, y cuanto más tiempo pasa encendido, más brillante se ve el LED. Acepta valores de **0 a 255** y solo funciona en los pines con **~**."],
+ ["tbl",["analogRead","Voltaje aproximado"],[["0","0 V"],["512","2,5 V"],["1023","5 V"]]],
+ ["tip","Con la misma idea puedes leer un sensor de luz (**LDR** con una resistencia de 10 kΩ) y encender una luz cuando oscurezca."]]},
+{id:"serie",ic:"📟",c:"#3574f0",t:"Monitor serie",d:"Ver valores y depurar tus programas.",b:[
+ ["p","El **Monitor serie** es la forma de «ver» lo que pasa dentro de tu Arduino: la placa envía textos por el cable USB y el IDE los muestra. Es la herramienta n.º 1 para encontrar errores."],
+ ["code","cpp",`void setup() {
+  Serial.begin(9600);        // velocidad: debe coincidir con la del monitor
+  Serial.println("¡Hola!");
+}
+
+void loop() {
+  int valor = analogRead(A0);
+  Serial.print("Valor: ");
+  Serial.println(valor);     // println salta de línea
+  delay(200);
+}`,"serie.ino"],
+ ["img","e_serial","Elige la misma velocidad (9600 baud) que en Serial.begin."],
+ ["p","El **Serial Plotter** (Tools → Serial Plotter) dibuja una gráfica con los números que envíes: ideal para ver cómo cambia un sensor."],
+ ["warn","Si ves símbolos raros, la velocidad del monitor no coincide con la de `Serial.begin`."]]},
+{id:"sensores",ic:"📡",c:"#ec4899",t:"Sensores, servos y librerías",d:"Sensor ultrasónico HC-SR04, servo y el gestor de librerías.",b:[
+ ["h","Medir distancias con el HC-SR04"],
+ ["img","e_ultra","Envía un sonido y mide cuánto tarda en volver."],
+ ["code","cpp",`const int TRIG = 9;
+const int ECHO = 10;
+
+void setup() {
+  Serial.begin(9600);
+  pinMode(TRIG, OUTPUT);
+  pinMode(ECHO, INPUT);
+}
+
+void loop() {
+  digitalWrite(TRIG, LOW);
+  delayMicroseconds(2);
+  digitalWrite(TRIG, HIGH);          // pulso de 10 µs
+  delayMicroseconds(10);
+  digitalWrite(TRIG, LOW);
+
+  long tiempo = pulseIn(ECHO, HIGH);            // µs de ida y vuelta
+  float distancia = tiempo * 0.0343 / 2;        // cm (el sonido va a 343 m/s)
+  Serial.print("Distancia: ");
+  Serial.print(distancia);
+  Serial.println(" cm");
+  delay(200);
+}`,"distancia.ino"],
+ ["p","Se divide entre 2 porque el sonido hace el camino **de ida y de vuelta**."],
+ ["h","Mover un servo"],
+ ["img","e_servo","El servo tiene tres cables."],
+ ["code","cpp",`#include <Servo.h>
+
+Servo miServo;
+
+void setup() {
+  miServo.attach(9);         // cable de señal en el pin 9
+}
+
+void loop() {
+  miServo.write(0);          // ángulo de 0 a 180 grados
+  delay(1000);
+  miServo.write(90);
+  delay(1000);
+  miServo.write(180);
+  delay(1000);
+}`,"servo.ino"],
+ ["warn","Un servo pequeño (SG90) puede ir al pin 5V de la placa. Varios servos o servos grandes necesitan una **fuente aparte** (uniendo su GND con el GND del Arduino), o la placa se reiniciará."],
+ ["h","Librerías"],
+ ["steps",["Abre el **gestor de librerías** (icono de libros en la barra izquierda, o Sketch → Include Library → Manage Libraries).","Busca el nombre del sensor o módulo, por ejemplo «DHT sensor library» para el sensor de temperatura DHT11.","Pulsa **Install** (acepta instalar también sus dependencias).","Mira los ejemplos de la librería en **File → Examples**: es la forma más rápida de aprender a usarla."]]]},
+{id:"millis",ic:"⏱️",c:"#14b8a6",t:"Hacer varias cosas a la vez: millis()",d:"Por qué delay() bloquea y cómo evitarlo.",b:[
+ ["p","`delay()` **detiene todo** el programa. Si un LED parpadea con `delay(1000)`, durante ese segundo el Arduino no puede leer un botón. La solución es mirar el reloj con **millis()** y actuar solo cuando ha pasado el tiempo."],
+ ["code","cpp",`unsigned long anterior = 0;
+const long INTERVALO = 1000;
+bool estado = LOW;
+
+void loop() {
+  unsigned long ahora = millis();
+  if (ahora - anterior >= INTERVALO) {   // ¿ya pasó 1 segundo?
+    anterior = ahora;
+    estado = !estado;
+    digitalWrite(13, estado);
+  }
+  // aquí puedes leer botones o sensores sin esperar
+}`,"Parpadeo sin delay"],
+ ["tip","Usa siempre `unsigned long` para guardar valores de millis(). Escrito como `ahora - anterior >= INTERVALO`, funciona bien incluso cuando el contador vuelve a cero (a los 49 días)."]]},
+{id:"proyectos",ic:"🛠️",c:"#ef4444",t:"Proyectos y errores comunes",d:"Ideas para practicar y cómo arreglar lo que falla.",b:[
+ ["h","Proyectos para practicar (de fácil a difícil)"],
+ ["tbl",["Proyecto","Qué aprendes"],[["Semáforo con 3 LEDs","Salidas digitales y tiempos."],["Dado electrónico con botón","Entradas, random() y variables."],["Lámpara que se enciende al oscurecer","LDR, analogRead y condiciones."],["Alarma de distancia con zumbador","HC-SR04 y tone()."],["Termómetro con pantalla LCD","Librerías e I2C."],["Brazo o radar con servo","Servos y bucles for."],["Riego automático de una planta","Sensor de humedad y relé (con fuente aparte)."],["Estación del tiempo con Wi-Fi","Una placa ESP32 y enviar datos a internet."]]],
+ ["h","Errores comunes"],
+ ["tbl",["Problema","Solución"],[["No aparece el puerto","Cable de datos, otro puerto USB, driver CH340."],["avrdude: … not in sync / error al subir","Placa o puerto equivocados; desconecta lo que tengas en los pines 0 y 1."],["El LED no enciende","Está al revés (pata larga al pin), falta GND o la resistencia está en la misma columna."],["Lecturas locas de un botón","Pin al aire: usa INPUT_PULLUP."],["La placa se reinicia sola","Motores o servos sacando corriente de la placa: usa una fuente aparte."],["Símbolos raros en el monitor","La velocidad (baud) no coincide con Serial.begin."]]],
+ ["tip","Busca proyectos en **docs.arduino.cc** (documentación y tutoriales oficiales) y en **Arduino Project Hub**. Antes de montar, dibuja tu circuito: herramientas gratuitas como **Wokwi** permiten simular Arduino en el navegador, sin placa."]]}],
+ q:[
+ ["que","¿Qué es un microcontrolador?","Un pequeño computador en un solo chip que ejecuta un programa",["Un cable USB especial","Un tipo de pila","Una pantalla táctil"],"La placa Arduino lleva un microcontrolador que ejecuta tu sketch una y otra vez."],
+ ["que","¿Cómo se llama un programa de Arduino?","Sketch",["App","Script de Android","Macro"],"Los sketches tienen extensión .ino."],
+ ["que","¿Qué placa compatible con Arduino trae Wi-Fi?","ESP32",["Arduino UNO R3","Arduino Mega","Arduino Nano clásico"],"La ESP32 tiene Wi-Fi y Bluetooth y se programa con el mismo IDE."],
+ ["placa","¿Qué pines pueden usar analogWrite (PWM) en la UNO?","Los marcados con ~ (3, 5, 6, 9, 10 y 11)",["Todos","Solo A0 a A5","Solo el 13"],"El símbolo ~ indica salida PWM."],
+ ["placa","¿Qué rango de números da analogRead en la UNO?","De 0 a 1023",["De 0 a 255","De 0 a 5","De −100 a 100"],"Convierte 0–5 V en 1024 valores posibles (10 bits)."],
+ ["placa","¿Por qué no conectar un motor directo a un pin?","El pin da muy poca corriente y se puede dañar",["Porque el motor gira al revés","Porque los pines son de 220 V","Porque el motor borra el programa"],"Los pines dan unos 20 mA (UNO R3). Para motores se usa un transistor, driver o fuente aparte."],
+ ["placa","¿Qué es GND?","La tierra: el polo negativo de referencia (0 V)",["Una entrada analógica","El pin del Wi-Fi","Un tipo de LED"],"Todo circuito necesita volver a GND para cerrarse."],
+ ["basica","Según la ley de Ohm, ¿cuánto vale V?","V = I × R",["V = I + R","V = R ÷ I","V = I − R"],"Voltaje = corriente × resistencia. De ahí: I = V ÷ R y R = V ÷ I."],
+ ["basica","¿Qué pata del LED va hacia el positivo (el pin)?","La pata larga (ánodo)",["La pata corta (cátodo)","Da igual","La del borde plano"],"El cátodo (pata corta, lado plano) va hacia GND."],
+ ["basica","Con 5 V, un LED rojo de 2 V y 15 mA, ¿qué resistencia necesitas?","Unos 200 Ω (se usa 220 Ω)",["2 Ω","5.000 Ω","Ninguna"],"R = (5 − 2) ÷ 0,015 = 200 Ω. Se elige el valor comercial siguiente: 220 Ω."],
+ ["basica","¿Qué valor tiene una resistencia rojo-rojo-marrón-dorado?","220 Ω ±5 %",["22 Ω","2.200 Ω","100 Ω"],"Rojo (2), rojo (2), marrón (×10) = 220 Ω; dorado = ±5 %."],
+ ["basica","En una protoboard, ¿qué agujeros están conectados entre sí?","Cada columna de 5 agujeros, y cada fila de los rieles + y −",["Todos los agujeros","Ninguno","Solo los de las esquinas"],"El canal central separa las dos mitades."],
+ ["basica","¿Qué pasa si conectas 5V directamente a GND?","Un cortocircuito que puede dañar la placa o el USB",["Nada","El LED brilla más","La placa se programa sola"],"Siempre debe haber algo (un componente con resistencia) entre 5V y GND."],
+ ["ide","¿Cuántas veces se ejecuta setup()?","Una sola vez, al encender o reiniciar",["Para siempre","Cada segundo","Nunca"],"loop() es la que se repite sin parar."],
+ ["ide","¿Qué hace el botón → (Upload)?","Compila y sube el programa a la placa",["Solo busca errores","Abre el Monitor serie","Borra la placa"],"✓ Verify solo compila; → Upload compila y sube."],
+ ["ide","No aparece el puerto de la placa. ¿Qué pruebas primero?","Otro cable USB que transmita datos",["Reinstalar Windows","Cambiar el LED","Pintar la placa"],"Muchos cables solo cargan. También prueba otro puerto o el driver CH340."],
+ ["ide","¿Cuánto espera delay(1000)?","1 segundo",["1 minuto","1000 segundos","0,1 segundos"],"delay recibe milisegundos: 1000 ms = 1 s."],
+ ["lenguaje","¿Con qué termina cada instrucción en Arduino (C++)?","Con punto y coma ;",["Con punto .","Con dos puntos :","Con nada"],"Olvidar el ; es el error más común al compilar."],
+ ["lenguaje","¿Cuántas veces imprime este bucle?","5 veces (0 a 4)",["4 veces","6 veces","Infinitas veces"],"Empieza en 0 y se repite mientras i < 5.",`for (int i = 0; i < 5; i++) {
+  Serial.println(i);
+}`],
+ ["lenguaje","¿Qué tipo usarías para guardar 21.5 grados?","float",["int","bool","char"],"int solo guarda enteros; float admite decimales."],
+ ["lenguaje","¿Qué hace map(512, 0, 1023, 0, 255)?","Convierte 512 al rango 0–255 (≈127)",["Dibuja un mapa","Mueve un servo","Lee el pin 512"],"map cambia un valor de un rango a otro."],
+ ["boton","Con INPUT_PULLUP, ¿qué lee el pin cuando pulsas el botón (conectado a GND)?","LOW",["HIGH","1023","Nada"],"La resistencia interna lo mantiene en HIGH; al pulsar, el botón lo une a GND."],
+ ["boton","¿Por qué un pin de entrada «al aire» da lecturas raras?","Porque no tiene un voltaje definido y capta ruido",["Porque está roto","Porque le falta un LED","Porque el código está mal escrito"],"Se soluciona con INPUT_PULLUP o una resistencia de 10 kΩ."],
+ ["boton","¿Qué son los «rebotes» de un botón?","El contacto se abre y cierra varias veces al pulsar",["Que el botón salta","Que el programa se repite","Un error del USB"],"Una pequeña espera de unos 50 ms o la librería Bounce2 lo resuelven."],
+ ["analog","¿Qué rango de valores acepta analogWrite?","De 0 a 255",["De 0 a 1023","De 0 a 5","De 0 a 100"],"0 = siempre apagado; 255 = siempre encendido."],
+ ["analog","¿Qué es el PWM?","Encender y apagar muy rápido para simular valores intermedios",["Un tipo de cable","Una pila recargable","Un sensor de luz"],"Cuanto más tiempo pasa encendido en cada ciclo, más brillante se ve el LED."],
+ ["analog","¿A qué pin del Arduino va la pata central del potenciómetro?","A una entrada analógica (A0)",["A GND","A 5V","A un pin PWM"],"Las patas de los lados van a 5V y GND; la central da el voltaje variable."],
+ ["serie","¿Qué debe coincidir para leer bien el Monitor serie?","La velocidad (baud) con la de Serial.begin",["El color del cable","El nombre del sketch","La versión de Windows"],"Si no coincide, verás símbolos raros."],
+ ["serie","¿Qué diferencia hay entre print y println?","println salta de línea al final",["print es más rápido","println solo imprime números","No hay diferencia"],"print escribe en la misma línea."],
+ ["sensores","¿Por qué se divide entre 2 en el cálculo del HC-SR04?","Porque el sonido va y vuelve",["Porque hay dos sensores","Para pasar a metros","Por costumbre"],"pulseIn mide el tiempo de ida y vuelta."],
+ ["sensores","¿Qué cable del servo SG90 es la señal?","El naranja (o amarillo)",["El marrón","El rojo","Todos"],"Marrón = GND, rojo = 5V, naranja = señal."],
+ ["sensores","¿Qué ángulos acepta servo.write() en un servo normal?","De 0 a 180 grados",["De 0 a 1023","De 0 a 360 siempre","De −90 a 90"],"Los servos normales giran medio círculo."],
+ ["sensores","¿Dónde se instalan librerías para sensores?","En el gestor de librerías del IDE",["En la Play Store","En el Monitor serie","En el botón RESET"],"Luego mira sus ejemplos en File → Examples."],
+ ["millis","¿Cuál es el problema de delay()?","Detiene todo el programa mientras espera",["Gasta mucha batería","Borra variables","Solo funciona en el pin 13"],"Con millis() puedes hacer varias cosas «a la vez»."],
+ ["millis","¿Qué tipo de variable se usa para guardar millis()?","unsigned long",["int","bool","char"],"millis() crece mucho: un int se desbordaría en unos segundos."],
+ ["proyectos","Al subir aparece «not in sync». ¿Qué revisas?","Que la placa y el puerto elegidos sean los correctos",["El color del LED","La librería Servo","El brillo de la pantalla"],"También desconecta lo que tengas en los pines 0 y 1 (los usa el USB)."],
+ ["proyectos","La placa se reinicia al mover varios servos. ¿Por qué?","Consumen demasiada corriente: necesitan una fuente aparte",["Falta un punto y coma","El cable es muy largo","Porque es de noche"],"Une el GND de la fuente con el GND del Arduino."]]};
+/* ---- Guía de Raspberry Pi ---- */
+const EG_RPI={id:"rpi",t:"Raspberry Pi",ic:"🍓",c:"#c51a4a",hero:"e_rpi",
+ intro:"Un computador completo del tamaño de una tarjeta. Aprende a instalarlo, usar Linux y la terminal, programar en Python, controlar los pines GPIO y montar proyectos como un servidor o una cámara.",
+ ch:[
+{id:"que",ic:"🍓",c:"#c51a4a",t:"Qué es Raspberry Pi",d:"Modelos, qué necesitas y en qué se diferencia de Arduino.",b:[
+ ["p","**Raspberry Pi** es un **computador completo** del tamaño de una tarjeta de crédito: tiene procesador, memoria RAM, USB, HDMI, Wi-Fi, Bluetooth y una fila de **pines GPIO** para conectar electrónica. Funciona con **Linux** (normalmente **Raspberry Pi OS**) y se programa sobre todo en **Python**."],
+ ["h","Modelos"],
+ ["tbl",["Modelo","Para qué"],[["Raspberry Pi 5","La más potente: escritorio fluido, servidores, proyectos exigentes."],["Raspberry Pi 4","Todavía muy usada y con mucha documentación."],["Raspberry Pi 500 / 400","El computador dentro de un teclado: conectas pantalla y listo."],["Raspberry Pi Zero 2 W","Diminuta y barata, para proyectos pequeños con Wi-Fi."],["Raspberry Pi Pico","¡Ojo! No es un computador: es un **microcontrolador** como Arduino (sin Linux). Se programa en MicroPython o C."]]],
+ ["h","Qué necesitas"],
+ ["steps",["La placa (por ejemplo, una Raspberry Pi 5 de 4 u 8 GB).","Una **fuente de alimentación USB-C adecuada**: la oficial de 27 W para la Pi 5, o la de 15 W para la Pi 4. Un cargador de móvil cualquiera suele quedarse corto.","Una **tarjeta microSD** de 32 GB o más, de buena marca (clase A1 o A2).","Un cable **micro-HDMI a HDMI** (la Pi 4 y la Pi 5 usan micro-HDMI), un teclado y un ratón USB.","Una carcasa con **ventilador o disipador**: la Pi 5 se calienta trabajando."]],
+ ["tip","Puedes usar la Raspberry Pi **sin pantalla** (desde tu computador, por SSH o con Raspberry Pi Connect): lo vemos más adelante."]]},
+{id:"placa",ic:"🟩",c:"#1f7a3d",t:"Conoce la placa",d:"GPIO, USB, HDMI, alimentación y microSD.",b:[
+ ["img","e_rpi","Esquema simplificado de una Raspberry Pi 5. Cada número se explica abajo."],
+ ["leg",[[1,"Pines GPIO (40)","Para conectar LEDs, botones, sensores y módulos. Trabajan a **3,3 V**."],[2,"Procesador (SoC)","El cerebro. Bajo carga se calienta: usa disipador o ventilador."],[3,"Ethernet","Conexión a internet por cable (la más estable para un servidor)."],[4,"Puertos USB","Dos USB 3.0 (azules, más rápidos) y dos USB 2.0, para teclado, ratón, pendrives o discos."],[5,"Alimentación USB-C","Por aquí se enchufa la fuente."],[6,"Dos micro-HDMI","Para conectar una o dos pantallas."],[7,"Conectores de cámara y pantalla","Para los módulos de cámara y pantallas oficiales (cable plano)."],[8,"Ranura microSD (por debajo)","Ahí va la tarjeta con el sistema operativo: es el «disco duro»."],[9,"Botón de encendido (Pi 5)","Enciende la placa y, con una pulsación, apaga el sistema de forma ordenada."]]],
+ ["warn","Los pines GPIO **no aguantan 5 V**: conectarles 5 V (por ejemplo, la salida de un sensor pensado para Arduino) puede dañar la Raspberry Pi para siempre."]]},
+{id:"instalar",ic:"💾",c:"#be123c",t:"Instalar el sistema con Raspberry Pi Imager",d:"Grabar Raspberry Pi OS en la microSD y configurarlo.",b:[
+ ["steps",["En tu computador descarga **Raspberry Pi Imager** desde **raspberrypi.com/software** e instálalo.","Mete la microSD en el computador (con un adaptador si hace falta).","Abre Imager y elige ① el **modelo** de tu Raspberry Pi, ② el **sistema operativo** (**Raspberry Pi OS (64-bit)** es el recomendado) y ③ la **tarjeta microSD**.","Pulsa **Next** y, cuando te pregunte por la personalización, elige **Edit settings** ④.","Escribe un **nombre de equipo** (hostname), un **usuario y contraseña**, tu **Wi-Fi** y el país. En la pestaña **Services** activa **SSH** si quieres usarla sin pantalla.","Guarda, acepta ⑤ y espera a que grabe y verifique la tarjeta. Se borrará todo lo que tenía.","Mete la microSD en la Raspberry Pi, conecta pantalla, teclado y ratón, y por último la fuente. El primer arranque tarda un poco más."]],
+ ["img","e_imager","Raspberry Pi Imager y la ventana de personalización."],
+ ["tip","Las versiones nuevas de Imager presentan estas opciones como un asistente paso a paso, pero lo que tienes que elegir es lo mismo: modelo, sistema, tarjeta y personalización (usuario, Wi-Fi y SSH)."],
+ ["warn","Revisa bien qué disco eliges como «Storage»: Imager borra por completo la unidad seleccionada."]]},
+{id:"terminal",ic:"⌨️",c:"#334155",t:"Linux y la terminal",d:"El escritorio, comandos básicos y mantener el sistema al día.",b:[
+ ["p","Raspberry Pi OS tiene un **escritorio** parecido al de cualquier PC (navegador, explorador de archivos, Thonny para programar…), pero la herramienta más potente es la **terminal**: escribes órdenes y el sistema las ejecuta."],
+ ["img","e_term","La terminal: el texto verde es el «prompt», y después escribes la orden."],
+ ["tbl",["Comando","Qué hace"],[["ls","Lista los archivos de la carpeta actual."],["cd carpeta","Entra en una carpeta (cd .. sube un nivel)."],["pwd","Muestra en qué carpeta estás."],["mkdir nombre","Crea una carpeta."],["nano archivo","Edita un archivo de texto (Ctrl+O guarda, Ctrl+X sale)."],["python3 archivo.py","Ejecuta un programa de Python."],["sudo …","Ejecuta algo como administrador (te pide la contraseña)."],["sudo apt install programa","Instala un programa."],["sudo reboot","Reinicia."],["sudo shutdown ‑h now","Apaga de forma segura."]]],
+ ["h","Mantener el sistema actualizado"],
+ ["code","sh",`sudo apt update            # descarga la lista de actualizaciones
+sudo apt full-upgrade -y   # instala las actualizaciones
+sudo raspi-config          # menú de configuración (interfaces, contraseña, etc.)`,"Terminal"],
+ ["tip","La tecla **Tab** autocompleta nombres de archivos y comandos, y la **flecha arriba** repite órdenes anteriores. Te ahorrarán mucho tiempo."],
+ ["warn","**No desenchufes nunca la Raspberry Pi sin apagarla**: se puede dañar la microSD. Usa el menú → Apagar, `sudo shutdown -h now` o el botón de la Pi 5."]]},
+{id:"remoto",ic:"📡",c:"#0284c7",t:"Usarla sin pantalla (SSH)",d:"Controlarla desde tu computador o tu móvil.",b:[
+ ["p","Muchos proyectos (un servidor, una cámara…) no necesitan pantalla. Puedes controlar la Raspberry Pi desde tu computador por la red."],
+ ["h","SSH: la terminal a distancia"],
+ ["steps",["Activa SSH: en Imager (Services → Enable SSH) o en la Raspberry Pi con `sudo raspi-config` → Interface Options → SSH.","Tu computador y la Raspberry Pi deben estar en la misma red.","En tu computador abre una terminal (en Windows, **PowerShell**) y escribe el comando de abajo con tu usuario y el nombre que le pusiste.","La primera vez escribe **yes** para confiar en el equipo, y luego tu contraseña (no se ve mientras escribes: es normal)."]],
+ ["code","sh",`ssh usuario@raspberrypi.local
+# si no funciona .local, usa su dirección IP:
+ssh usuario@192.168.1.50`,"En tu computador"],
+ ["h","Ver el escritorio a distancia"],
+ ["p","Con **Raspberry Pi Connect** (el servicio oficial y gratuito de acceso remoto) puedes ver y usar el escritorio de tu Raspberry Pi desde el navegador, incluso desde fuera de casa. También puedes activar **VNC** en raspi-config y usar un visor VNC."],
+ ["tip","Para saber la IP de la Raspberry Pi escribe `hostname -I` en su terminal, o mírala en la página de configuración de tu router."]]},
+{id:"python",ic:"🐍",c:"#3776ab",t:"Programar en Python con Thonny",d:"Tu primer programa y lo básico de Python.",b:[
+ ["p","**Thonny** viene instalado en Raspberry Pi OS (menú → Programación). Es un editor de Python sencillo, ideal para aprender: escribes arriba, pulsas ▶ **Run** y ves el resultado abajo, en el **Shell**."],
+ ["img","e_thonny","Thonny: ① Run, ② Stop, ③ editor y ④ Shell (resultado)."],
+ ["code","py",`nombre = input("¿Cómo te llamas? ")
+print("¡Hola,", nombre + "!")
+
+for i in range(1, 4):          # 1, 2, 3
+    print("Vuelta", i)
+
+temperatura = 28
+if temperatura > 25:
+    print("Hace calor")
+else:
+    print("Está agradable")`,"hola.py"],
+ ["p","En Python los bloques **no usan llaves**: se marcan con **sangría** (4 espacios) después de los dos puntos `:`. Si la sangría está mal, el programa da error."],
+ ["tip","Si ya practicaste Python en «Aprende sintaxis» de Brain Max, todo lo que sabes sirve aquí: la Raspberry Pi ejecuta Python normal."]]},
+{id:"gpio",ic:"📍",c:"#f59e0b",t:"Los pines GPIO",d:"Mapa de pines, 3,3 V y gpiozero.",b:[
+ ["p","Los 40 pines tienen dos numeraciones: la **física** (1 a 40, por su posición) y la **GPIO o BCM** (la que usas en el código). Por ejemplo, el pin físico **11** es el **GPIO17**. Toca un pin para ver qué es:"],
+ ["tool","pinout"],
+ ["warn","Los GPIO trabajan a **3,3 V** y dan poca corriente (unos **16 mA** como máximo por pin). Nunca conectes 5 V a un GPIO, ni motores directamente."],
+ ["h","Un LED en el GPIO17"],
+ ["img","e_rpled","GPIO17 (pin 11) → resistencia de 330 Ω → LED → GND (pin 9)."],
+ ["code","py",`from gpiozero import LED
+from time import sleep
+
+led = LED(17)          # número GPIO, no el número físico
+
+while True:
+    led.on()
+    sleep(1)
+    led.off()
+    sleep(1)`,"parpadeo.py"],
+ ["h","Un botón"],
+ ["code","py",`from gpiozero import LED, Button
+from signal import pause
+
+led = LED(17)
+boton = Button(2)      # botón entre GPIO2 (pin 3) y GND
+
+boton.when_pressed = led.on
+boton.when_released = led.off
+
+pause()                # mantiene el programa esperando`,"boton.py"],
+ ["tip","La librería **gpiozero** ya viene instalada y activa la resistencia pull-up del botón sola. Escribe `pinout` en la terminal para ver el mapa de pines de tu modelo."]]},
+{id:"proyectos",ic:"🛠️",c:"#7c3aed",t:"Proyectos con Raspberry Pi",d:"Cámara, servidor web, centro multimedia y más.",b:[
+ ["h","Hacer fotos con el módulo de cámara"],
+ ["code","sh",`rpicam-still -o foto.jpg          # hace una foto
+rpicam-vid -t 10000 -o video.h264  # graba 10 segundos de vídeo`,"Terminal"],
+ ["p","Conecta la cámara con la placa apagada (el cable plano tiene un lado correcto). En versiones antiguas del sistema estos comandos se llamaban `libcamera-still` y `libcamera-vid`."],
+ ["h","Tu propia página web con Flask"],
+ ["code","py",`from flask import Flask
+
+app = Flask(__name__)
+
+@app.route("/")
+def inicio():
+    return "<h1>¡Hola desde mi Raspberry Pi!</h1>"
+
+app.run(host="0.0.0.0", port=5000)`,"web.py"],
+ ["p","Ejecútalo y abre `http://raspberrypi.local:5000` desde cualquier dispositivo de tu red. Si falta Flask, instálalo con `sudo apt install python3-flask`."],
+ ["h","Más ideas"],
+ ["tbl",["Proyecto","Qué es"],[["Centro multimedia","Kodi o LibreELEC para ver tus películas y series en la tele."],["Consola retro","Emuladores de consolas clásicas (con juegos que tengas legalmente)."],["Bloqueador de anuncios","Pi-hole bloquea la publicidad en toda la red de tu casa."],["Domótica","Home Assistant controla luces, enchufes y sensores."],["Servidor de archivos","Comparte un disco USB con todos los equipos de casa."],["Estación meteorológica","Sensores de temperatura y humedad que guardan datos y los muestran en una web."]]]]},
+{id:"pico",ic:"🟢",c:"#16a34a",t:"Raspberry Pi Pico y MicroPython",d:"El microcontrolador de Raspberry Pi.",b:[
+ ["p","La **Raspberry Pi Pico** es un **microcontrolador** barato (como un Arduino): no tiene Linux ni escritorio, ejecuta un solo programa al encenderse. Se programa en **MicroPython** (Python para microcontroladores) o en C/C++. La **Pico W** y la **Pico 2 W** añaden Wi-Fi."],
+ ["img","e_pico","Instalar MicroPython en la Pico."],
+ ["steps",["Descarga el archivo de MicroPython (.uf2) para tu modelo desde **micropython.org** o desde la documentación de Raspberry Pi.","Mantén pulsado **BOOTSEL** mientras conectas la Pico por USB: aparecerá como una memoria USB.","Arrastra el archivo .uf2 a esa unidad. La Pico se reinicia sola.","En **Thonny**, abajo a la derecha, elige **MicroPython (Raspberry Pi Pico)**. Ya puedes escribir código y pulsar ▶ Run."]],
+ ["code","py",`from machine import Pin
+import time
+
+led = Pin("LED", Pin.OUT)   # el LED de la placa (en la Pico original sin Wi-Fi también vale Pin(25))
+
+while True:
+    led.toggle()            # cambia de encendido a apagado
+    time.sleep(0.5)`,"main.py"],
+ ["tip","Guarda el programa en la Pico con el nombre **main.py**: así se ejecutará solo cada vez que la conectes, incluso sin computador."]]},
+{id:"cuidados",ic:"🧯",c:"#ef4444",t:"Cuidados y errores comunes",d:"Alimentación, temperatura, microSD y qué hacer si algo falla.",b:[
+ ["tbl",["Problema","Qué hacer"],[["Aparece un rayo o aviso de bajo voltaje","La fuente no da suficiente corriente: usa la oficial."],["No arranca (pantalla negra)","Revisa la microSD (vuelve a grabarla con Imager), el cable HDMI (usa el puerto HDMI 0) y la fuente."],["Va lenta o se calienta mucho","Añade disipador o ventilador y mira la temperatura con `vcgencmd measure_temp`."],["La microSD se corrompió","Pasa por desenchufarla sin apagar. Apaga siempre bien y guarda copias de tus archivos."],["SSH no conecta","Comprueba que SSH esté activado, que estéis en la misma red y prueba con la IP."],["Un GPIO dejó de funcionar","Puede haberse dañado por 5 V o un cortocircuito: prueba con otro pin."]]],
+ ["h","Buenas costumbres"],
+ ["steps",["Conecta y desconecta circuitos de los GPIO **con la Raspberry Pi apagada**.","Usa resistencias con los LEDs y revisa dos veces antes de alimentar.","Haz **copias de seguridad** de tus proyectos (por ejemplo, en GitHub o en un pendrive).","Cambia la contraseña por una segura si la expones a internet y mantén el sistema actualizado."]],
+ ["tip","La documentación oficial en **raspberrypi.com/documentation** está muy bien explicada y se mantiene al día con los modelos nuevos."]]}],
+ q:[
+ ["que","¿Qué es una Raspberry Pi?","Un computador completo del tamaño de una tarjeta",["Un microcontrolador sin sistema operativo","Un teléfono","Un tipo de router"],"Tiene procesador, RAM, USB, HDMI y ejecuta Linux."],
+ ["que","¿Qué modelo NO es un computador sino un microcontrolador?","Raspberry Pi Pico",["Raspberry Pi 5","Raspberry Pi 4","Raspberry Pi 500"],"La Pico se parece más a un Arduino: sin Linux, un solo programa."],
+ ["que","¿Qué lenguaje se usa más con Raspberry Pi?","Python",["Kotlin","COBOL","Swift"],"Python viene instalado y la librería gpiozero facilita usar los pines."],
+ ["que","¿Por qué conviene la fuente oficial?","Porque un cargador débil causa cortes y errores por bajo voltaje",["Porque es más bonita","Porque trae Wi-Fi","No importa la fuente"],"La Pi 5 recomienda la fuente oficial de 27 W."],
+ ["placa","¿A qué voltaje trabajan los pines GPIO?","3,3 V",["5 V","12 V","220 V"],"Conectarles 5 V puede dañar la placa."],
+ ["placa","¿Dónde está el sistema operativo de la Raspberry Pi?","En la tarjeta microSD",["En el cable HDMI","En el ventilador","En los pines GPIO"],"La microSD hace de disco duro (también se puede arrancar desde USB o SSD)."],
+ ["placa","¿Qué conector de vídeo usan la Raspberry Pi 4 y la 5?","Micro-HDMI",["VGA","HDMI tamaño normal","DisplayPort"],"Necesitas un cable o adaptador de micro-HDMI a HDMI."],
+ ["instalar","¿Con qué programa se graba el sistema en la microSD?","Raspberry Pi Imager",["Arduino IDE","Android Studio","Paint"],"Eliges modelo, sistema y tarjeta, y puedes configurar usuario, Wi-Fi y SSH."],
+ ["instalar","¿Qué sistema operativo se recomienda para empezar?","Raspberry Pi OS (64-bit)",["Windows 95","Android 2","MS-DOS"],"Es el sistema oficial, basado en Debian Linux."],
+ ["instalar","¿Para qué sirve «Edit settings» en Imager?","Configurar usuario, contraseña, Wi-Fi y SSH antes del primer arranque",["Cambiar el color de la placa","Overclockear el procesador","Instalar Arduino"],"Así la Raspberry Pi arranca ya conectada y lista para usar."],
+ ["terminal","¿Qué comando lista los archivos de la carpeta actual?","ls",["cd","rm","sudo"],"cd cambia de carpeta y pwd muestra dónde estás."],
+ ["terminal","¿Para qué sirve sudo?","Ejecutar una orden como administrador",["Apagar la pantalla","Borrar todo","Abrir Thonny"],"Por ejemplo: sudo apt install programa."],
+ ["terminal","¿Cómo se actualiza el sistema?","sudo apt update y después sudo apt full-upgrade",["Desenchufándola","Con el botón RESET","No se puede actualizar"],"update descarga la lista y full-upgrade instala las actualizaciones."],
+ ["terminal","¿Qué debes hacer antes de desenchufarla?","Apagarla bien (menú, sudo shutdown -h now o el botón de la Pi 5)",["Nada","Sacar la microSD","Pulsar Ctrl+C"],"Desenchufarla sin apagar puede corromper la microSD."],
+ ["remoto","¿Qué es SSH?","Una forma de usar la terminal de la Raspberry Pi desde otro equipo",["Un tipo de cable","Un lenguaje de programación","Un sensor"],"Por ejemplo: ssh usuario@raspberrypi.local."],
+ ["remoto","¿Qué comando muestra la IP de la Raspberry Pi?","hostname -I",["ip-show","whoami","ls -ip"],"También puedes verla en la configuración de tu router."],
+ ["remoto","¿Qué permite Raspberry Pi Connect?","Usar el escritorio o la terminal a distancia desde el navegador",["Cargar la batería","Grabar la microSD","Conectar un Arduino"],"Es el servicio oficial de acceso remoto."],
+ ["python","¿Cómo marca Python los bloques de código?","Con la sangría (espacios al inicio de la línea)",["Con llaves { }","Con punto y coma","Con BEGIN y END"],"Después de : la línea siguiente va con sangría."],
+ ["python","¿Qué imprime este código?","1, 2 y 3 (una por línea)",["0, 1, 2 y 3","1, 2, 3 y 4","Nada"],"range(1, 4) llega hasta 3: el último número no se incluye.",`for i in range(1, 4):
+    print(i)`],
+ ["python","¿Qué editor de Python viene con Raspberry Pi OS?","Thonny",["Android Studio","Arduino IDE","Excel"],"Es sencillo y muestra los resultados en el Shell."],
+ ["gpio","¿Qué número GPIO corresponde al pin físico 11?","GPIO17",["GPIO11","GPIO2","GPIO26"],"Por eso en el código se escribe LED(17)."],
+ ["gpio","En gpiozero, LED(17) se refiere a…","El GPIO17 (numeración BCM)",["El pin físico 17","El LED número 17 de la placa","17 voltios"],"gpiozero usa la numeración GPIO/BCM."],
+ ["gpio","¿Qué pin físico es GND?","El 6 (también 9, 14, 20, 25, 30, 34 y 39)",["El 1","El 2","El 11"],"Los pines 1 y 17 son 3,3 V; el 2 y el 4 son 5 V."],
+ ["gpio","¿Qué comando muestra el mapa de pines en la terminal?","pinout",["gpiomap","showpins","ls /pins"],"Viene incluido en Raspberry Pi OS."],
+ ["gpio","¿Qué hace boton.when_pressed = led.on?","Enciende el LED cuando se pulsa el botón",["Apaga la Raspberry Pi","Hace una foto","Borra el programa"],"gpiozero permite asociar funciones a eventos."],
+ ["proyectos","¿Qué comando hace una foto con el módulo de cámara?","rpicam-still -o foto.jpg",["camera.exe","photo now","ls foto"],"En sistemas antiguos se llamaba libcamera-still."],
+ ["proyectos","¿Qué hace Pi-hole?","Bloquea la publicidad en toda la red",["Mide la temperatura","Graba vídeos","Programa Arduinos"],"Funciona como servidor DNS de tu casa."],
+ ["proyectos","Con Flask y host 0.0.0.0, ¿desde dónde se ve tu web?","Desde cualquier dispositivo de tu red",["Solo desde la Raspberry Pi","Desde la microSD","Desde ningún lado"],"Abre http://raspberrypi.local:5000 en otro equipo."],
+ ["pico","¿Cómo se pone la Pico en modo para instalar MicroPython?","Manteniendo pulsado BOOTSEL al conectarla",["Pulsando RESET 7 veces","Con sudo apt","No hace falta nada"],"Aparece como una memoria USB y se arrastra el archivo .uf2."],
+ ["pico","¿Con qué nombre se guarda el programa para que la Pico lo ejecute sola al encender?","main.py",["start.exe","programa.ino","index.html"],"Se ejecuta automáticamente cada vez que recibe alimentación."],
+ ["pico","¿Qué hace led.toggle()?","Cambia el LED de encendido a apagado o al revés",["Lo apaga para siempre","Mide la luz","Cambia de color"],"Es como pulsar un interruptor."],
+ ["cuidados","¿Qué indica el aviso de bajo voltaje (el rayo)?","Que la fuente no da suficiente corriente",["Que falta Wi-Fi","Que la microSD está llena","Que hay una actualización"],"Usa una fuente adecuada, como la oficial."],
+ ["cuidados","¿Qué comando muestra la temperatura del procesador?","vcgencmd measure_temp",["temp now","sudo hot","ls -temp"],"Si se calienta mucho, añade disipador o ventilador."],
+ ["cuidados","¿Cuándo conectar o desconectar cables de los GPIO?","Con la Raspberry Pi apagada",["Siempre encendida","Solo de noche","Da igual"],"Así evitas cortocircuitos accidentales."]]};
+/* ---- Motor de las guías de electrónica (reutiliza los bloques de la guía de Android) ---- */
+const EG={ard:EG_ARD,rpi:EG_RPI};
+SYKW.cpp="void int float double bool boolean char long unsigned const if else for while do return true false byte static switch case break HIGH LOW INPUT OUTPUT INPUT_PULLUP LED_BUILTIN String";
+const egCh=(g,id)=>(EG[g]||EG.ard).ch.find(c=>c.id===id);
+const egSeen=g=>{DB.egs=DB.egs||{};return DB.egs[g]||(DB.egs[g]={})};
+adBlock=(f=>function(b){if(b[0]==="tool")return(EGT[b[1]]||(()=>""))();
+  if(b[0]==="code"&&["cpp","py","sh"].includes(b[1]))return`<div class="adcode"><div class="adch"><span>${esc(b[3]||"")}</span><button class="adcp" data-a="adcopy">Copiar</button></div><pre class="code">${hl(b[2],b[1]==="cpp"?"cpp":"python")}</pre></div>`;
+  return f.apply(this,arguments)})(adBlock);
+/* ---- Herramientas interactivas ---- */
+const E12=[10,12,15,18,22,27,33,39,47,56,68,82];
+const RCOL=[["negro","#1b1b1b"],["marrón","#7a4a24"],["rojo","#d32f2f"],["naranja","#f97316"],["amarillo","#facc15"],["verde","#16a34a"],["azul","#2563eb"],["violeta","#7c3aed"],["gris","#9ca3af"],["blanco","#f5f5f5"]];
+const RVALS=(()=>{const a=[];for(let e=0;e<=5;e++)for(const b of E12){const v=b*10**e;if(v<=1e6)a.push(v)}return a})();
+const ohmFmt=v=>v>=1e6?(v/1e6).toLocaleString("es")+" MΩ":v>=1e3?(v/1e3).toLocaleString("es")+" kΩ":v.toLocaleString("es")+" Ω";
+function rBands(v){let e=0;while(v>=100){v/=10;e++}while(v<10){v*=10;e--}v=Math.round(v);return[Math.floor(v/10),v%10,e]}
+function rSvg(v,big){const[a,b,m]=rBands(v),cs=[RCOL[a][1],RCOL[b][1],m<0?"#c9a227":RCOL[m][1],"#c9a227"];
+  return`<svg class="ersv ${big?"big":""}" viewBox="0 0 160 40" role="img" aria-label="Resistencia de ${ohmFmt(v)}"><path d="M0 20H34M126 20H160" stroke="#a7a9ac" stroke-width="3"/><rect x="30" y="7" width="100" height="26" rx="11" fill="#e9d6ae" stroke="#b79f73"/>${cs.map((c,i)=>`<rect x="${44+i*14+(i===3?16:0)}" y="7" width="8" height="26" fill="${c}" stroke="rgba(0,0,0,.15)" stroke-width=".5"/>`).join("")}</svg>`}
+const rNames=v=>{const[a,b,m]=rBands(v);return`${RCOL[a][0]} · ${RCOL[b][0]} · ${m<0?"dorado":RCOL[m][0]} · dorado (±5 %)`};
+const ELEDS=[["r","Rojo",2.0,"#ef4444"],["a","Amarillo",2.1,"#facc15"],["v","Verde",2.2,"#22c55e"],["b","Azul",3.1,"#3b82f6"],["w","Blanco",3.1,"#f8fafc"]];
+const egOhm=()=>DB.egohm||(DB.egohm={vs:5,led:"r",ma:10});
+const egBnd=()=>DB.egbnd||(DB.egbnd={v:220});
+const EGT={
+ ohm:()=>{const o=egOhm(),L=ELEDS.find(l=>l[0]===o.led)||ELEDS[0],I=o.ma/1000,raw=(o.vs-L[2])/I,ok=o.vs>L[2]+.2;
+  const R=ok?RVALS.find(v=>v>=raw)||RVALS[RVALS.length-1]:0,ireal=ok?(o.vs-L[2])/R*1000:0,P=ok?ireal*ireal*R/1000:0;
+  return`<div class="egt" id="egt-ohm"><div class="egrow"><b>Alimentación</b><div class="chips">${[[5,"5 V (Arduino UNO)"],[3.3,"3,3 V (Raspberry Pi, ESP32)"]].map(([v,n])=>`<button class="chip ${o.vs===v?"on":""}" data-a="egset" data-t="ohm" data-k="vs" data-v="${v}">${n}</button>`).join("")}</div></div>
+   <div class="egrow"><b>Color del LED</b><div class="chips">${ELEDS.map(l=>`<button class="chip ${o.led===l[0]?"on":""}" data-a="egset" data-t="ohm" data-k="led" data-v="${l[0]}"><i class="egdot" style="background:${l[3]}"></i>${l[1]} · ${String(l[2]).replace(".",",")} V</button>`).join("")}</div></div>
+   <div class="egrow"><b>Corriente deseada</b><div class="chips">${[5,10,15,20].map(m=>`<button class="chip ${o.ma===m?"on":""}" data-a="egset" data-t="ohm" data-k="ma" data-v="${m}">${m} mA</button>`).join("")}</div></div>
+   ${ok?`<div class="egres"><div class="egf">R = (${String(o.vs).replace(".",",")} V − ${String(L[2]).replace(".",",")} V) ÷ ${String(I).replace(".",",")} A = <b>${Math.round(raw)} Ω</b></div>
+    ${rSvg(R,1)}<div class="egrv">Usa una de <b>${ohmFmt(R)}</b></div><small>${rNames(R)}</small>
+    <p>Con ${ohmFmt(R)} pasarán unos <b>${ireal.toFixed(1).replace(".",",")} mA</b> y la resistencia disipará ${P.toFixed(0)} mW (una de ¼ W aguanta hasta 250 mW).</p></div>`:
+    `<div class="egres bad"><p>⚠️ Con ${String(o.vs).replace(".",",")} V no hay voltaje suficiente para un LED ${L[1].toLowerCase()} de ${String(L[2]).replace(".",",")} V con una resistencia. Usa una alimentación mayor o un LED rojo.</p></div>`}
+   ${o.ma>=15?`<p class="egwarn">⚠️ Está cerca del máximo que da un pin. Con 5–10 mA el LED ya brilla bastante; en la Arduino UNO R4 y en la Raspberry Pi mejor no pasar de unos 8 mA.</p>`:""}
+   <p class="muted egnote">El voltaje de cada LED es aproximado: mira la hoja de datos del tuyo (los verdes y azules brillantes suelen necesitar unos 3 V). Si dudas, elige la resistencia un poco más alta: el LED brillará algo menos, pero estará protegido.</p></div>`},
+ bands:()=>{const o=egBnd(),i=Math.max(0,RVALS.indexOf(o.v));
+  return`<div class="egt" id="egt-bands"><div class="egres">${rSvg(o.v,1)}<div class="egrv"><b>${ohmFmt(o.v)}</b></div><small>${rNames(o.v)}</small></div>
+   <input type="range" id="egbr" min="0" max="${RVALS.length-1}" value="${i}" aria-label="Valor de la resistencia">
+   <div class="chips egcom">${[100,220,330,470,1000,2200,4700,10000,100000].map(v=>`<button class="chip ${o.v===v?"on":""}" data-a="egset" data-t="bands" data-k="v" data-v="${v}">${ohmFmt(v)}</button>`).join("")}</div>
+   <div class="egcode">${RCOL.map(([n,c],k)=>`<span><i style="background:${c}"></i>${k} ${n}</span>`).join("")}<span><i style="background:#c9a227"></i>dorado ±5 %</span><span><i style="background:#c0c0c0"></i>plata ±10 %</span></div>
+   <p class="muted egnote">Lee las bandas empezando por el lado contrario a la banda dorada: <b>1.ª y 2.ª</b> son las cifras, la <b>3.ª</b> es cuántos ceros añadir (el multiplicador) y la <b>última</b> es la tolerancia. Ejemplo: amarillo (4), violeta (7), rojo (×100) = 4.700 Ω = 4,7 kΩ.</p></div>`},
+ pinout:()=>{const v=curV(),sel=+(v.pin||11),P=RPIN.find(p=>p[0]===sel)||RPIN[10];let s="";
+  for(const[n,name,t] of RPIN){const c=(n-1)%2,r=(n-1)>>1,x=c?110:90,y=10+r*12.4,on=n===sel;
+    s+=`<g class="egpn ${on?"on":""}" data-a="egpin" data-p="${n}" role="button" aria-label="Pin ${n}: ${name}"><rect x="${c?100:52}" y="${y-5.6}" width="48" height="11.2" rx="3" fill="transparent"/><circle cx="${x}" cy="${y}" r="4.6" fill="${RPT[t][1]}" stroke="${on?"var(--text)":"rgba(0,0,0,.35)"}" stroke-width="${on?2:1}"/><text x="${c?x+9:x-9}" y="${y+2.2}" font-size="6" text-anchor="${c?"start":"end"}" fill="var(--text)"${on?' font-weight="800"':""}>${name}</text><text x="${x}" y="${y+2}" font-size="4.6" text-anchor="middle" fill="${t==="gnd"?"#fff":"#111"}" font-weight="700">${n}</text></g>`}
+  return`<div class="egt egpo" id="egt-pinout"><div class="egpw">
+   <div class="egpi"><div class="egpn1" style="--pc:${RPT[P[2]][1]}">${P[0]}</div><b>${esc(P[1])}</b><small>${RPT[P[2]][0]}</small><p>${esc(P[3]||RPT[P[2]][2])}</p>${(P[1].match(/GPIO(\d+)/)||[])[1]?`<code>En gpiozero: LED(${P[1].match(/GPIO(\d+)/)[1]})</code>`:""}</div><svg class="egpsv" viewBox="34 0 132 256" role="img" aria-label="Mapa de pines GPIO"><rect x="80" y="2" width="40" height="252" rx="4" fill="#14532d"/>${s}</svg></div>
+   <div class="egleg">${Object.values(RPT).map(([n,c])=>`<span><i style="background:${c}"></i>${n}</span>`).join("")}</div>
+   <p class="muted egnote">El pin 1 tiene la soldadura cuadrada, en una esquina. Con los pines GPIO en el borde de arriba y el pin 1 a la izquierda, los impares quedan en la fila interior y los pares en la del borde.</p></div>`}};
+const RPT={v3:["3,3 V","#f59e0b","Da 3,3 V para alimentar sensores pequeños."],v5:["5 V","#ef4444","Da 5 V de la fuente. ¡Nunca lo conectes a un GPIO!"],gnd:["GND (tierra)","#374151","Tierra (0 V): cierra los circuitos."],gpio:["GPIO de uso general","#22c55e","Entrada o salida digital de 3,3 V."],i2c:["GPIO · I2C","#06b6d4","También sirve para el bus I2C (pantallas, sensores)."],spi:["GPIO · SPI","#a855f7","También sirve para el bus SPI."],uart:["GPIO · UART (serie)","#ec4899","También sirve para la comunicación serie."],id:["Reservado (ID EEPROM)","#9ca3af","Reservado para identificar placas de expansión (HAT). Mejor no usarlo."]};
+const RPIN=[[1,"3V3","v3"],[2,"5V","v5"],[3,"GPIO2 SDA","i2c","GPIO2: datos (SDA) del bus I2C. Tiene resistencia pull-up física: buena para un botón."],[4,"5V","v5"],[5,"GPIO3 SCL","i2c","GPIO3: reloj (SCL) del bus I2C."],[6,"GND","gnd"],[7,"GPIO4","gpio"],[8,"GPIO14 TXD","uart","GPIO14: transmisión (TX) del puerto serie."],[9,"GND","gnd"],[10,"GPIO15 RXD","uart","GPIO15: recepción (RX) del puerto serie."],
+ [11,"GPIO17","gpio"],[12,"GPIO18 PWM","gpio","GPIO18: admite PWM por hardware (brillo, servos, sonido)."],[13,"GPIO27","gpio"],[14,"GND","gnd"],[15,"GPIO22","gpio"],[16,"GPIO23","gpio"],[17,"3V3","v3"],[18,"GPIO24","gpio"],[19,"GPIO10 MOSI","spi"],[20,"GND","gnd"],
+ [21,"GPIO9 MISO","spi"],[22,"GPIO25","gpio"],[23,"GPIO11 SCLK","spi"],[24,"GPIO8 CE0","spi"],[25,"GND","gnd"],[26,"GPIO7 CE1","spi"],[27,"ID_SD","id"],[28,"ID_SC","id"],[29,"GPIO5","gpio"],[30,"GND","gnd"],
+ [31,"GPIO6","gpio"],[32,"GPIO12 PWM","gpio","GPIO12: admite PWM por hardware."],[33,"GPIO13 PWM","gpio","GPIO13: admite PWM por hardware."],[34,"GND","gnd"],[35,"GPIO19","gpio"],[36,"GPIO16","gpio"],[37,"GPIO26","gpio"],[38,"GPIO20","gpio"],[39,"GND","gnd"],[40,"GPIO21","gpio"]];
+function egToolRefresh(t){const el=$("#egt-"+t);if(el){el.outerHTML=EGT[t]();egBind()}}
+function egBind(){const r=$("#egbr");if(r)r.oninput=()=>{egBnd().v=RVALS[+r.value];save();const el=$("#egt-bands");if(el){const p=+r.value;el.outerHTML=EGT.bands();egBind();const n=$("#egbr");if(n){n.value=p;n.focus()}}}}
+/* ---- Vistas ---- */
+const ETOOLS=[["ohm","🧮","Calculadora de resistencia para LEDs","Qué resistencia poner según el voltaje, el color del LED y la corriente."],["bands","🌈","Código de colores de resistencias","Mira las bandas de cualquier valor y aprende a leerlas."],["pinout","📍","Mapa de pines de Raspberry Pi","Los 40 pines GPIO: toca uno para ver qué es."]];
+V.elec=()=>{const st=g=>{const G=EG[g],n=G.ch.filter(c=>egSeen(g)[c.id]).length;return`${G.ch.length} capítulos · ${G.q.length} preguntas${n?` · ${n} leídos`:""}`};
+  return`<div class="adv">`+head(`${I("elec","🔌")} Electrónica`)+`<p class="adp">Aprende a crear aparatos que leen sensores, encienden luces y mueven motores. Empieza por <b>Arduino</b> si nunca has hecho electrónica: ahí está también la electrónica básica (ley de Ohm, LEDs, resistencias y protoboard).</p>
+  ${["ard","rpi"].map(g=>{const G=EG[g];return`<button class="egbig" data-a="egg" data-g="${g}" style="--cc:${G.c}"><span class="egbt">${aScene(G.hero)}</span><span class="egbx"><b>${G.ic} ${G.t}</b><small>${esc(G.intro)}</small><em>${st(g)}</em></span></button>`}).join("")}
+  <div class="sec">Herramientas</div>${ETOOLS.map(([k,e,t,d])=>`<button class="adrow" data-a="egtool" data-t="${k}"><span class="adn" style="--cc:#f59e0b">${e}</span><span class="slrt"><b>${t}</b><small>${d}</small></span><em class="chev"></em></button>`).join("")}
+  <p class="sldisc">ℹ️ Trabaja siempre con baja tensión (5 V, 3,3 V o pilas). Nunca manipules la corriente de los enchufes (220 V): es peligrosa.</p></div>`};
+V.egd=v=>{const G=EG[v.g]||EG.ard,sn=egSeen(G.id),n=G.ch.filter(c=>sn[c.id]).length,q=(DB.egq||{})[G.id]||{};
+  return`<div class="adv">`+head(`${G.ic} ${G.t}`)+`<div class="adhero" style="--hc:${G.c}"><div class="adhi">${aScene(G.hero)}</div><p>${esc(G.intro)}</p>
+   <div class="adbar"><i style="width:${n/G.ch.length*100}%;background:${G.c}"></i></div><small>${n} de ${G.ch.length} capítulos leídos</small></div>
+  <button class="cybig" data-a="egqs" data-g="${G.id}"><span class="cybi">❓</span><span><b>Preguntas</b><small>${G.q.length} preguntas con explicación, por capítulo o mezcladas.</small></span><em class="chev"></em></button>
+  <div class="sec">Capítulos</div>`+G.ch.map((c,i)=>`<button class="adrow" data-a="egch" data-g="${G.id}" data-id="${c.id}"><span class="adn" style="--cc:${c.c}">${c.ic}</span><span class="slrt"><b>${i+1}. ${esc(c.t)}</b><small>${esc(c.d)}${q[c.id]!=null?` · Preguntas: ${q[c.id]}%`:""}</small></span>${sn[c.id]?`<em class="sldone">✓</em>`:`<em class="chev"></em>`}</button>`).join("")+`</div>`};
+V.egc=v=>{const G=EG[v.g]||EG.ard,c=egCh(G.id,v.id);if(!c)return V.egd(v);const sn=egSeen(G.id);if(!sn[c.id]){sn[c.id]=1;save()}
+  const i=G.ch.indexOf(c),nx=G.ch[i+1],nq=G.q.filter(q=>q[0]===c.id).length;
+  return`<div class="adv">`+head(`${c.ic} ${esc(c.t)}`)+`<div class="tag" style="--lv:${c.c}">${G.t} · capítulo ${i+1} de ${G.ch.length}</div>`+c.b.map(adBlock).join("")+
+  (nq?`<button class="btn full" style="--lv:${G.c};margin-top:14px" data-a="egqcat" data-g="${G.id}" data-c="${c.id}">❓ Practicar ${nq} preguntas de este capítulo</button>`:"")+
+  (nx?`<button class="adnext" data-a="egch" data-g="${G.id}" data-id="${nx.id}"><small>Siguiente capítulo</small><b>${nx.ic} ${esc(nx.t)}</b><em class="chev"></em></button>`:`<button class="btn ghost full" style="margin-top:10px" data-a="egqcat" data-g="${G.id}" data-c="mix">🔀 Repasar con preguntas de toda la guía</button>`)+`</div>`};
+V.egq=v=>{const G=EG[v.g]||EG.ard,d=(DB.egq||{})[G.id]||{};
+  return`<div class="adv">`+head(`❓ Preguntas de ${G.t}`)+`<p class="muted">Cada ronda trae hasta 10 preguntas con su explicación.</p>
+  <button class="btn full" data-a="egqcat" data-g="${G.id}" data-c="mix">🔀 Mezcla de toda la guía · 10 preguntas</button><div class="sec">Por capítulo</div>`+
+  G.ch.filter(c=>G.q.some(q=>q[0]===c.id)).map(c=>{const n=G.q.filter(q=>q[0]===c.id).length,p=d[c.id];
+    return`<button class="adrow" data-a="egqcat" data-g="${G.id}" data-c="${c.id}"><span class="adn" style="--cc:${c.c}">${c.ic}</span><span class="slrt"><b>${esc(c.t)}</b><small>${n} preguntas${p!=null?` · Mejor resultado: ${p}%`:""}</small></span>${p!=null?`<em class="synp ${p===100?"ok":""}">${p===100?"✓":p+"%"}</em>`:`<em class="chev"></em>`}</button>`}).join("")+`</div>`};
+V.egt=v=>{const T=ETOOLS.find(t=>t[0]===v.t)||ETOOLS[0];return`<div class="adv">`+head(`${T[1]} ${T[2]}`)+`<p class="adp">${T[3]}</p>`+EGT[T[0]]()+`</div>`};
+AFTER.egc=()=>egBind();AFTER.egt=()=>egBind();
+Object.assign(PARENT,{elec:"hubLang",egd:"elec",egc:"egd",egq:"egd",egt:"elec"});
+Object.assign(A,{
+  elecgo(){go({v:"elec"})},egg(d){SND.play("tap");go({v:"egd",g:d.g})},egch(d){SND.play("tap");go({v:"egc",g:d.g,id:d.id})},
+  egqs(d){go({v:"egq",g:d.g})},egtool(d){go({v:"egt",t:d.t})},egqcat(d){start({egq:d.g,c:d.c})},
+  egset(d){const o=d.t==="ohm"?egOhm():egBnd();o[d.k]=d.k==="led"?d.v:+d.v;save();egToolRefresh(d.t)},
+  egpin(d){curV().pin=+d.p;SND.play("tap");egToolRefresh("pinout")}});
+/* preguntas con el motor de la app */
+MODS.elec={n:"Electrónica",ic:"🔌",bg:"#f59e0b33",d:"",subs:[]};
+function egBuild(c){const G=EG[c.egq]||EG.ard,k=c.c;let pool;
+  if(k==="mix"){const by=shuf(G.ch.map(ch=>shuf(G.q.filter(q=>q[0]===ch.id))).filter(x=>x.length));pool=[];for(let r=0;pool.length<10;r++){let any=0;by.forEach(x=>{if(x[r]&&pool.length<10){pool.push(x[r]);any=1}});if(!any)break}}
+  else pool=shuf(G.q.filter(q=>q[0]===k)).slice(0,10);
+  return shuf(pool).map(([ch,q,a,w,e,code])=>({m:"elec",s:G.id+":"+ch,l:0,k:"mc",tg:`${G.t} · ${(egCh(G.id,ch)||{t:""}).t}`,q,c:code||"",hl:code?(G.id==="ard"?"cpp":"python"):"",o:[a,...w],a,e}))}
+build=(f=>function(c){return c&&c.egq?egBuild(c):f.apply(this,arguments)})(build);
+{const f=AFTER.res;AFTER.res=v=>{f&&f(v);const c=S&&S.cfg;
+  if(c&&c.egq&&c.c!=="mix"&&!S.egSaved){S.egSaved=1;const n=S.res.length,k=S.res.filter(r=>r.ok).length;
+    DB.egq=DB.egq||{};const d=DB.egq[c.egq]||(DB.egq[c.egq]={});d[c.c]=Math.max(d[c.c]||0,Math.round(k/n*100));save()}}}
+{const p=PARENT.play,r=PARENT.res,to=()=>{const i=stack.findIndex(s=>s.v==="egq");return i>=0?"egq":"egd"};
+  PARENT.play=v=>S&&S.cfg&&S.cfg.egq?to():typeof p==="function"?p(v):p;PARENT.res=v=>S&&S.cfg&&S.cfg.egq?to():typeof r==="function"?r(v):r}
+/* ---- Menú: Electrónica disponible ---- */
+HICO.elecl="elec";
+A.hgo=(f=>function(d){if(d.m==="elecl")return go({v:"elec"});return f.apply(this,arguments)})(A.hgo);
+{const sec=HUB.hubLang.sec.find(s=>/Tecnolog/.test(s[0]));if(sec){const r=sec[1].find(x=>x[2]==="elec");
+  if(r){r[0]="elecl";r[4]="Electrónica: Arduino y Raspberry Pi";r[5]="Ley de Ohm, LEDs, protoboard, programar Arduino, Raspberry Pi con Linux, Python y GPIO. Con circuitos dibujados, herramientas y preguntas."}}}
+V.soonl=(f=>function(v){if(v.s==="elec")return V.elec();return f.apply(this,arguments)})(V.soonl);
+/* ==/ELEC== */
 render();
 </script>
 </body>
