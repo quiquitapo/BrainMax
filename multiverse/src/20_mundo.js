@@ -107,6 +107,7 @@ let tiposManzana = [];
 function generaCiudad(){
   edificios.forEach((b)=> liberaMalla(b.m)); liberaMalla(MUN.lejos);
   edificios = []; arboles = []; farolas = []; coches = []; cosas = []; marcas = []; escombrosFijos = []; tiposManzana = [];
+  if (mapa.d2){ prepara2D(); return; } salde2D();
   const R = mulberry32(mapa.semilla), nx = 5 + EXTRA*2, ny = 4 + EXTRA*2;
   const lejos = new Malla();
   for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++){

@@ -8,11 +8,11 @@ const PJ = {
              hab:{ z:['PUÑOS', 'PUÑOS+'], x:['EMBESTIDA', 'EMBESTIDA+'], c:['AGARRE', 'METEORO'], v:['FURIA', 'FURIA'] } },
   tornado: { nombre:'HEROÍNA TORNADO', titulo:'Tornado del Terror', hp:1420, pot:1.1, esc:0.86, vel:225, vuela:true, velVuelo:2.05, bando:'heroe', img:'tornado', color:'#4fe39b', estilo:'Control a distancia', stats:[3, 4, 5],
              hab:{ z:['ESCOMBROS', 'ESCOMBROS+'], x:['PRESA', 'PRESA+'], c:['TORNADO', 'EDIFICIO'], v:['PODER MÁX.', 'PODER MÁX.'] } },
-  cenit:   { nombre:'CENIT', titulo:'La Hoja del Eclipse', hp:1300, pot:0.88, esc:1.0, vel:250, vuela:false, bando:'heroe', img:'cenit', color:'#ffb52e', estilo:'Velocidad y precisión', stats:[3, 5, 3],
-             hab:{ z:['DANZA', 'DANZA+'], x:['MEDIALUNA', 'TRIPLE LUNA'], c:['PASO CERO', 'ECLIPSE'], v:['CORONA', 'CORONA'] } }
+  ascua:   { nombre:'ASCUA', titulo:'La Forja Andante', hp:1300, pot:0.88, esc:1.0, vel:250, vuela:false, bando:'heroe', img:'ascua', color:'#ff8a2e', estilo:'Fuego y contragolpe', stats:[3, 5, 3],
+             hab:{ z:['MARTILLEO', 'MARTILLEO+'], x:['COLADA', 'TRIPLE COLADA'], c:['VAPOR', 'FUNDICIÓN'], v:['FRAGUA', 'FRAGUA'] } }
 };
-const SLOTS = ['boros', 'regente', 'tornado', 'cenit'];
-const ULTI_NOMBRE = { boros:'RÁFAGA METEÓRICA', regente:'FURIA VILTRUMITA', tornado:'PODER MÁXIMO', cenit:'CORONA SOLAR' };
+const SLOTS = ['boros', 'regente', 'tornado', 'ascua'];
+const ULTI_NOMBRE = { boros:'RÁFAGA METEÓRICA', regente:'FURIA VILTRUMITA', tornado:'PODER MÁXIMO', ascua:'FRAGUA TOTAL' };
 const NIVELES = ['FÁCIL', 'NORMAL', 'DIFÍCIL', 'LEYENDA'];
 const GRAV = 1700;
 const LIBRES = ['quieto', 'anda', 'corre', 'vuela', 'bloquea'];
@@ -33,7 +33,7 @@ const HAB_PJ = {
   boros:   { z:{ coste:[25, 20], cd:[3.5, 3.0] }, x:{ coste:[35, 30], cd:[5.0, 4.0] }, c:{ coste:[30, 120], cd:[6.0, 12.0] } },
   regente: { z:{ coste:[25, 20], cd:[3.5, 3.0] }, x:{ coste:[30, 25], cd:[5.0, 4.0] }, c:{ coste:[35, 110], cd:[7.0, 11.0] } },
   tornado: { z:{ coste:[25, 20], cd:[4.0, 3.2] }, x:{ coste:[30, 25], cd:[5.0, 4.0] }, c:{ coste:[35, 110], cd:[7.0, 11.0] } },
-  cenit:   { z:{ coste:[25, 20], cd:[3.6, 3.0] }, x:{ coste:[25, 25], cd:[3.8, 3.4] }, c:{ coste:[28, 110], cd:[5.0, 11.0] } }
+  ascua:   { z:{ coste:[25, 20], cd:[3.6, 3.0] }, x:{ coste:[25, 25], cd:[3.8, 3.4] }, c:{ coste:[28, 110], cd:[5.0, 11.0] } }
 };
 const habDe = (f)=> HAB_PJ[f.pj];
 // cadena de cuatro golpes: rápido, rápido, gancho y remate que lanza
@@ -47,7 +47,7 @@ const GOLPES_PJ = {
   tornado: [
     { dur:0.26, imp:0.11, dmg:23, kb:150, alc:100, psi:true }, { dur:0.26, imp:0.11, dmg:24, kb:160, alc:100, psi:true },
     { dur:0.32, imp:0.13, dmg:30, kb:190, alc:108, psi:true }, { dur:0.50, imp:0.21, dmg:54, kb:900, kbz:380, alc:125, psi:true } ],
-  cenit: [
+  ascua: [
     { dur:0.20, imp:0.07, dmg:24, kb:120, alc:62, hoja:0.5 }, { dur:0.20, imp:0.07, dmg:25, kb:120, alc:62, hoja:-0.5 },
     { dur:0.26, imp:0.10, dmg:32, kb:150, alc:66, hoja:0.9 }, { dur:0.42, imp:0.15, dmg:58, kb:740, kbz:400, alc:74, hoja:1.4 } ]
 };
@@ -57,7 +57,7 @@ const RAYO_F = { carga:0.30, dura:0.80, largo:1250, ancho:46, dmg:270, col:['rgb
 const CANON  = { carga:1.15, dura:1.6,  largo:2400, ancho:124, dmg:520 };
 const C_MAX = 470, C_MIN = 110;
 const FORMA_DUR = 24;
-const colDe = (f)=> f.eco ? '#b9a6ff' : f.forma ? { boros:'#ff8ae0', regente:'#ff5a2c', tornado:'#7affc4', cenit:'#ffd76a' }[f.pj] : PJ[f.pj].color;
+const colDe = (f)=> f.eco ? '#b9a6ff' : f.forma ? { boros:'#ff8ae0', regente:'#ff5a2c', tornado:'#7affc4', ascua:'#ffd76a' }[f.pj] : PJ[f.pj].color;
 
 function nuevoLuchador(pj, x, y, cara, cpu){
   const D = PJ[pj];
@@ -243,7 +243,7 @@ function golpea(at, df, o){
   fxChispas(hx, hy, hz, grande ? 20 : 8, col, grande ? 700 : 400, a, 1.3);
   if (grande){ fxAnillo(hx, hy, 6, 62, 0.28, col, 4, hz); luz(hx, hy, hz, 260, col3(col), 6, 0.25); }
   const reg = at.pj === 'regente' ? 1.2 : 1;
-  sfx(at.pj === 'cenit' && !o.puno ? (grande ? 'corteFuerte' : 'corte') : grande ? 'golpeFuerte' : 'golpe', (o.vol || 1)*reg, df);
+  sfx(grande ? 'golpeFuerte' : 'golpe', (o.vol || 1)*reg, df);
   hitStop((o.hs || 0.045)*(critico ? 1.6 : 1)); temblor(o.tem || 2, grande ? 0.35 : 0.12); empujaCam(Math.cos(a), Math.sin(a), grande ? 9 : 2.5);
   if (grande && (o.hs || 0) >= 0.12) impactoFoto(col);
   if (critico){ fxNumero(hx, hy, hz + 46, 'CONTRA', '#ffffff'); sfx('critico', 1, df); }
@@ -485,7 +485,7 @@ function transforma(f){
   if (!puedeUsar(f, 'v', !f.cpu)) return;
   ponEst(f, 'transforma'); f.inv = 1.6; f.vx = f.vy = 0;
   sfx('transforma');
-  const B = { cenit:['¡CORONA SOLAR!', 'CENIT DESATA EL ECLIPSE'], boros:['¡RÁFAGA METEÓRICA!', 'BOROS LIBERA SU FORMA FINAL'], regente:['¡FURIA VILTRUMITA!', 'EL REGENTE DESATA TODA SU FUERZA'], tornado:['¡PODER MÁXIMO!', 'TORNADO LIBERA TODO SU PODER PSÍQUICO'] }[f.pj];
+  const B = { ascua:['¡FRAGUA TOTAL!', 'ASCUA ABRE TODAS LAS VÁLVULAS'], boros:['¡RÁFAGA METEÓRICA!', 'BOROS LIBERA SU FORMA FINAL'], regente:['¡FURIA VILTRUMITA!', 'EL REGENTE DESATA TODA SU FUERZA'], tornado:['¡PODER MÁXIMO!', 'TORNADO LIBERA TODO SU PODER PSÍQUICO'] }[f.pj];
   cinematica(f, B[0], B[1]);
 }
 function actTransforma(f, dt){
@@ -647,7 +647,7 @@ function alturaSuelo(f){
 }
 // Volando va bien alto (se nota la altura) y atraviesa los edificios que se crucen.
 const ALTURA_VUELO = 92;
-function alturaVuelo(f){ return ALTURA_VUELO + Math.sin(T_JUEGO*3 + f.semilla)*4; }
+function alturaVuelo(f){ return f.pj === 'regente' ? 9 + Math.sin(T_JUEGO*3 + f.semilla)*2 : ALTURA_VUELO + Math.sin(T_JUEGO*3 + f.semilla)*4; }     // el Regente vuela a ras de suelo
 function libreEn(x, y, r){
   for (const b of edificios) if (b.etapa < 2 && x > b.x - r && x < b.x + b.w + r && y > b.y - r && y < b.y + b.h + r) return false;
   return true;
@@ -914,7 +914,7 @@ function actualizaLuchador(f, dt, inp){
     f.x += f.vx*dt; f.y += f.vy*dt;
     if (f.est !== 'aire' && f.est !== 'proy' && f.est !== 'patada2'){
       const base = alturaSuelo(f);
-      const flota = f.pj === 'tornado' && !f.ko && f.est !== 'suelo' && f.est !== 'levanta' ? 14 + Math.sin(T_JUEGO*2.2)*4 : 0;
+      const flota = f.pj === 'tornado' && !f.ko && f.est !== 'suelo' && f.est !== 'levanta' ? 14 + Math.sin(T_JUEGO*2.2)*4 : f.pj === 'regente' && ['quieto', 'intro', 'anda', 'vuela'].includes(f.est) ? 5 + Math.sin(T_JUEGO*2)*1.5 : 0;
       const obj = base + flota;
       if (f.est === 'vuela') f.z = lerp(f.z, Math.max(obj, alturaVuelo(f)), 1 - Math.exp(-6*dt));
       else if (f.z > obj + 6){
@@ -962,22 +962,22 @@ const COL_ULT = {
   boros:   ['#ff9ae8', '#ffb8f2', 'rgba(255,170,240,0.95)'],
   regente: ['#ff7a4a', '#ffb08a', 'rgba(255,120,60,0.95)'],
   tornado: ['#7affc4', '#b8ffe6', 'rgba(120,255,200,0.95)'],
-  cenit:   ['#ffc24a', '#ffe9b0', 'rgba(255,205,110,0.95)']
+  ascua:   ['#ffc24a', '#ffe9b0', 'rgba(255,205,110,0.95)']
 };
 // estados que mueven al luchador por su cuenta (sin la física normal)
 const SIN_GRAVEDAD = ['embestida', 'agarre', 'meteoro', 'danza', 'eclipse', 'persigue', 'choque'];
 let proyJ = [], vortices = [], edifVol = [];
 
-function lanzaZ(f){ if (f.pj === 'tornado') lanzaEscombros(f); else if (f.pj === 'cenit') lanzaDanza(f); else usaZ(f); }
+function lanzaZ(f){ if (f.pj === 'tornado') lanzaEscombros(f); else if (f.pj === 'ascua') lanzaDanza(f); else usaZ(f); }
 function lanzaX(f, a){
   if (f.pj === 'regente') lanzaEmbestida(f, a);
   else if (f.pj === 'tornado') lanzaPresa(f, a);
-  else if (f.pj === 'cenit') lanzaLuna(f, a);
+  else if (f.pj === 'ascua') lanzaLuna(f, a);
   else lanzaRayo(f, a);
 }
 function lanzaC(f, a, d){
   if (f.pj === 'regente'){ if (f.forma) lanzaMeteoro(f, a, d); else lanzaAgarre(f, a, d); }
-  else if (f.pj === 'cenit'){ if (f.forma) lanzaEclipse(f); else lanzaPaso(f, a, d); }
+  else if (f.pj === 'ascua'){ if (f.forma) lanzaEclipse(f); else lanzaPaso(f, a, d); }
   else if (f.pj === 'tornado'){ if (f.forma) lanzaArranca(f, a, d); else lanzaTornado(f, a, d); }
   else { if (f.forma) lanzaCanon(f, a); else lanzaPatada(f, a, d); }
 }
@@ -985,7 +985,7 @@ function lanzaC(f, a, d){
 function alcanceC(f){
   if (f.pj === 'regente') return f.forma ? 650 : 480;
   if (f.pj === 'tornado') return f.forma ? 720 : 540;
-  if (f.pj === 'cenit') return f.forma ? 420 : 430;
+  if (f.pj === 'ascua') return f.forma ? 420 : 430;
   return C_MAX;
 }
 
@@ -1430,7 +1430,7 @@ const ACT_EXTRA = {
   danza: actDanza, danzaFin: actDanzaFin, luna: actLuna, paso: actPaso, eclipse: actEclipse
 };
 // =====================================================================
-//  CENIT · la hoja del eclipse
+//  ASCUA · la forja andante
 // =====================================================================
 // Z: danza de cortes alrededor del rival
 function lanzaDanza(f){
@@ -1509,7 +1509,7 @@ function actPaso(f, dt){
 function lanzaEclipse(f){
   if (!puedeUsar(f, 'c', !f.cpu)) return;
   gasta(f, 'c'); ponEst(f, 'eclipse'); f.armadura = true; f.inv = 2.6; f.vx = f.vy = 0; f.ecObj = blanco(f, 470); f.ecN = 0; f.ecT = 0; f.ecX = f.x; f.ecY = f.y; f.ataqueId = ++ataqueId;
-  tecnica('ECLIPSE TOTAL', null, 1.4); decir(f, 'canon'); sfx('gong', 1, f); sfx('carga', 1.2, f);
+  tecnica('FUNDICIÓN', null, 1.4); decir(f, 'canon'); sfx('gong', 1, f); sfx('carga', 1.2, f);
 }
 function actEclipse(f, dt){
   const t = f.ecObj, k = f.estT; oscuroObj = 0.78; f.vx = f.vy = 0;

@@ -48,7 +48,7 @@ nav .b small{font:600 1.050rem 'Barlow Condensed';opacity:.75;margin-left:.8rem;
 .arteM.entra i{animation:entraD .55s cubic-bezier(.1,.9,.2,1) both}
 .fantasma{position:absolute;right:-1vw;top:6vh;font:italic 900 24vh/.8 'Barlow Condensed';color:transparent;-webkit-text-stroke:.12rem rgba(244,238,226,.16);white-space:nowrap;text-transform:uppercase;pointer-events:none}
 [data-pj=tornado].arte,#menuArte[data-pj=tornado]{-webkit-mask:linear-gradient(0deg,transparent 0,#000 18%,#000 84%,transparent 100%),linear-gradient(90deg,#000 84%,transparent 100%);-webkit-mask-composite:source-in;mask:linear-gradient(0deg,transparent 0,#000 18%,#000 84%,transparent 100%),linear-gradient(90deg,#000 84%,transparent 100%);mask-composite:intersect}
-[data-pj=cenit].arte,#menuArte[data-pj=cenit]{-webkit-mask:linear-gradient(0deg,transparent 0,#000 12%);mask:linear-gradient(0deg,transparent 0,#000 12%)}
+[data-pj=ascua].arte,#menuArte[data-pj=ascua]{-webkit-mask:linear-gradient(0deg,transparent 0,#000 12%);mask:linear-gradient(0deg,transparent 0,#000 12%)}
 .eco{filter:grayscale(1) brightness(.42) contrast(1.5) drop-shadow(0 0 .2rem #b9a6ff) drop-shadow(0 0 1rem #7d62ff)!important}
 /* selección */
 #p_sel header,.caja header{display:flex;align-items:center;gap:1rem}
@@ -177,3 +177,6 @@ body.enPelea #p_ajustes,body.enPelea #p_ayuda{background:rgba(8,8,12,.88)}
 @media (prefers-reduced-motion:reduce){.empieza,.lado.lista .ulti span{animation:none}}
 /* pantallas apaisadas estrechas: todo encoge con el ancho */
 @media (min-aspect-ratio:1/1) and (max-aspect-ratio:19/10) and (max-width:900px){.gran .ficha{max-width:23vw}.ficha b{font-size:2.300rem}.ficha>span{display:none}.ficho{width:6.200rem;height:7.600rem}.mapa{width:7.200rem}}
+
+/* interruptor 2D / 3D */
+.b.vista{display:inline-flex;align-self:center;gap:0;padding:.25rem;background:rgba(8,8,12,.78);border:.15rem solid rgba(255,255,255,.35);font-size:1.6rem;line-height:1;min-height:2.6rem;flex:none}.b.vista::before,.b.vista::after{display:none}.b.vista i{font-style:normal;padding:.45rem .8rem;color:#9aa0ad;min-width:2.6rem;text-align:center}.b.vista[data-v='2d'] i:first-child,.b.vista[data-v='3d'] i:last-child{background:#ffc93c;color:#0b0b0f}.b.vista.foco{border-color:#ffc93c}

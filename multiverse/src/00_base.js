@@ -42,7 +42,7 @@ const esMovil = matchMedia('(pointer: coarse)').matches;
 })();
 
 // ---------- ajustes ----------
-const AJ_DEF = { sfx:80, mus:55, voz:90, tactil:'auto', temblor:'si', numeros:'si', tiempo:'99', rondas:'3', calidad:'auto', vibra:'si', tamTactil:'m' };
+const AJ_DEF = { sfx:80, mus:55, voz:90, tactil:'auto', temblor:'si', numeros:'si', tiempo:'99', rondas:'3', calidad:'auto', vibra:'si', tamTactil:'m', vista:'3d' };
 const AJ = Object.assign({}, AJ_DEF);
 try { Object.assign(AJ, JSON.parse(localStorage.getItem('mb4_ajustes') || '{}')); } catch(e){}
 function guardaAjustes(){ try { localStorage.setItem('mb4_ajustes', JSON.stringify(AJ)); } catch(e){} }

@@ -14,22 +14,24 @@ function mezclaPose(dst, src, k){
 }
 function P(o){ return Object.assign({}, POSE0, o); }
 
-function esqueleto(p, s){
+function esqueleto(p, s, an){
+  an = an || [0, 0];
   const v = (a, L)=> [Math.sin(a)*L, Math.cos(a)*L];
   const sum = (a, b)=> [a[0] + b[0], a[1] + b[1]];
   const J = {};
-  J.cad = [0, 0];
-  J.rF = v(p.mF, DIM.muslo*s); J.pF = sum(J.rF, v(p.mF - p.rF, DIM.pierna*s));
-  J.rB = v(p.mB, DIM.muslo*s); J.pB = sum(J.rB, v(p.mB - p.rB, DIM.pierna*s));
+  J.cad = [0, 0]; J.iF = [-an[1]*0.55*s, 0]; J.iB = [an[1]*0.75*s, 0];
+  J.rF = sum(J.iF, v(p.mF, DIM.muslo*s)); J.pF = sum(J.rF, v(p.mF - p.rF, DIM.pierna*s));
+  J.rB = sum(J.iB, v(p.mB, DIM.muslo*s)); J.pB = sum(J.rB, v(p.mB - p.rB, DIM.pierna*s));
   J.cue = [Math.sin(p.lean)*DIM.torso*s, -Math.cos(p.lean)*DIM.torso*s];
   const ah = p.lean + p.cab;
   J.cab = [J.cue[0] + Math.sin(ah)*(DIM.cuello + DIM.cabeza)*s, J.cue[1] - Math.cos(ah)*(DIM.cuello + DIM.cabeza)*s];
   J.hom = [J.cue[0]*0.9, J.cue[1]*0.9];
   J.pecho = [J.cue[0]*0.66, J.cue[1]*0.66];
-  J.cF = sum(J.hom, v(p.bF, DIM.brazo*s)); J.mF = sum(J.cF, v(p.bF + p.cF, DIM.antebrazo*s));
-  J.cB = sum(J.hom, v(p.bB, DIM.brazo*s)); J.mB = sum(J.cB, v(p.bB + p.cB, DIM.antebrazo*s));
+  { const c = Math.cos(p.lean), q = Math.sin(p.lean); J.hF = [J.hom[0] - an[0]*0.62*s*c, J.hom[1] - an[0]*0.62*s*q]; J.hB = [J.hom[0] + an[0]*0.8*s*c, J.hom[1] + an[0]*0.8*s*q]; }
+  J.cF = sum(J.hF, v(p.bF, DIM.brazo*s)); J.mF = sum(J.cF, v(p.bF + p.cF, DIM.antebrazo*s));
+  J.cB = sum(J.hB, v(p.bB, DIM.brazo*s)); J.mB = sum(J.cB, v(p.bB + p.cB, DIM.antebrazo*s));
   J.angCab = ah;
-  const claves = ['cad', 'rF', 'pF', 'rB', 'pB', 'cue', 'cab', 'hom', 'pecho', 'cF', 'mF', 'cB', 'mB'];
+  const claves = ['cad', 'rF', 'pF', 'rB', 'pB', 'cue', 'cab', 'hom', 'pecho', 'cF', 'mF', 'cB', 'mB', 'iF', 'iB', 'hF', 'hB'];
   if (p.rot){
     const c = Math.cos(p.rot), sn = Math.sin(p.rot);
     for (const k of claves){ const [x, y] = J[k]; J[k] = [x*c - y*sn, x*sn + y*c]; }
@@ -391,17 +393,17 @@ function poseObjetivo(f){
   const t = T_JUEGO + f.semilla, ph = f.fase, sn = Math.sin(ph), cs = Math.cos(ph);
   const resp = Math.sin(t*3)*0.03;
   if (ganador === f && libre(f)){                       // pose de victoria
-    if (f.pj === 'cenit') return P({ lean:-0.02 + resp, cab:-0.05, mF:0.2, rF:0.1, mB:-0.2, rB:0.1, bF:2.5, cF:0.35, hoja:0.55, bB:0.25, cB:0.5 });
+    if (f.pj === 'ascua') return P({ lean:-0.02 + resp, cab:-0.05, mF:0.2, rF:0.1, mB:-0.2, rB:0.1, bF:2.5, cF:0.35, hoja:0.55, bB:0.25, cB:0.5 });
     if (f.pj === 'boros') return P({ lean:-0.05, cab:-0.3, mF:0.25, rF:0.15, mB:-0.25, rB:0.15, bF:2.95 + Math.sin(t*4)*0.05, cF:0.15, bB:0.3, cB:1.1 });
     if (f.pj === 'tornado') return P({ lean:0.0 + resp, mF:0.08, rF:0.25, mB:-0.02, rB:0.35, bF:2.3, cF:0.5, bB:0.8, cB:2.05, cab:-0.2 });
     return P({ lean:-0.05 + resp, cab:-0.2, mF:0.22, rF:0.1, mB:-0.22, rB:0.1, bF:0.85, cF:1.95, bB:0.7, cB:2.05 });
   }
   switch (f.est){
     case 'vuela':
-      if (f.pj === 'regente') return P({ suelo:0, alto:16, lean:1.25, cab:-0.55, mF:-1.15, rF:0.08, mB:-1.32, rB:0.25, bF:1.95, cF:0.02, bB:-1.2, cB:0.15 });
+      if (f.pj === 'regente') return P({ suelo:0, alto:21, lean:0.5, cab:-0.3, mF:-0.3, rF:0.2, mB:-0.55, rB:0.35, bF:-0.35, cF:0.25, bB:-0.7, cB:0.2 });
       return P({ suelo:0, alto:18, lean:0.42, cab:-0.15, mF:0.12, rF:0.55, mB:-0.32, rB:0.7, bF:-0.65, cF:0.35, bB:-0.95, cB:0.3 });
     case 'quieto': case 'intro':
-      if (f.pj === 'cenit') return P({ lean:0.16 + resp, cab:-0.08, mF:0.42, rF:0.5, mB:-0.42, rB:0.35, bF:-0.35, cF:0.75, hoja:2.0, bB:0.55, cB:1.7 });
+      if (f.pj === 'ascua') return P({ lean:0.16 + resp, cab:-0.08, mF:0.42, rF:0.5, mB:-0.42, rB:0.35, bF:-0.35, cF:0.75, hoja:2.0, bB:0.55, cB:1.7 });
       if (f.pj === 'tornado') return P({ lean:0.02 + resp, mF:0.08, rF:0.25, mB:-0.02, rB:0.35, bF:0.95, cF:1.95, bB:0.8, cB:2.05, cab:-0.05 });
       if (f.pj === 'regente') return P({ lean:0.0 + resp, mF:0.22, rF:0.1, mB:-0.22, rB:0.1, bF:0.85, cF:1.95, bB:0.7, cB:2.05, cab:-0.08 });
       if (f.forma) return P({ lean:0.02 + resp, mF:0.2, rF:0.15, mB:-0.22, rB:0.15, bF:0.25, cF:0.45, bB:0.12, cB:0.4, cab:-0.1 });
@@ -410,16 +412,16 @@ function poseObjetivo(f){
       return P({ lean:0.14, mF:0.5*sn, rF:0.2 + 0.6*Math.max(0, cs), mB:-0.5*sn, rB:0.2 + 0.6*Math.max(0, -cs),
                  bF:0.7 - 0.35*sn, cF:1.6, bB:0.4 + 0.35*sn, cB:1.8 });
     case 'corre':
-      if (f.pj === 'cenit') return P({ lean:0.72, mF:1.05*sn + 0.25, rF:0.3 + 1.35*Math.max(0, cs), mB:-1.05*sn + 0.25, rB:0.3 + 1.35*Math.max(0, -cs), bF:-0.95 + 0.1*sn, cF:0.25, hoja:0.5, bB:-1.1 - 0.1*sn, cB:0.3, cab:-0.5 });
+      if (f.pj === 'ascua') return P({ lean:0.72, mF:1.05*sn + 0.25, rF:0.3 + 1.35*Math.max(0, cs), mB:-1.05*sn + 0.25, rB:0.3 + 1.35*Math.max(0, -cs), bF:-0.95 + 0.1*sn, cF:0.25, hoja:0.5, bB:-1.1 - 0.1*sn, cB:0.3, cab:-0.5 });
       return P({ lean:0.48, mF:1.0*sn + 0.2, rF:0.3 + 1.3*Math.max(0, cs), mB:-1.0*sn + 0.2, rB:0.3 + 1.3*Math.max(0, -cs),
                  bF:0.3 - 1.0*sn, cF:1.7, bB:0.3 + 1.0*sn, cB:1.7, cab:-0.25 });
     case 'bloquea':
-      if (f.pj === 'cenit') return P({ lean:-0.08, mF:0.36, rF:0.6, mB:-0.4, rB:0.5, bF:1.15, cF:0.9, hoja:1.2, bB:1.25, cB:1.2, cab:0.12 });
+      if (f.pj === 'ascua') return P({ lean:-0.08, mF:0.36, rF:0.6, mB:-0.4, rB:0.5, bF:1.15, cF:0.9, hoja:1.2, bB:1.25, cB:1.2, cab:0.12 });
       return P({ lean:-0.06, mF:0.3, rF:0.55, mB:-0.32, rB:0.45, bF:1.25, cF:1.95, bB:1.05, cB:2.1, cab:0.18 });
     case 'golpe': {
       const G = golpesDe(f)[f.combo], u = f.estT/G.dur;
       const ext = u < 0.36 ? u/0.36 : Math.max(0, 1 - (u - 0.36)/0.64);
-      if (f.pj === 'cenit') return poseTajo(f, u);
+      if (f.pj === 'ascua') return poseTajo(f, u);
       if (f.combo === 1) return P({ lean:0.18*ext, mF:0.35, rF:0.35, mB:-0.35, rB:0.3, bF:0.5 - 0.3*ext, cF:1.9, bB:lerp(0.45, 1.58, ext), cB:lerp(1.9, 0.12, ext) });
       if (f.combo === 2){                                  // gancho ascendente
         const e2 = u < 0.4 ? suave(0, 0.4, u) : Math.max(0, 1 - (u - 0.4)/0.6);
@@ -500,8 +502,8 @@ function poseTajo(f, u){
 }
 Object.assign(POSE_EXTRA, {
   dash: (f)=>{ const ad = Math.cos(f.dashA)*f.cara; return ad > -0.1 ? P({ lean:0.75, cab:-0.4, mF:0.95, rF:1.2, mB:-0.95, rB:0.45, bF:-0.7, cF:0.6, bB:-1.0, cB:0.5, hoja:0.8 }) : P({ lean:-0.3, cab:0.25, mF:0.75, rF:0.5, mB:-0.3, rB:0.95, bF:1.1, cF:1.3, bB:0.8, cB:1.4 }); },
-  cargado: (f)=>{ if (!f.hecho){ const j = Math.sin(f.estT*70)*0.025*f.carga; return f.pj === 'cenit' ? P({ lean:0.3 + j, mF:0.7, rF:0.8, mB:-0.65, rB:0.35, bF:-1.2 + j, cF:0.35, hoja:0.3, bB:1.3, cB:0.5 }) : P({ lean:-0.16 + j, cab:0.06, mF:0.5, rF:0.6, mB:-0.5, rB:0.45, bF:-1.05 + j, cF:1.5, bB:1.15, cB:0.9 }); }
-    return f.pj === 'cenit' ? P({ lean:0.6, mF:1.0, rF:0.3, mB:-0.9, rB:0.15, bF:1.7, cF:0.05, hoja:0.05, bB:-0.8, cB:0.4 }) : P({ lean:0.62, cab:-0.15, mF:0.95, rF:0.25, mB:-0.85, rB:0.12, bF:1.68, cF:0, bB:-0.5, cB:1.2 }); },
+  cargado: (f)=>{ if (!f.hecho){ const j = Math.sin(f.estT*70)*0.025*f.carga; return f.pj === 'ascua' ? P({ lean:0.3 + j, mF:0.7, rF:0.8, mB:-0.65, rB:0.35, bF:-1.2 + j, cF:0.35, hoja:0.3, bB:1.3, cB:0.5 }) : P({ lean:-0.16 + j, cab:0.06, mF:0.5, rF:0.6, mB:-0.5, rB:0.45, bF:-1.05 + j, cF:1.5, bB:1.15, cB:0.9 }); }
+    return f.pj === 'ascua' ? P({ lean:0.6, mF:1.0, rF:0.3, mB:-0.9, rB:0.15, bF:1.7, cF:0.05, hoja:0.05, bB:-0.8, cB:0.4 }) : P({ lean:0.62, cab:-0.15, mF:0.95, rF:0.25, mB:-0.85, rB:0.12, bF:1.68, cF:0, bB:-0.5, cB:1.2 }); },
   persigue: (f)=> !f.hecho ? P({ suelo:0, alto:14, lean:-0.25, mF:0.9, rF:1.5, mB:-0.1, rB:1.1, bF:2.7, cF:0.7, bB:2.5, cB:0.8, hoja:0.9 }) : f.persN >= 3 ? P({ suelo:0, alto:14, lean:0.75, cab:0.2, mF:0.5, rF:0.9, mB:-0.5, rB:1.0, bF:0.95, cF:0.05, bB:0.85, cB:0.1, hoja:0.05 }) : P({ suelo:0, alto:14, lean:-0.35, mF:1.75, rF:0.05, mB:-0.1, rB:1.1, bF:-0.6, cF:0.7, bB:0.5, cB:1.2, hoja:0.6 }),
   estallido: ()=> P({ lean:-0.12, cab:-0.4, mF:0.4, rF:0.3, mB:-0.4, rB:0.3, bF:1.75, cF:0.15, bB:-1.75, cB:-0.1 }),
   choque: (f, t)=> P({ lean:0.24 + Math.sin(t*50)*0.02, mF:0.7, rF:0.5, mB:-0.75, rB:0.2, bF:1.55, cF:0.06, bB:1.45, cB:0.1 }),

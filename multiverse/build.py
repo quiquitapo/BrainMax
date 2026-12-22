@@ -9,7 +9,7 @@ imgs = {p.stem: 'data:image/webp;base64,' + b64(p.name) for p in sorted((D/'recu
 js = 'const IMG_SRC = ' + json.dumps(imgs) + ';\n' + '\n'.join(lee(p.name) for p in sorted((D/'src').glob('*.js')))
 html = f'''<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><title>Multiverse Battle</title>
-<meta name="claude:search" content="Videojuego de lucha en 3D para navegador, en español. Cuatro luchadores pelean en una ciudad destruible con combos, paradas, habilidades y transformaciones. Modos arcade, versus contra la CPU, dos jugadores y entrenamiento con tutorial. Se juega con teclado, mando o controles táctiles en el móvil.">
+<meta name="claude:search" content="Videojuego de lucha para navegador, en español, con escenarios 3D y 2D que se cambian con un botón. Cuatro luchadores pelean en una ciudad destruible, una calle en pixel art o una nave espacial, con combos, paradas, habilidades y transformaciones. Modos arcade, versus contra la CPU, dos jugadores y entrenamiento con tutorial. Se juega con teclado, mando o controles táctiles en el móvil.">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#0b0b0f"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <style>

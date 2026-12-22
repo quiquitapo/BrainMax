@@ -7,7 +7,7 @@ const IA_N = [
   { reac:0.19, cubre:0.46, para:0.22, esq:0.38, ataca:0.84, cadena:[3, 4], hab:0.75, persigue:0.75, rompe:0.6,  err:0.07, pausa:[0.1, 0.4] },
   { reac:0.12, cubre:0.5,  para:0.40, esq:0.46, ataca:0.95, cadena:[4, 4], hab:0.9,  persigue:0.95, rompe:0.9,  err:0.03, pausa:[0.04, 0.2] }
 ];
-const IA_DIST = { boros:120, regente:52, tornado:250, cenit:84 };
+const IA_DIST = { boros:120, regente:52, tornado:250, ascua:84 };
 const INP0 = ()=> ({ mx:0, my:0, corre:false, bloq:false, golpe:false, golpeMant:false, dash:false, z:false, v:false, xIni:false, xSuelta:false, cIni:false, cSuelta:false, apA:null, apD:null, apMag:null });
 function iaNueva(){ return { t:0, modo:'acerca', lado:1, cola:[], golpes:0, gT:0, bloqT:0, cubreA:false, vio:'', resp:null, respT:0, ap:null, apT:0, carga:0, px:0, py:0, atasco:0, persT:0, romT:0, descanso:0 }; }
 // ¿qué me está haciendo el rival ahora mismo?
@@ -28,7 +28,7 @@ function iaAmenaza(f, r){
 function iaPiensa(f, dt){
   const I = INP0(), r = rival(f); if (!r || fase !== 'pelea') return I;
   const m = f.ia || (f.ia = iaNueva()), N = IA_N[f.nivel], d = Math.hypot(r.x - f.x, r.y - f.y), a = Math.atan2(r.y - f.y, r.x - f.x), D = PJ[f.pj], rd = Math.random;
-  const corto = (f.pj === 'tornado' ? 92 : f.pj === 'cenit' ? 66 : 54)*D.esc*(f.forma && f.pj !== 'boros' ? 1.2 : 1);
+  const corto = (f.pj === 'tornado' ? 92 : f.pj === 'ascua' ? 66 : 54)*D.esc*(f.forma && f.pj !== 'boros' ? 1.2 : 1);
   m.t -= dt; m.gT -= dt; m.bloqT -= dt; m.persT -= dt; m.romT -= dt; m.descanso -= dt;
   if (f.enMax > 100) m.descanso = 0;
   // entrenamiento: muñeco configurable

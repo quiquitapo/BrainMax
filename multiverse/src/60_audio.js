@@ -80,13 +80,13 @@ const SON = {
   elige_boros:   [0.9, 1, 0.7, 2.4, (c, d)=>{ capaT(c, d, 0, 0.8, { t:'sawtooth', f0:110, f1:440, g:0.3, lp:600, lp1:5200, lq:5, a:0.05 }); bajoS(c, d, 0, 0.5, 150, 36, 1); capaR(c, d, 0, 0.7, { f0:700, f1:4200, g:0.5 }); }],
   elige_regente: [0.9, 1, 0.8, 3, (c, d)=>{ bajoS(c, d, 0, 0.7, 180, 28, 1.4); capaR(c, d, 0, 0.6, { f0:500, f1:2600, g:0.7 }); capaR(c, d, 0, 0.1, { f0:2200, g:0.8 }); }],
   elige_tornado: [0.9, 1, 0.65, 1.4, (c, d)=>{ capaT(c, d, 0, 0.8, { t:'triangle', f0:330, f1:660, vib:[7, 40], g:0.35, a:0.05 }); capaR(c, d, 0, 0.8, { f0:800, f1:2600, q:4, a:0.2, g:0.9 }); bajoS(c, d, 0, 0.3, 140, 40, 0.7); }],
-  elige_cenit:   [0.9, 1, 0.7, 1.8, (c, d)=>{ capaR(c, d, 0, 0.24, { f0:1500, f1:7500, a:0.05, q:2, g:1 }); campanaS(c, d, 0.14, 0.7, 1760, 0.18, [1, 1.5, 2.7]); bajoS(c, d, 0.13, 0.3, 200, 44, 0.9); }]
+  elige_ascua:   [0.9, 1, 0.7, 1.8, (c, d)=>{ capaR(c, d, 0, 0.24, { f0:1500, f1:7500, a:0.05, q:2, g:1 }); campanaS(c, d, 0.14, 0.7, 1760, 0.18, [1, 1.5, 2.7]); bajoS(c, d, 0.13, 0.3, 200, 44, 0.9); }]
 };
 SON.explota = SON.explosion;
 // esfuerzo vocal: pulso glotal con formantes
 function capaVoz(c, d, t, dur, f0, f1, F, g){ const o = c.createOscillator(), e = c.createGain(); o.type = 'sawtooth'; o.frequency.setValueAtTime(f0*0.92, t); o.frequency.linearRampToValueAtTime(f0, t + 0.03); o.frequency.exponentialRampToValueAtTime(f1, t + dur); e.gain.setValueAtTime(0.0001, t); e.gain.exponentialRampToValueAtTime(g, t + 0.025); e.gain.setValueAtTime(g, t + dur*0.35); e.gain.exponentialRampToValueAtTime(0.0001, t + dur);
   const n = c.createBufferSource(), ng = c.createGain(); n.buffer = bufRuido(c); n.loop = true; ng.gain.value = 0.35; n.connect(ng); const j = c.createGain(); o.connect(j); ng.connect(j); F.forEach(([f, q, a], i)=>{ const b = c.createBiquadFilter(), bg = c.createGain(); b.type = 'bandpass'; b.frequency.value = f; b.Q.value = q; bg.gain.value = a; j.connect(b); b.connect(bg); bg.connect(e); void i; }); e.connect(d); o.start(t); n.start(t); o.stop(t + dur + 0.02); n.stop(t + dur + 0.02); }
-const VOZ_F = { boros:[118, 1], regente:[104, 0.95], tornado:[265, 1.22], cenit:[150, 1.06] };
+const VOZ_F = { boros:[118, 1], regente:[104, 0.95], tornado:[265, 1.22], ascua:[205, 1.12] };
 for (const k in VOZ_F){ const [b, s] = VOZ_F[k], A = [[760*s, 7, 3], [1240*s, 9, 1.8], [2650*s, 10, 0.8], [3500*s, 10, 0.4]], U = [[480*s, 7, 3], [1050*s, 9, 1.4], [2500*s, 10, 0.5]];
   SON['grito_' + k] = [0.42, 3, 0.4, 2, (c, d)=> capaVoz(c, d, 0, rand(0.2, 0.34), b*rand(1.5, 1.9), b*1.15, A, 0.9)];
   SON['queja_' + k] = [0.34, 3, 0.36, 2, (c, d)=> capaVoz(c, d, 0, rand(0.15, 0.24), b*rand(1.3, 1.6), b*0.9, U, 0.9)];
@@ -228,7 +228,7 @@ function actMusica(dt){
 // =====================================================================
 //  VOCES: síntesis de voz en español del propio dispositivo
 // =====================================================================
-const VOZ = { boros:{ g:'m', tono:0.55, vel:0.98 }, regente:{ g:'m', tono:0.7, vel:0.94 }, tornado:{ g:'f', tono:1.35, vel:1.14 }, cenit:{ g:'m', tono:1.0, vel:1.1 }, eco:{ g:'m', tono:0.1, vel:0.84 }, narra:{ g:'m', tono:0.45, vel:1.05 } };
+const VOZ = { boros:{ g:'m', tono:0.55, vel:0.98 }, regente:{ g:'m', tono:0.7, vel:0.94 }, tornado:{ g:'f', tono:1.35, vel:1.14 }, ascua:{ g:'f', tono:0.85, vel:1.06 }, eco:{ g:'m', tono:0.1, vel:0.84 }, narra:{ g:'m', tono:0.45, vel:1.05 } };
 let vocesES = [];
 function cargaVoces(){ if (!window.speechSynthesis) return; vocesES = speechSynthesis.getVoices().filter((v)=> /^es/i.test(v.lang)); }
 if (window.speechSynthesis){ cargaVoces(); try { speechSynthesis.addEventListener('voiceschanged', cargaVoces); } catch(e){} }

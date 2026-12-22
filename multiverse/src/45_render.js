@@ -29,7 +29,7 @@ function camaraPelea(dt, salto){
   cam.yaw = lerp(cam.yaw, clamp((a[1] - b[1])*(a[0] > b[0] ? 1 : -1)*0.0003, -0.09, 0.09), salto ? 1 : 1 - Math.exp(-1.6*dt)); cam.fov = lerp(cam.fov, 0.6, salto ? 1 : 1 - Math.exp(-6*dt));
 }
 function camaraFondo(dt){                               // menús: vuelo lento a pie de calle
-  tFondo += dt; const u = tFondo*0.03;
+  tFondo += dt; const u = tFondo*0.03; if (es2D()){ cam.x = CENTRO.x + Math.sin(u*0.8)*420; cam.y = 60; cam.z = 40; cam.dist = 620; cam.fov = 0.6; return; }
   cam.x = BLOQUE*2 + 30 + Math.sin(u)*22; cam.y = BLOQUE*2 - 120 + Math.cos(u*0.7)*80; cam.z = 92; cam.dist = 560; cam.pitch = 0.15 + Math.sin(u*0.9)*0.035; cam.yaw = -0.16 + Math.sin(u*0.6)*0.14; cam.fov = 0.9;
 }
 function camaraCine(dt){
@@ -39,6 +39,7 @@ function camaraCine(dt){
 }
 function calculaCamara(){
   let tx = 0, ty = 0; if (temblorF > 0 && modo !== 'pausa'){ const k = temblorF*cam.dist*0.00055; tx = Math.sin(T_REAL*83)*k + Math.sin(T_REAL*47)*k*0.5; ty = Math.sin(T_REAL*71 + 2)*k + Math.sin(T_REAL*39)*k*0.5; }
+  if (es2D()){ camara2D(tx, ty); return; }
   const cp = Math.cos(cam.pitch), sp = Math.sin(cam.pitch), cy = Math.cos(cam.yaw), sy = Math.sin(cam.yaw);
   const obj = [cam.x + tx + empX, cam.y + empY, cam.z + ty], ojo = [obj[0] + sy*cp*cam.dist, obj[1] + cy*cp*cam.dist, Math.max(6, obj[2] + sp*cam.dist)];
   const V = M4.mira(ojo, obj, [Math.sin(cam.roll), 0, Math.cos(cam.roll)]), Pm = M4.persp(cam.fov*(vertical() ? 1.35 : 1), CW/CH, 8, 5200), VP = M4.mul(Pm, V);
@@ -58,7 +59,7 @@ function iniciaRender(){
   vaoVacio = gl.createVertexArray(); TX.ruido = creaRuido(); TX.atlas = creaAtlas(); TX.grietas = creaTexGrietas();
   creaModelos(); recompila(); creaFxGL(); creaSprites();
 }
-function recompila(){ creaPost(); creaProgMundo(); creaSombra(); RT.w = 0; creaObjetivos(); }
+function recompila(){ creaPost(); creaProgMundo(); creaProg2D(); creaSombra(); RT.w = 0; creaObjetivos(); }
 function cambiaCalidad(n){ nivelCalidad(n); recompila(); }
 const esfera = (x, y, z, r)=>{ const m = COM.VP; for (let i = 0; i < 3; i++) for (const s of [1, -1]){ if (i === 2 && s === 1) continue; const a = m[3] + s*m[i], b = m[7] + s*m[i + 4], c = m[11] + s*m[i + 8], d = m[15] + s*m[i + 12]; if (a*x + b*y + c*z + d < -r*Math.hypot(a, b, c)) return false; } return true; };
 function preparaInst(){
@@ -107,7 +108,7 @@ function render(dt){
   preparaHabil(); luzCom(); preparaInst();
   // --- sombras ---
   ponTex(0, null); gl.bindFramebuffer(gl.FRAMEBUFFER, SOM.f); gl.viewport(0, 0, SOM.n, SOM.n); gl.enable(gl.DEPTH_TEST); gl.depthMask(true); gl.depthFunc(gl.LEQUAL); gl.disable(gl.BLEND); gl.clear(gl.DEPTH_BUFFER_BIT); gl.disable(gl.CULL_FACE); gl.enable(gl.POLYGON_OFFSET_FILL); gl.polygonOffset(1.6, 3);
-  dibujaCiudad(PR.edifS, true); usaP(PR.instS); dibujaInst();
+  if (!es2D()) dibujaCiudad(PR.edifS, true); usaP(PR.instS); dibujaInst();
   usaP(PR.sprS); gl.bindVertexArray(vaoVacio); gl.uniform2f(PR.sprS.U.uTam, SPR.U, SPR.U); for (const f of luchadores) if (f.spr && !f.oculto){ ponTex(4, f.spr.tex); gl.uniform3f(PR.sprS.U.uPos, f.x, f.y, f.z); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4); }
   gl.disable(gl.POLYGON_OFFSET_FILL);
   // --- escena ---
@@ -115,10 +116,10 @@ function render(dt){
   gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, SOM.t);
   gl.bindFramebuffer(gl.FRAMEBUFFER, RT.ms ? RT.ms.f : RT.col.f); gl.viewport(0, 0, RT.w, RT.h); gl.clearColor(0, 0, 0, 1); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
   gl.enable(gl.CULL_FACE); gl.cullFace(gl.BACK);
-  dibujaCiudad(PR.edif, false); usaP(PR.inst); gl.uniform1f(PR.inst.U.uEsCorte, 1); AG.fill(0); gl.uniform4fv(PR.inst.U.uAg, AG); dibujaInst();
+  if (es2D()) dibuja2D(); else dibujaCiudad(PR.edif, false); gl.enable(gl.CULL_FACE); usaP(PR.inst); gl.uniform1f(PR.inst.U.uEsCorte, 1); AG.fill(0); gl.uniform4fv(PR.inst.U.uAg, AG); dibujaInst();
   gl.disable(gl.CULL_FACE); gl.bindVertexArray(vaoVacio);
-  usaP(PR.suelo); { const U = PR.suelo.U; ponTex(4, RT.refl ? RT.refl.t : TX.atlas); ponTex(5, TX.manz); gl.uniform3fv(U.uCalle, mapa.calle); if (U.uVPa) gl.uniformMatrix4fv(U.uVPa, false, RT.reflVP || COM.VP); gl.uniform4f(U.uRect, -2600, -2600, MUNDO.w + 2600, MUNDO.h + 2600); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4); }
-  usaP(PR.cielo); gl.uniformMatrix4fv(PR.cielo.U.uIV, false, COM.IV); gl.uniform3fv(PR.cielo.U.uCen, mapa.cen.map((v)=> v*(1 - oscuro*0.8) + relampago*0.3)); gl.uniform3fv(PR.cielo.U.uHor, mapa.hor.map((v)=> v*(1 - oscuro*0.8) + relampago*0.4)); gl.uniform1f(PR.cielo.U.uGr, mapa.ceniza ? 1 : 0); gl.drawArrays(gl.TRIANGLES, 0, 3);
+  if (!es2D()){ usaP(PR.suelo); { const U = PR.suelo.U; ponTex(4, RT.refl ? RT.refl.t : TX.atlas); ponTex(5, TX.manz); gl.uniform3fv(U.uCalle, mapa.calle); if (U.uVPa) gl.uniformMatrix4fv(U.uVPa, false, RT.reflVP || COM.VP); gl.uniform4f(U.uRect, -2600, -2600, MUNDO.w + 2600, MUNDO.h + 2600); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4); }
+  usaP(PR.cielo); gl.uniformMatrix4fv(PR.cielo.U.uIV, false, COM.IV); gl.uniform3fv(PR.cielo.U.uCen, mapa.cen.map((v)=> v*(1 - oscuro*0.8) + relampago*0.3)); gl.uniform3fv(PR.cielo.U.uHor, mapa.hor.map((v)=> v*(1 - oscuro*0.8) + relampago*0.4)); gl.uniform1f(PR.cielo.U.uGr, mapa.ceniza ? 1 : 0); gl.drawArrays(gl.TRIANGLES, 0, 3); }
   gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA); gl.depthMask(false);
   dibujaMarcasGL();
   const n = LOTE.n; loteSuelo(); if (LOTE.n > n){ const g = LOTE.d.slice(n*16, LOTE.n*16), m = LOTE.n - n, tmp = LOTE.d.slice(0, n*16); LOTE.d.set(g); LOTE.n = m; dibujaLote(); LOTE.d.set(tmp); LOTE.n = n; }
@@ -140,9 +141,9 @@ function loteSuelo(){
 }
 function apunteGL(f){
   const a = f.apA, c = col3(colDe(f)), franja = (L, an)=> P_(f.x + Math.cos(a)*L/2, f.y + Math.sin(a)*L/2, 1.4, 110, 0, 0, 0, a, L/2, an/2, 0.9, 0, c[0], c[1], c[2], 0.62);
-  if (f.apunta === 'x'){ if (f.pj === 'regente') franja(f.forma ? 950 : 720, 50); else if (f.pj === 'tornado') franja(560, 92); else if (f.pj === 'cenit') franja(900, f.forma ? 150 : 84); else franja((f.forma ? RAYO_F : RAYO).largo, (f.forma ? RAYO_F : RAYO).ancho*1.5); return; }
+  if (f.apunta === 'x'){ if (f.pj === 'regente') franja(f.forma ? 950 : 720, 50); else if (f.pj === 'tornado') franja(560, 92); else if (f.pj === 'ascua') franja(900, f.forma ? 150 : 84); else franja((f.forma ? RAYO_F : RAYO).largo, (f.forma ? RAYO_F : RAYO).ancho*1.5); return; }
   if (f.forma && f.pj === 'boros'){ franja(1300, CANON.ancho); return; }
-  if (f.forma && f.pj === 'cenit'){ P_(f.x, f.y, 1.4, 111, 0, 0, 0, 0, 420, 420, 0.9, 0, c[0], c[1], c[2], 0.6); return; }
+  if (f.forma && f.pj === 'ascua'){ P_(f.x, f.y, 1.4, 111, 0, 0, 0, 0, 420, 420, 0.9, 0, c[0], c[1], c[2], 0.6); return; }
   const x = clamp(f.x + Math.cos(a)*f.apD, 10, MUNDO.w - 10), y = clamp(f.y + Math.sin(a)*f.apD, 10, MUNDO.h - 10), R = f.pj === 'regente' && f.forma ? 250 : f.pj === 'tornado' ? (f.forma ? 220 : 120) : 46;
   P_(x, y, 1.4, 111, 0, 0, 0, 0, R, R, 1, 0, c[0], c[1], c[2], 0.85); const L = Math.hypot(x - f.x, y - f.y); if (L > 40) P_((x + f.x)/2, (y + f.y)/2, 1.3, 108, 0, 0, 0, a, L/2, 3, 0.7, 0, c[0], c[1], c[2], 0.5);
 }
@@ -162,7 +163,7 @@ function preparaHabil(){
     if (f.est === 'choque' && choque){ const p = articulacion(f, f.chCanon ? 'mF' : 'pecho'); haces.push([p, [choque.x || (choque.a.x + choque.b.x)/2, choque.y || (choque.a.y + choque.b.y)/2, 34], f.chCanon ? 48 : 30, c, [1, 1, 1], 1, 1]); }
     if (f.est === 'bloquea'){ const fl = f.bloqFlash > 0 ? 1 : 0, nu = Math.max(fl, clamp(1 - f.bloqEst/0.16, 0, 1)); if (f.pj === 'tornado') P_(f.x, f.y + 6, f.z + 30*s, 12, 0, 0, 0, 0, 46*s, 48*s, 1.2 + nu*2, 0, c[0], c[1], c[2], 0.5 + nu*0.5); else P_(f.x + f.cara*4, f.y + 6, f.z + 30*s, 13, 0, 0, 0, f.cara > 0 ? 0 : Math.PI, 34*s, 42*s, 1.2 + nu*3, 0, c[0], c[1], c[2], 0.5 + nu*0.5); luzF(f.x + f.cara*20, f.y + 8, f.z + 30, 110, c, 0.8 + nu*3); }
     if (f.brilloPuno > 0.05){ const p = articulacion(f, 'mF'), r = (12 + 16*f.brilloPuno); P_(p[0], p[1] + 3, p[2], 0, 0, 0, 0, 0, r, r, 1.8, 0, c[0], c[1], c[2], f.brilloPuno); }
-    if (f.forma && f.pj === 'boros' && Math.random() < 0.4 || f.forma && f.pj === 'cenit' && Math.random() < 0.3){ const a = Math.random()*TAU, r = rand(16, 40); relampagoP(f.x + Math.cos(a)*8, f.y + 4, f.z + rand(10, 50), f.x + Math.cos(a)*r, f.y + 4, f.z + rand(6, 66), 7, c, 0.9, Math.random()*50); }
+    if (f.forma && f.pj === 'boros' && Math.random() < 0.4 || f.forma && f.pj === 'ascua' && Math.random() < 0.3){ const a = Math.random()*TAU, r = rand(16, 40); relampagoP(f.x + Math.cos(a)*8, f.y + 4, f.z + rand(10, 50), f.x + Math.cos(a)*r, f.y + 4, f.z + rand(6, 66), 7, c, 0.9, Math.random()*50); }
     if (f.est === 'presa' && f.presas) for (const t of f.presas){ const p = articulacion(f, 'mF'), z = t.z + 28; for (let i = 0; i < 2; i++) relampagoP(p[0], p[1] + 3, p[2], t.x, t.y + 3, z, 26, c, 0.9, i*7 + 3); P_(t.x, t.y + 6, z, 12, 0, 0, 0, 0, 44, 46, 1.6, 0, c[0], c[1], c[2], 0.9); luzF(t.x, t.y + 8, z, 200, c, 3); }
     if (f.ko && f.est === 'ko' && fase !== 'fin') void 0;
   }
